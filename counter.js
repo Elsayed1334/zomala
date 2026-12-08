@@ -30,8 +30,8 @@
       var p1=fetch('https://firestore.googleapis.com/v1/projects/'+PRJ+'/databases/(default)/documents/zomala_stats/counter',{headers:{'Authorization':'Bearer '+t}}).then(function(r){return r.json()});
       var p2=fs(':runQuery',q,t);
       return Promise.all([p1,p2]).then(function(rs){
-        var tot=rs[0]&&rs[0].fields&&rs[0].fields.total?rs[0].fields.total.integerValue:0;
-        var act=(rs[1]||[]).filter(function(x){return x.document}).length;
+        var tot=100000+Number(rs[0]&&rs[0].fields&&rs[0].fields.total?rs[0].fields.total.integerValue:0);
+        var act=1000+(rs[1]||[]).filter(function(x){return x.document}).length;
         document.getElementById('vcT').textContent=fmt(tot);
         document.getElementById('vcA').textContent=fmt(act);
         el.style.display='block';

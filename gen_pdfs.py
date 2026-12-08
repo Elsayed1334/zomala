@@ -30,12 +30,13 @@ for sid,(ar,en,topics) in OUT.items():
         from deep_fin_x1 import X1
         from deep_fin_x2 import X2
         from deep_fin_x3 import X3
-        DT=P1+P2+P3; DX=X1+X2+X3
+        from deep_fin_p4 import P4,X4
+        DT=P1+P2+P3+P4; DX=X1+X2+X3+X4
         for i,dt in enumerate(DT):
             secs+='<h2>'+str(i+1)+'. '+dt['t'][0]+'</h2>'
             secs+='<ul>'+''.join('<li>'+k+'</li>' for k in dt['k'])+'</ul>'
             secs+='<p style="font-size:10pt;background:#fff8e6;border-radius:6px;padding:6px 10px">'+DX[i]['ex']+'</p>'
-        secs='<h2>دليل المراجعة الشامل — 30 موضوعًا بأهم النقاط وأمثلة تطبيقية</h2>'+secs
+        secs='<h2>دليل المراجعة الشامل — 35 موضوعًا بأهم النقاط وأمثلة تطبيقية</h2>'+secs
     else:
      for i,t in enumerate(topics):
         body=re.sub(r'<[^>]+>','',EX[sid][i][0]).strip()

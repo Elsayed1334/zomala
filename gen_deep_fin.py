@@ -9,10 +9,11 @@ from deep_fin_p3 import P3
 from deep_fin_x1 import X1
 from deep_fin_x2 import X2
 from deep_fin_x3 import X3
-TOPICS=P1+P2+P3
-X=X1+X2+X3
-assert len(X)==30
-assert len(TOPICS)==30, len(TOPICS)
+from deep_fin_p4 import P4,X4
+TOPICS=P1+P2+P3+P4
+X=X1+X2+X3+X4
+assert len(X)==35
+assert len(TOPICS)==35, len(TOPICS)
 sid,ar,en='fin','المحاسبة المالية','Financial Accounting'
 def esc(s): return s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
 toc=''.join('<a href="#t%d" style="display:block;padding:4px 0">%d. %s</a>'%(i+1,i+1,esc(t['t'][0])) for i,t in enumerate(TOPICS))
@@ -33,12 +34,12 @@ for i,t in enumerate(TOPICS):
         alldata.append({'id':qid,'c':q['c'],'x':q['x'][0],'ok':esc(q['o'][q['c']][0])})
     cards+='<div class="card" id="%s" style="margin-bottom:16px"><h2 style="font-size:19px">%d. <span class="ar">%s</span><span class="en">%s</span></h2>%s<div style="background:#f4f8fb;border-radius:10px;padding:10px 14px;margin:8px 0"><b>📌 أهم النقاط:</b><ul style="margin:6px 0 0">%s</ul></div><h4 style="margin:10px 0 4px">✍️ اختبر نفسك في هذا الموضوع:</h4>%s</div>'%(tid,i+1,esc(t['t'][0]),esc(t['t'][1]),paras,pts,qs)
 body=('<main><h1><span class="ar">شرح مادة %s — كل الموضوعات الرسمية</span><span class="en">%s — full official-topic coverage</span></h1>'
-'<p class="ar">شرح مبسط من تأليفنا لكل موضوعات المنهج الرسمي للمادة (٣٠ موضوعًا في ٣ أبواب) مع أهم النقاط وسؤالين تفاعليين لكل موضوع. المرجع النهائي دائمًا كتب الهيئة المعتمدة.</p>'
+'<p class="ar">شرح مبسط من تأليفنا لكل موضوعات المنهج الرسمي للمادة (٣٥ موضوعًا في ٣ أبواب) مع أهم النقاط وسؤالين تفاعليين لكل موضوع. المرجع النهائي دائمًا كتب الهيئة المعتمدة.</p>'
 '<p class="en">Our own simplified coverage of every official syllabus topic (30 topics in 3 parts) with key points and two interactive questions per topic. Official SOCPA books remain the final reference.</p>'
 '<div class="card" style="margin-bottom:14px"><b><span class="ar">فهرس الموضوعات:</span><span class="en">Topic index:</span></b>%s</div>%s</main>'
 '<script>window.DQ=%s;'
 'document.querySelectorAll(".dopt").forEach(function(b){b.onclick=function(){var q=document.getElementById(b.dataset.q);if(q.dataset.done)return;q.dataset.done=1;var d=window.DQ.find(function(x){return x.id===b.dataset.q});var ok=+b.dataset.i===d.c;b.style.background=ok?"#e8f6f3":"#fdecea";b.style.borderColor=ok?"#0e7c7b":"#c0392b";q.querySelectorAll(".dopt").forEach(function(x){if(+x.dataset.i===d.c)x.style.borderColor="#0e7c7b"});var e=q.querySelector(".dexp");e.style.display="block";e.innerHTML=(ok?"✅ صح! ":"❌ الصحيح: "+d.ok+" — ")+d.x}});</script>')%(ar,en,toc,cards,json.dumps(alldata,ensure_ascii=False))
-open('explain-fin.html','w',encoding='utf-8').write(HEAD('explain-fin.html','شرح المحاسبة المالية — كل الموضوعات | إتقان SOCPA','Financial Accounting full coverage | Itqan SOCPA','شرح مبسط لكل موضوعات المحاسبة المالية في زمالة الهيئة: 30 موضوعًا بأهم النقاط وأسئلة تفاعلية','Simplified coverage of all 30 SOCPA financial accounting topics with key points and interactive questions')+body+FOOT)
+open('explain-fin.html','w',encoding='utf-8').write(HEAD('explain-fin.html','شرح المحاسبة المالية — كل الموضوعات | إتقان SOCPA','Financial Accounting full coverage | Itqan SOCPA','شرح مبسط لكل موضوعات المحاسبة المالية في زمالة الهيئة: 35 موضوعًا بأهم النقاط وأسئلة تفاعلية','Simplified coverage of all 35 SOCPA financial accounting topics with key points and interactive questions')+body+FOOT)
 # deep question bank for quiz/mock pools
 qs=[]
 for t in TOPICS:

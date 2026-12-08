@@ -85,7 +85,8 @@ function finish(){
  var h='<h2>'+(ar?'النتيجة: ':'Score: ')+score+' / '+cur.length+' ('+pct+'%)</h2>';
  h+='<p style="font-size:16px;font-weight:700;color:#b8860b">⭐ +'+(pts*1).toLocaleString('ar-EG')+(ar?' نقطة':' points')+'</p>';
  if(mode==='daily'){localStorage.setItem(DK,''+todaySeed());h+='<p class="ar" style="color:#0e7c7b;font-weight:700">🎯 نقاط مضاعفة للتحدي اليومي — تعال بكرة لتحدي جديد</p>'}
- if(fc)h+='<div class="card" style="background:#f4f8fb"><b>🤝 '+(ar?'مقارنة التحدي:':'Challenge:')+'</b> '+fc.name+': '+fc.score+'/10 · '+(ar?'أنت:':'You:')+' '+score+'/10 — '+(score>fc.score?(ar?'🎉 كسبت!':(score===fc.score?(ar?'تعادل':'🎉 You won!')):(score===fc.score?(ar?'تعادل':'Draw'):(ar?'حظ أوفر المرة الجاية':'You won!')):(ar?'🎉 كسبت!':'You won!'))+'</div>';
+ if(fc){var fmsg=score>fc.score?(ar?'🎉 كسبت!':'🎉 You won!'):(score===fc.score?(ar?'تعادل':'Draw'):(ar?'حظ أوفر المرة الجاية':'Better luck next time'));
+ h+='<div class="card" style="background:#f4f8fb"><b>🤝 '+(ar?'مقارنة التحدي:':'Challenge:')+'</b> '+fc.name+': '+fc.score+'/10 · '+(ar?'أنت:':'You:')+' '+score+'/10 — '+fmsg+'</div>'}
  h+='<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn g" id="qagain">'+(ar?'🔁 تحدي جديد':'🔁 New challenge')+'</button> <button class="btn w" id="qshare">'+(ar?'🤝 تحدي صديق بنفس الأسئلة':'🤝 Challenge a friend with these questions')+'</button> <a class="btn w" href="arena.html">'+(ar?'🏆 الساحة':'🏆 Arena')+'</a></div>';
  document.getElementById('qdone').innerHTML=h;
  document.getElementById('qdone').style.display='block';

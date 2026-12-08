@@ -72,7 +72,7 @@ function answer(i,b){
  btns.forEach(function(x,k){x.style.pointerEvents='none';if(k===q.c){x.style.background='#e8f6f3';x.style.borderColor='#0e7c7b'}});
  if(!ok){b.style.background='#fdecea';b.style.borderColor='#c0392b';weakAdd(cur[idx])}
  else{score++;if(mode==='weak')weakDel(cur[idx])}
- var e=document.getElementById('qexp');e.style.display='block';e.textContent=(ok?'✅ ':'❌ ')+q.x[l];
+ var e=document.getElementById('qexp');e.style.display='block';e.textContent=(ok?'✅ ':'❌ ')+(q.x[l]!==undefined?q.x[l]:q.x[l==='ar'?0:1]);
  document.getElementById('qnext').style.display='inline-block';
 }
 document.getElementById('qnext').onclick=function(){if(idx+1<cur.length){idx++;show()}else{if(timerInt)clearInterval(timerInt);finish()}};

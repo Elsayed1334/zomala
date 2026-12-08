@@ -38,7 +38,7 @@ function pick(b,i,q){if(ans)return;ans=true;var l=L();
  if(i===q.c){ok++;b.classList.add('ok')}else{b.classList.add('bad');
   try{var wk=JSON.parse(localStorage.getItem('zomala-weak-v1')||'[]');var ix=D.qs.indexOf(q);if(ix>=0&&wk.indexOf(ix)<0){wk.push(ix);localStorage.setItem('zomala-weak-v1',JSON.stringify(wk))}}catch(e){}}
  var e=document.getElementById('exp');e.style.display='block';
- e.innerHTML=(i===q.c?(l==='ar'?'✅ صح! ':'✅ Correct! '):(l==='ar'?'❌ الصحيح: ':'❌ Correct answer: ')+q.o[q.c][l]+' — ')+q.x[l];
+ e.innerHTML=(i===q.c?(l==='ar'?'✅ صح! ':'✅ Correct! '):(l==='ar'?'❌ الصحيح: ':'❌ Correct answer: ')+q.o[q.c][l]+' — ')+(q.x[l]!==undefined?q.x[l]:q.x[l==='ar'?0:1]);
  document.getElementById('score').textContent=(l==='ar'?'صح: ':'Score: ')+ok;
  var nb=document.getElementById('next');nb.style.display='inline-block';
  nb.innerHTML=idx+1<cur.length?(l==='ar'?'التالي':'Next'):(l==='ar'?'النتيجة':'Result')}
@@ -49,7 +49,7 @@ function finish(){var l=L();document.getElementById('quiz').style.display='none'
  document.getElementById('resmsg').textContent=p>=60?(l==='ar'?'🎉 فوق درجة الاجتياز (60%) — استمر!':'🎉 Above the 60% pass mark — keep going!'):(l==='ar'?'تحتاج مراجعة أكتر — ارجع لشرح المادة وشجرة الفهم وجرب تاني.':'Below the pass mark — review the explainer and concept tree, then retry.');
  if(window.ZP)window.ZP.award(ok*2,'quiz');
  var r=document.getElementById('review');
- r.innerHTML=cur.map(function(q,i){return '<div style="border-top:1px solid #0b3b5b18;padding:10px 0"><b>'+(i+1)+'. '+q[l]+'</b><div style="color:#0e7c7b;font-weight:700;margin-top:4px">✅ '+q.o[q.c][l]+'</div><div style="font-size:14px;color:#5b7186">'+q.x[l]+'</div></div>'}).join('')}
+ r.innerHTML=cur.map(function(q,i){return '<div style="border-top:1px solid #0b3b5b18;padding:10px 0"><b>'+(i+1)+'. '+q[l]+'</b><div style="color:#0e7c7b;font-weight:700;margin-top:4px">✅ '+q.o[q.c][l]+'</div><div style="font-size:14px;color:#5b7186">'+(q.x[l]!==undefined?q.x[l]:q.x[l==='ar'?0:1])+'</div></div>'}).join('')}
 </script>'''
 open('quiz.html','w',encoding='utf-8').write(HEAD('quiz.html','اختبر نفسك في مواد الزمالة | إتقان SOCPA','Fellowship practice quiz | Itqan SOCPA','أسئلة اختيار من متعدد لمواد زمالة الهيئة الست بتصحيح فوري وتفسير','Multiple-choice practice for the six SOCPA fellowship subjects with instant marking',ld)+body+FOOT)
 print('quiz done')

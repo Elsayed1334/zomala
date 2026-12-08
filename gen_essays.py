@@ -33,6 +33,7 @@ CSS = """
 .eans h4{margin:12px 0 6px;font-size:14px;color:#0e7c7b}
 .eans ul{margin:0;padding-inline-start:20px;font-size:14px;line-height:1.9}
 .eans .badge{display:inline-block;background:#d4a017;color:#fff;border-radius:8px;padding:1px 10px;font-size:12.5px;margin-bottom:6px}
+html[data-theme=dark]{--card:#13293a;--bd:#2a4257;--tx:#e4edf5;--soft:#16262b}
 html[data-theme=dark] .ecard .amodel{background:#16262b}
 </style>
 """

@@ -1,0 +1,33 @@
+name: Daily Telegram question
+on:
+  schedule:
+    - cron: '0 5 * * *'      # 08:00 Asia/Riyadh: poll subs + send today's question
+    - cron: '5-55/15 * * * *' # every 15 min: poll new /start-/stop subscribers
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-telegram
+  cancel-in-progress: false
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT_NAME" = "schedule" ] && [ "$SCHEDULE" != "0 5 * * *" ]; then
+            node tools/daily_telegram.mjs --poll
+          else
+            node tools/daily_telegram.mjs
+          fi
+      - name: Persist subscriber state
+        run: |
+          git config user.name "itqan-daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/tg_state.json
+          git diff --cached --quiet || (git commit -m "tg subs update [skip ci]" && git push)

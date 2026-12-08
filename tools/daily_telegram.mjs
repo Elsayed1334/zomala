@@ -1,0 +1,91 @@
+// Daily Telegram question bot for @ItqanDailyBot -> @MahasabaBasata channel + DM subscribers.
+// Modes: node tools/daily_telegram.mjs          -> poll subs + send today's question (channel + DMs)
+//        node tools/daily_telegram.mjs --poll   -> poll subs only (welcome /stop handling)
+// Deterministic pick MUST stay identical to daily.js on the site.
+import { readFileSync, writeFileSync, existsSync } from 'fs';
+
+const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
+if (!TOKEN) { console.error('TELEGRAM_BOT_TOKEN missing'); process.exit(1); }
+const CHANNEL = '@MahasabaBasata';
+const STATE = 'data/tg_state.json';
+const API = 'https://api.telegram.org/bot' + TOKEN + '/';
+const POLL_ONLY = process.argv.includes('--poll');
+
+function riyadhDate() {
+  const n = new Date();
+  const r = new Date(n.getTime() + (n.getTimezoneOffset() + 180) * 60000);
+  return r.getFullYear() + '-' + (r.getMonth() + 1) + '-' + r.getDate();
+}
+function pickIndex(d, len) { // identical to zomala daily.js
+  let h = 7;
+  for (let i = 0; i < d.length; i++) h = (h * 31 + d.charCodeAt(i)) | 0;
+  return (h >>> 0) % len;
+}
+function loadZomala() {
+  const js = readFileSync('zomala-data.js', 'utf8');
+  const sandbox = { window: {} };
+  new Function('window', js)(sandbox.window ? sandbox : sandbox); // defines window.ZDATA
+  return sandbox.window.ZDATA;
+}
+async function tg(method, body) {
+  const r = await fetch(API + method, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body || {})
+  });
+  return r.json();
+}
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+function fmt(tag, q, link) {
+  const letters = ['🇦', '🇧', '🇨', '🇩'];
+  const opts = q.o.map((op, i) => letters[i] + ' ' + esc(op[0])).join('\n');
+  return '<b>' + esc(tag) + '</b>\n\n' + esc(q.ar) + '\n\n' + opts +
+    '\n\n<i>الإجابة والتفسير 👇</i>\n' + link;
+}
+
+async function main() {
+  let st = { offset: 0, subs: [] };
+  if (existsSync(STATE)) st = JSON.parse(readFileSync(STATE, 'utf8'));
+
+  // 1) poll updates: /start subscribe, /stop unsubscribe
+  const up = await tg('getUpdates', { offset: st.offset + 1, timeout: 0, limit: 100 });
+  if (!up.ok) console.error('getUpdates failed:', JSON.stringify(up)); 
+  let changed = false;
+  for (const u of (up.result || [])) {
+    st.offset = Math.max(st.offset, u.update_id); changed = true;
+    const m = u.message; if (!m || !m.text) continue;
+    const id = m.chat.id;
+    if (m.text.startsWith('/start') && !st.subs.includes(id)) {
+      st.subs.push(id);
+      await tg('sendMessage', { chat_id: id, text: 'أهلًا بيك 👋 هيوصلك كل صباح (٨:٠٠ بتوقيت السعودية) سؤال زمالة SOCPA + سؤال IFRS بالإجابة والتفسير.\n/stop لإلغاء الاشتراك في أي وقت.' });
+      console.log('new subscriber', id);
+    } else if (m.text.startsWith('/stop') && st.subs.includes(id)) {
+      st.subs = st.subs.filter(x => x !== id);
+      await tg('sendMessage', { chat_id: id, text: 'تم إلغاء اشتراكك. بالتوفيق 🤍' });
+      console.log('unsubscribed', id);
+    }
+  }
+  writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n');
+  console.log('subs:', st.subs.length, 'offset:', st.offset, 'changed:', changed);
+
+  if (POLL_ONLY) return;
+
+  // 2) today's question (SOCPA; IFRS joins when its daily lands)
+  const d = riyadhDate();
+  const z = loadZomala();
+  const zq = z.qs[pickIndex(d, z.qs.length)];
+  const msg = fmt('📅 سؤال اليوم — زمالة SOCPA (' + d + ')', zq, 'https://elsayed1334.github.io/zomala/daily.html');
+
+  // 3) channel post (bot must be channel admin)
+  const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
+  if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(ch));
+  else console.log('channel message id:', ch.result.message_id);
+
+  // 4) DM subscribers
+  for (const id of st.subs) {
+    const r = await tg('sendMessage', { chat_id: id, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
+    if (!r.ok) console.error('DM failed for', id, JSON.stringify(r));
+  }
+  console.log('done', d);
+}
+main().catch(e => { console.error(e); process.exit(1); });

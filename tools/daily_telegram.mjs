@@ -39,8 +39,10 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 function fmt(tag, q, link) {
   const letters = ['🇦', '🇧', '🇨', '🇩'];
   const opts = q.o.map((op, i) => letters[i] + ' ' + esc(op[0])).join('\n');
+  const ans = letters[q.c] + ' ' + esc(q.o[q.c][0]) + '\n' + esc((q.x && q.x[0]) || '');
   return '<b>' + esc(tag) + '</b>\n\n' + esc(q.ar) + '\n\n' + opts +
-    '\n\n<i>الإجابة والتفسير 👇</i>\n' + link;
+    '\n\n<tg-spoiler>✅ ' + ans + '</tg-spoiler>' +
+    '\n\n<i>تدرّب أكثر 👇</i>\n' + link;
 }
 
 async function main() {

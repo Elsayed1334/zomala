@@ -195,7 +195,8 @@ Object.keys(MODELS).forEach(function(k){
  sc.appendChild(b)});
 var cur=[],idx=0,picks=[],timerInt=null,left=0;
 document.getElementById('start').onclick=function(){
- cur=sshuf(D.qs.slice(),MODELS[mid].seed).slice(0,Math.min(META.n,D.qs.length));picks=new Array(cur.length).fill(-1);idx=0;left=META.min*60;
+ cur=[];Object.keys(D.subjects).forEach(function(s,si){var pool=D.qs.filter(function(q){return q.s===s});cur=cur.concat(sshuf(pool,MODELS[mid].seed+si*97).slice(0,5))});
+ cur=sshuf(cur,MODELS[mid].seed+7919);picks=new Array(cur.length).fill(-1);idx=0;left=META.min*60;
  document.getElementById('setup').style.display='none';document.getElementById('quiz').style.display='block';
  timerInt=setInterval(tick,1000);tick();show()};
 function tick(){var m=Math.floor(left/60),s=left%60;
@@ -236,6 +237,18 @@ def gen_past():
     body='<main><h1>'+ae('🗂️ اختبارات بنمط الأعوام السابقة','🗂️ Past-years style exam models')+'</h1>\n'
     body+='<p class="ar">نماذج امتحانات ثابتة مبنية على شكل امتحانات الزمالة في الأعوام السابقة (عدد الأسئلة والوقت وتوزيع المواد)، بأسئلة من تأليفنا بنفس النمط والمستوى. النماذج ثابتة — كل مرة تفتح نفس النموذج تلاقي نفس الأسئلة، عشان تقيس تقدمك بصدق. النماذج دي مش نسخة من أسئلة امتحانات حقيقية (دي ملك للهيئة)، لكنها محاكاة أصلية لنفس الشكل والتغطية.</p>\n'
     body+='<p class="en">Fixed exam models built on the shape of past fellowship exams (question counts, timing, subject mix) with original questions in the same style and level. Models are fixed — reopening the same model gives the same questions, so progress is measurable. These are NOT copies of real exam papers (those belong to SOCPA); they are an original simulation of the same shape and coverage.</p>\n'
+    REC=[('المحاسبة المالية','Financial accounting','IFRS 15 خطوات الإيراد · IFRS 16 أصل حق الاستخدام · IFRS 9 التصنيف والخسائر المتوقعة · IAS 36 الهبوط · IAS 12 الضرائب المؤجلة · الشهرة والتوحيد · IAS 2 صافي القيمة البيعية','IFRS 15 five steps · IFRS 16 right-of-use · IFRS 9 classification and ECL · IAS 36 impairment · IAS 12 deferred tax · goodwill and consolidation · IAS 2 NRV'),
+     ('المراجعة','Auditing','أنواع الرأي الأربعة · الأهمية النسبية · قوة أدلة المراجعة · الرقابة الداخلية · تقرير المراجع ISA 700 · خطر المراجعة ومكوناته','Four opinion types · materiality · evidence strength · internal control · ISA 700 report · audit risk components'),
+     ('الزكاة والضريبة','Zakat and tax','مكونات الوعاء الزكوي (المضاف والمحسوم) · الضريبة المستقطعة · أساسيات ضريبة القيمة المضافة · ضريبة الدخل على غير السعوديين','Zakat base components (added/deducted) · withholding tax · VAT basics · income tax on non-Saudis'),
+     ('الأنظمة','Laws','نظام الشركات: الأنواع والاحتياطي النظامي (10% حتى 30%) · الأوراق التجارية · الإفلاس · نظام العمل الأساسيات','Companies law: types and statutory reserve (10% up to 30%) · commercial papers · bankruptcy · labor law basics'),
+     ('المحاسبة الإدارية والحكومية','Managerial and governmental','نقطة التعادل وهامش المساهمة وهامش الأمان · الموازنات التقديرية · التكاليف المستهدفة · المحاسبة الحكومية والصناديق','Break-even, contribution and safety margins · budgets · target costing · governmental accounting and funds'),
+     ('بيئة الأعمال','Business environment','قوى بورتر الخمس · تحليل PESTEL · الناتج المحلي والتضخم · السياسة النقدية والمالية','Porter five forces · PESTEL · GDP and inflation · monetary and fiscal policy')]
+    body+='<div class="card" style="margin-bottom:14px"><h3>'+ae('📌 أكثر الموضوعات تكرارًا في امتحانات السنين اللي فاتت','📌 The most recurring past-exam topics')+'</h3>\n'
+    body+='<p class="ar" style="font-size:14.5px">دي الموضوعات اللي بتتكرر في امتحانات الأعوام السابقة حسب المتداول بين المتقدمين — أسئلة النماذج وبنك الموقع مغطيها كلها بصياغتنا الأصلية. ركّز عليها في مراجعتك الأخيرة.</p><p class="en" style="font-size:14.5px">The topics that recur in past exams as they circulate among candidates — the models and the site bank cover them all in our own wording. Focus on these in your final review.</p>\n'
+    body+='<table><tbody>'
+    for r in REC:
+        body+='<tr><td style="font-weight:700;color:#0b3b5b;white-space:nowrap">'+ae(r[0],r[1])+'</td><td>'+ae(r[2],r[3])+'</td></tr>'
+    body+='</tbody></table></div>\n'
     body+='<div class="card" style="background:#f4f8fb;margin-bottom:14px"><h3>'+ae('📋 شكل الأوراق الحقيقية (للمرجعية)','📋 Real paper formats (for reference)')+'</h3><table><thead><tr><th>'+ae('المادة','Subject')+'</th><th>'+ae('شكل الورقة في الامتحان الحقيقي','Real paper format')+'</th></tr></thead><tbody>'
     rows=[('المحاسبة المالية','Financial accounting','الورقة الأولى: 60 اختيار من متعدد في 3 ساعات','Paper 1: 60 MCQs in 3 hours'),
           ('الزكاة والضريبة','Zakat and tax','ورقة واحدة: 70 اختيار + 3 مقالية في 4 ساعات','One paper: 70 MCQs + 3 essays in 4h'),

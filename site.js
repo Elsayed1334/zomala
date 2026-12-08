@@ -27,3 +27,16 @@ window.zcdRender=function(){
   el.dir=L==='ar'?'rtl':'ltr';
 };
 document.addEventListener('DOMContentLoaded',window.zcdRender);
+
+/* dark mode toggle */
+document.addEventListener('DOMContentLoaded',function(){
+ var b=document.getElementById('dmt');if(!b)return;
+ var sync=function(){b.textContent=document.documentElement.dataset.theme==='dark'?'☀️':'🌙'};
+ sync();
+ b.onclick=function(){
+  var d=document.documentElement.dataset.theme==='dark';
+  if(d){delete document.documentElement.dataset.theme}else{document.documentElement.dataset.theme='dark'}
+  try{localStorage.setItem('zomala-theme',d?'light':'dark')}catch(e){}
+  sync();
+ };
+});

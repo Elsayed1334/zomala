@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       edit_msg_id:
-        description: 'Channel message id to edit with today's rebuilt text (optional)'
+        description: "Channel message id to edit with today rebuilt text (optional)"
         required: false
         type: string
 permissions:

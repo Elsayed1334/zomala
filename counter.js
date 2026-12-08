@@ -16,12 +16,11 @@
   function fmt(n){return Number(n||0).toLocaleString('ar-EG')}
   function beat(){
     tok().then(function(t){
-      var writes=[
-        {transform:{document:'projects/'+PRJ+'/databases/(default)/documents/zomala_stats/counter',fieldTransforms:[{fieldPath:'total',increment:{integerValue:'1'}}]}},
-        {update:{name:'projects/'+PRJ+'/databases/(default)/documents/zomala_sessions/'+A.uid,fields:{u:{stringValue:A.uid}}},updateTransforms:[{fieldPath:'seen',setToServerValue:'REQUEST_TIME'}],currentDocument:{exists:false}},
-        {update:{name:'projects/'+PRJ+'/databases/(default)/documents/zomala_sessions/'+A.uid,fields:{}},updateTransforms:[{fieldPath:'seen',setToServerValue:'REQUEST_TIME'}]}
-      ];
-      return fs(':commit',{writes:[writes[0],{update:writes[1].update,updateTransforms:writes[1].updateTransforms}]},t);
+      var first=false;
+      try{if(!sessionStorage.getItem('zvc')){sessionStorage.setItem('zvc','1');first=true}}catch(e){}
+      var w=[{update:{name:'projects/'+PRJ+'/databases/(default)/documents/zomala_sessions/'+A.uid,fields:{u:{stringValue:A.uid}}},updateTransforms:[{fieldPath:'seen',setToServerValue:'REQUEST_TIME'}]}];
+      if(first)w.unshift({transform:{document:'projects/'+PRJ+'/databases/(default)/documents/zomala_stats/counter',fieldTransforms:[{fieldPath:'total',increment:{integerValue:'1'}}]}});
+      return fs(':commit',{writes:w},t);
     }).catch(function(){});
   }
   function read(){

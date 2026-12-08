@@ -1,15 +1,21 @@
-// Daily Telegram question bot for @ItqanDailyBot -> @ItqanSOCPA channel + DM subscribers.
-// Modes: node tools/daily_telegram.mjs          -> poll subs + send today's question (channel + DMs)
+// Daily Telegram question bot for @ItqanDailyBot -> @ItqanSOCPA (SOCPA) + @MahasabaBasata (IFRS) channels + DM subscribers.
+// Modes: node tools/daily_telegram.mjs          -> poll subs + send today's questions (each channel its own + DMs)
 //        node tools/daily_telegram.mjs --poll   -> poll subs only (welcome /stop handling)
+//        node tools/daily_telegram.mjs --ifrs-only -> post only today's IFRS question to the IFRS channel (no DMs)
+//        node tools/daily_telegram.mjs --delete <chat> <msg_id> -> delete a channel message (cleanup)
 // Deterministic pick MUST stay identical to daily.js on the site.
 import { readFileSync, writeFileSync, existsSync } from 'fs';
 
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 if (!TOKEN) { console.error('TELEGRAM_BOT_TOKEN missing'); process.exit(1); }
 const CHANNEL = '@ItqanSOCPA';
+const CHANNEL_IFRS = '@MahasabaBasata'; // «اتقان IFRS» channel
+const IFRS_FILES = ['data_core.js','data_b.js','data_c.js','data_d.js','data_e.js','data_f.js','data_g.js','data_grp.js','data_h.js','data_i.js'];
 const STATE = 'data/tg_state.json';
 const API = 'https://api.telegram.org/bot' + TOKEN + '/';
 const POLL_ONLY = process.argv.includes('--poll');
+const IFRS_ONLY = process.argv.includes('--ifrs-only');
+const DEL_IDX = process.argv.indexOf('--delete');
 
 function riyadhDate() {
   const n = new Date();
@@ -26,6 +32,26 @@ function loadZomala() {
   const w = {};
   new Function('window', js)(w); // defines window.ZDATA
   return w.ZDATA;
+}
+async function loadIfrs() {
+  const w = {};
+  for (const f of IFRS_FILES) {
+    const r = await fetch('https://itqan-ifrs.com/' + f);
+    if (!r.ok) throw new Error('fetch ' + f + ' -> ' + r.status);
+    new Function('window', await r.text())(w); // defines window.STD
+  }
+  const out = [];
+  for (const s of (w.STD || [])) for (const q of (s.q || [])) out.push({ sid: s.id, sta: s.ta, q });
+  return out;
+}
+function fmtIfrs(tag, item, link) {
+  const letters = ['🇦', '🇧', '🇨', '🇩'];
+  const q = item.q;
+  const opts = q.o.map((op, i) => letters[i] + ' ' + esc(op[0])).join('\n');
+  const ans = letters[q.c] + ' ' + esc(q.o[q.c][0]) + '\n' + esc((q.x && q.x[0]) || '');
+  return '<b>' + esc(tag) + '</b>\n<i>' + esc(item.sid + ' — ' + item.sta) + '</i>\n\n' + esc(q.a) + '\n\n' + opts +
+    '\n\n<tg-spoiler>✅ ' + ans + '</tg-spoiler>' +
+    '\n\n<i>تدرّب أكثر 👇</i>\n' + link;
 }
 async function tg(method, body) {
   const r = await fetch(API + method, {
@@ -74,6 +100,12 @@ async function main() {
   writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n');
   console.log('subs:', st.subs.length, 'offset:', st.offset, 'changed:', changed);
 
+  if (DEL_IDX >= 0) { // cleanup: delete one channel message and stop
+    const dchat = process.argv[DEL_IDX + 1], dmid = +process.argv[DEL_IDX + 2];
+    const dr = await tg('deleteMessage', { chat_id: dchat, message_id: dmid });
+    console.log('delete result:', JSON.stringify(dr).slice(0, 300));
+    return;
+  }
   if (POLL_ONLY) return;
 
   // 1b) edit mode: rebuild today's message and edit an existing channel post
@@ -88,21 +120,37 @@ async function main() {
     return;
   }
 
-  // 2) today's question (SOCPA; IFRS joins when its daily lands)
+  // 2) today's questions: SOCPA -> @ItqanSOCPA, IFRS -> @MahasabaBasata (each channel its own)
   const d = riyadhDate();
   const z = loadZomala();
   const zq = z.qs[pickIndex(d, z.qs.length)];
   const msg = fmt('📅 سؤال اليوم — زمالة SOCPA (' + d + ')', zq, 'https://elsayed1334.github.io/zomala/daily.html');
 
-  // 3) channel post (bot must be channel admin)
-  const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
-  if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @ItqanSOCPA?):', JSON.stringify(ch));
-  else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+  let imsg = null;
+  try {
+    const ib = await loadIfrs();
+    const iq = ib[pickIndex(d, ib.length)];
+    imsg = fmtIfrs('📅 سؤال اليوم — IFRS (' + d + ')', iq, 'https://itqan-ifrs.com/');
+    console.log('ifrs pick:', iq.sid, 'bank size:', ib.length);
+  } catch (e) { console.error('IFRS bank load failed:', e.message); }
 
-  // 4) DM subscribers
-  for (const id of st.subs) {
+  // 3) channel posts (bot must be admin in each channel)
+  if (!IFRS_ONLY) {
+    const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
+    if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @ItqanSOCPA?):', JSON.stringify(ch));
+    else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+  }
+  if (imsg) {
+    const chi = await tg('sendMessage', { chat_id: CHANNEL_IFRS, text: imsg, parse_mode: 'HTML', disable_web_page_preview: true });
+    if (!chi.ok) console.error('IFRS CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(chi));
+    else { console.log('ifrs channel message id:', chi.result.message_id); st.lastIfrsChannelMsgId = chi.result.message_id; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+  }
+
+  // 4) DM subscribers (both questions; skipped in --ifrs-only to avoid re-messaging)
+  if (!IFRS_ONLY) for (const id of st.subs) {
     const r = await tg('sendMessage', { chat_id: id, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
     if (!r.ok) console.error('DM failed for', id, JSON.stringify(r));
+    if (imsg) { const r2 = await tg('sendMessage', { chat_id: id, text: imsg, parse_mode: 'HTML', disable_web_page_preview: true }); if (!r2.ok) console.error('IFRS DM failed for', id, JSON.stringify(r2)); }
   }
   console.log('done', d);
 }

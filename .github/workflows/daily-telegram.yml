@@ -9,6 +9,10 @@ on:
         description: "Channel message id to edit with today rebuilt text (optional)"
         required: false
         type: string
+      cli_args:
+        description: "Extra CLI args for daily_telegram.mjs (optional, e.g. --ifrs-only or --delete @chat 9)"
+        required: false
+        type: string
 permissions:
   contents: write
 concurrency:
@@ -25,11 +29,12 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
           EDIT_MSG_ID: ${{ github.event.inputs.edit_msg_id }}
+          CLI_ARGS: ${{ github.event.inputs.cli_args }}
         run: |
           if [ "$EVENT_NAME" = "schedule" ] && [ "$SCHEDULE" != "0 5 * * *" ]; then
             node tools/daily_telegram.mjs --poll
           else
-            node tools/daily_telegram.mjs
+            node tools/daily_telegram.mjs $CLI_ARGS
           fi
       - name: Persist subscriber state
         if: always()

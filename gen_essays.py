@@ -55,7 +55,7 @@ function render(k){
     var id=k+'-'+i;
     h+='<div class="ecard"><div class="eq"><span class="enum">'+(i+1)+'</span>'+esc(L==='en'?e.qe:e.q)+'</div>'
      +'<textarea id="t-'+id+'" placeholder="'+(L==='en'?'Write your answer here...':'اكتب إجابتك هنا بأسلوبك...')+'"></textarea>'
-     +'<div class="ebtns"><button class="eshow" onclick="tog(\''+id+'\',this)">'+(L==='en'?'Show model answer':'اعرض الإجابة النموذجية')+'</button></div>'
+     +'<div class="ebtns"><button class="eshow" onclick="tog(\\''+id+'\\',this)">'+(L==='en'?'Show model answer':'اعرض الإجابة النموذجية')+'</button></div>'
      +'<div class="eans" id="a-'+id+'"><span class="badge">'+(L==='en'?'Model answer':'إجابة نموذجية')+'</span>'
      +'<div class="amodel">'+esc(L==='en'?e.ae:e.a)+'</div>'
      +'<h4>'+(L==='en'?'Key points the examiner looks for:':'نقاط التقييم — لو غطيتها تاخد الدرجة:')+'</h4><ul>'

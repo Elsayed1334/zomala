@@ -12,8 +12,8 @@ body='''<main><article class="p">
 </div>
 <div class="card" style="text-align:center">
 <h3 style="margin-top:0"><span class="ar">✈️ يوصلك كل صباح على تلجرام</span><span class="en">✈️ Get it every morning on Telegram</span></h3>
-<p><span class="ar">اشترك في البوت وهيبعتلك سؤال اليوم (زمالة + IFRS) أول بأول.</span><span class="en">Subscribe to the bot and it sends you the question of the day (SOCPA + IFRS) every morning.</span></p>
-<a class="btn w" href="https://t.me/ItqanSOCPA" target="_blank" rel="noopener"><span class="ar">اشترك في تلجرام @ItqanSOCPA</span><span class="en">Subscribe on Telegram @ItqanSOCPA</span></a>
+<p><span class="ar">اشترك في قناة «اتقان SOCPA» على تلجرام وهيوصلك سؤال الزمالة اليومي بالإجابة والتفسير كل صباح.</span><span class="en">Subscribe to the Itqan SOCPA Telegram channel and get the daily SOCPA fellowship question with answer and explanation every morning.</span></p>
+<a class="btn g" style="display:inline-block;background:#0e7c7b;color:#fff;font-weight:700;padding:10px 22px;border-radius:10px;text-decoration:none" href="https://t.me/ItqanSOCPA" target="_blank" rel="noopener"><span class="ar">✈️ اشترك في القناة: t.me/ItqanSOCPA</span><span class="en">✈️ Join the channel: t.me/ItqanSOCPA</span></a>
 </div>
 <p style="font-size:13px;color:#5b7186"><span class="ar">عايز تدريب أكتر؟</span><span class="en">Want more practice?</span> <a href="quiz.html"><span class="ar">اختبر نفسك</span><span class="en">Test yourself</span></a> · <a href="mock.html"><span class="ar">اختبار تجريبي</span><span class="en">Mock exam</span></a></p>
 </article></main>

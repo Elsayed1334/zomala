@@ -6,7 +6,12 @@ from outline import OUT
 from deep_fin_p1 import P1
 from deep_fin_p2 import P2
 from deep_fin_p3 import P3
+from deep_fin_x1 import X1
+from deep_fin_x2 import X2
+from deep_fin_x3 import X3
 TOPICS=P1+P2+P3
+X=X1+X2+X3
+assert len(X)==30
 assert len(TOPICS)==30, len(TOPICS)
 sid,ar,en='fin','المحاسبة المالية','Financial Accounting'
 def esc(s): return s.replace('&','&amp;').replace('<','&lt;').replace('>','&gt;')
@@ -16,6 +21,9 @@ alldata=[]
 for i,t in enumerate(TOPICS):
     tid='t%d'%(i+1)
     paras=''.join('<p class="ar">%s</p>'%esc(p) for p in t['p'])
+    xi=X[i]
+    paras+='<p class="ar">%s</p>'%esc(xi['x'])
+    paras+='<div class="ar" style="background:#fff8e6;border:1px solid #f6b73c55;border-radius:10px;padding:10px 14px;margin:8px 0;font-size:14.5px">%s</div>'%xi['ex']
     pts=''.join('<li>%s</li>'%esc(k) for k in t['k'])
     qs=''
     for j,q in enumerate(t['q']):

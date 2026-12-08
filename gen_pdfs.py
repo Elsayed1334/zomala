@@ -23,7 +23,21 @@ td,th{border:1px solid #0b3b5b33;padding:4px 8px}th{background:#eaf3fa;color:#0b
 for sid,(ar,en,topics) in OUT.items():
     rows=''.join('<tr><td>'+t[0]+'</td><td style="text-align:center;font-weight:700;color:#0e7c7b">'+t[2]+'</td></tr>' for t in topics)
     secs=''
-    for i,t in enumerate(topics):
+    if sid=='fin':
+        from deep_fin_p1 import P1
+        from deep_fin_p2 import P2
+        from deep_fin_p3 import P3
+        from deep_fin_x1 import X1
+        from deep_fin_x2 import X2
+        from deep_fin_x3 import X3
+        DT=P1+P2+P3; DX=X1+X2+X3
+        for i,dt in enumerate(DT):
+            secs+='<h2>'+str(i+1)+'. '+dt['t'][0]+'</h2>'
+            secs+='<ul>'+''.join('<li>'+k+'</li>' for k in dt['k'])+'</ul>'
+            secs+='<p style="font-size:10pt;background:#fff8e6;border-radius:6px;padding:6px 10px">'+DX[i]['ex']+'</p>'
+        secs='<h2>دليل المراجعة الشامل — 30 موضوعًا بأهم النقاط وأمثلة تطبيقية</h2>'+secs
+    else:
+     for i,t in enumerate(topics):
         body=re.sub(r'<[^>]+>','',EX[sid][i][0]).strip()
         paras=''.join('<p style="font-size:10.5pt;margin:4px 0">'+p+'</p>' for p in body.split('\n') if p.strip())
         secs+='<h2>'+t[0]+' <span class="w">'+t[2]+'</span></h2>'+paras+'<h3>الموضوعات الفرعية في المنهج الرسمي:</h3><ul>'+''.join('<li>'+x[0]+'</li>' for x in t[3])+'</ul>'

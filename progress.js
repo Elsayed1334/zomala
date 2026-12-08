@@ -2,7 +2,7 @@
 (function(){
  var KEY='zomala-progress-v1';
  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
- function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
+ function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}try{if(window.ZAUTH)window.ZAUTH.push()}catch(e){}}
  document.addEventListener('DOMContentLoaded',function(){
   var L=(document.documentElement.lang==='en')?'en':'ar';
   var m=location.pathname.match(/explain-([a-z]+)\.html/);

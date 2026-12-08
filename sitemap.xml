@@ -1,7 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://elsayed1334.github.io/zomala/index.html</loc><changefreq>weekly</changefreq></url>
-<url><loc>https://elsayed1334.github.io/zomala/subjects.html</loc><changefreq>weekly</changefreq></url>
-<url><loc>https://elsayed1334.github.io/zomala/guide.html</loc><changefreq>weekly</changefreq></url>
-<url><loc>https://elsayed1334.github.io/zomala/quiz.html</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://elsayed1334.github.io/zomala/index.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/subjects.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/quiz.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/mock.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/pdfs.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/guide.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/support.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/subj-fin.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/subj-mgr.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/subj-aud.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/subj-zakat.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/subj-law.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/subj-bus.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/explain-fin.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/explain-mgr.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/explain-aud.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/explain-zakat.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/explain-law.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/explain-bus.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/tree-fin.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/tree-mgr.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/tree-aud.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/tree-zakat.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/tree-law.html</loc></url>
+  <url><loc>https://elsayed1334.github.io/zomala/tree-bus.html</loc></url>
 </urlset>

@@ -1,0 +1,25 @@
+# -*- coding: utf-8 -*-
+from shared import *
+from explain import EX
+# ---------- explain-<id>.html ----------
+for sid,(ar,en,topics) in OUT.items():
+    body='<main><p><a href="subj-'+sid+'.html">← <span class="ar">'+ar+'</span><span class="en">'+en+'</span></a></p><h1><span class="ar">شرح '+ar+'</span><span class="en">'+en+' explained</span></h1><p class="ar">شرح مبسط من تأليفنا مبني على المنهج الرسمي المعلن من الهيئة (ملف «موضوعات اختبار الزمالة»). للتعمق أكثر ارجع لكتب الهيئة المعتمدة.</p><p class="en">Our own simplified explanation built on SOCPA\'s published syllabus. For depth, refer to SOCPA\'s official books.</p>'
+    for i,t in enumerate(topics):
+        body+='<article class="p" id="t'+str(i)+'" style="margin-top:18px"><h2><span class="ar">'+t[0]+' ('+t[2]+')</span><span class="en">'+t[1]+' ('+t[2]+')</span></h2><div class="ar">'+EX[sid][i][0]+'</div><div class="en">'+EX[sid][i][1]+'</div><h3 style="font-size:15px"><span class="ar">الموضوعات الفرعية في المنهج الرسمي:</span><span class="en">Official sub-topics:</span></h3><ul class="ar">'+''.join('<li>'+x[0]+'</li>' for x in t[3])+'</ul><ul class="en">'+''.join('<li>'+x[1]+'</li>' for x in t[3])+'</ul></article>'
+    body+='<div class="toolsrow" style="margin-top:18px"><a class="btn2" href="tree-'+sid+'.html"><span class="ar">🌳 شجرة الفهم</span><span class="en">🌳 Concept tree</span></a><a class="btn2" href="quiz.html?s='+sid+'"><span class="ar">🎯 اختبر نفسك في المادة</span><span class="en">🎯 Quiz this subject</span></a><a class="btn2" href="pdfs/'+sid+'-summary.pdf"><span class="ar">📄 ملخص PDF</span><span class="en">📄 PDF summary</span></a></div></main>'
+    open('explain-'+sid+'.html','w',encoding='utf-8').write(HEAD('explain-'+sid+'.html','شرح '+ar+' بالعربي وببساطة | زمالة',en+' explained simply | Zomala','شرح مبسط لمادة '+ar+' في زمالة الهيئة وفق المنهج الرسمي مع الموضوعات والأوزان','A simple explainer of '+en+' on the official syllabus with topics and weights')+body+FOOT)
+# ---------- tree-<id>.html ----------
+for sid,(ar,en,topics) in OUT.items():
+    branches=''
+    for t in topics:
+        leaves=''.join('<li><span class="ar">'+x[0]+'</span><span class="en">'+x[1]+'</span></li>' for x in t[3])
+        branches+='<li class="br"><details open><summary><span class="ar">'+t[0]+'</span><span class="en">'+t[1]+'</span> <b class="wt">'+t[2]+'</b></summary><ul>'+leaves+'</ul></details></li>'
+    body='<main><p><a href="subj-'+sid+'.html">← <span class="ar">'+ar+'</span><span class="en">'+en+'</span></a></p><h1><span class="ar">شجرة فهم: '+ar+'</span><span class="en">Concept tree: '+en+'</span></h1><p class="ar">الخريطة الكاملة لموضوعات المادة من المنهج الرسمي. ابدأ بالموضوعات الأعلى وزنًا (النسب بين القوسين)، وبعدين افتح كل فرع وشوف التفاصيل. اضغط على أي فرع لطيّه أو فتحه.</p><p class="en">The full topic map from the official syllabus. Start with the highest-weight topics, then open each branch. Click a branch to collapse or expand it.</p><div class="card"><ul class="tree">'+branches+'</ul></div><div class="toolsrow" style="margin-top:14px"><a class="btn2" href="explain-'+sid+'.html"><span class="ar">📖 الشرح المبسط</span><span class="en">📖 Explainer</span></a><a class="btn2" href="quiz.html?s='+sid+'"><span class="ar">🎯 أسئلة المادة</span><span class="en">🎯 Subject quiz</span></a></div></main>'
+    open('tree-'+sid+'.html','w',encoding='utf-8').write(HEAD('tree-'+sid+'.html','شجرة فهم '+ar+' | زمالة',en+' concept tree | Zomala','شجرة فهم وموضوعات مادة '+ar+' من المنهج الرسمي لزمالة الهيئة مع الأوزان','Concept tree of '+en+' from the official SOCPA syllabus with weights')+body+FOOT)
+# ---------- pdfs.html ----------
+cards=''
+for sid,(ar,en,topics) in OUT.items():
+    cards+='<div class="card"><h3><span class="ar">'+ar+'</span><span class="en">'+en+'</span></h3><p class="ar" style="font-size:14px">ملخص الموضوعات الرسمية وأوزانها مع أهم النقاط — صفحات قليلة للمراجعة السريعة.</p><p class="en" style="font-size:14px">Official topics and weights with the key points, a short revision summary.</p><a class="btn2" href="pdfs/'+sid+'-summary.pdf" download><span class="ar">⬇️ تحميل PDF</span><span class="en">⬇️ Download PDF</span></a> <a href="explain-'+sid+'.html"><span class="ar">أو اقرأ الشرح</span><span class="en">or read the explainer</span></a></div>'
+body='<main><h1><span class="ar">ملخصات المواد PDF</span><span class="en">Subject summaries (PDF)</span></h1><p class="ar">ملخص لكل مادة من المواد الست: الموضوعات الرسمية وأوزانها وأهم النقاط. من تأليفنا على المنهج الرسمي المعلن. حمّلها واطبعها وراجع منها قبل الامتحان.</p><p class="en">One summary per subject: official topics, weights and key points. Our own work on the published syllabus. Download, print and revise before the exam.</p><div class="grid">'+cards+'</div></main>'
+open('pdfs.html','w',encoding='utf-8').write(HEAD('pdfs.html','ملخصات زمالة SOCPA PDF | زمالة','SOCPA fellowship PDF summaries | Zomala','تحميل ملخصات PDF للمواد الست في اختبار زمالة الهيئة السعودية','Download PDF summaries for the six SOCPA fellowship subjects')+body+FOOT)
+print('build2 part1 done')

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-from gen_pages import HEAD,FOOT
+from shared import HEAD,FOOT
 
 def sec(h_ar,h_en,body_ar,body_en):
     return '<h2><span class="ar">'+h_ar+'</span><span class="en">'+h_en+'</span></h2>\n<p class="ar">'+body_ar+'</p>\n<p class="en">'+body_en+'</p>\n'

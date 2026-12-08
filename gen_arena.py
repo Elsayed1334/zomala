@@ -40,11 +40,16 @@ body='''<main><h1><span class="ar">🏆 ساحة التحدي</span><span class=
  <button class="btn g" id="qnext" style="margin-top:10px;display:none"><span class="ar">التالي</span><span class="en">Next</span></button>
 </div>
 <div id="qdone" style="display:none" class="card"></div>
+<div class="card" style="margin-top:16px"><h3>🗨️ <span class="ar">الشات المباشر — مجتمع الزمالة</span><span class="en">Live chat — fellowship community</span></h3>
+ <p class="ar" style="font-size:13px;color:#5b7186">دردشة مفتوحة لكل المذاكرين — باسمك المستعار فقط. مساحة محترمة: أي إساءة اضغط «إبلاغ». التحديث كل 10 ثوانٍ.</p>
+ <div id="chatlist" style="max-height:320px;overflow-y:auto;border:1px solid #0b3b5b18;border-radius:10px;padding:4px 12px;margin-bottom:10px;background:#fff"></div>
+ <div style="display:flex;gap:8px"><input id="chattext" maxlength="200" placeholder="اكتب رسالتك..." style="flex:1;font:inherit;font-size:14px;padding:8px 12px;border:1px solid #0b3b5b33;border-radius:8px"><button id="chatsend" class="btn g" style="font-size:14px;padding:8px 16px"><span class="ar">أرسل</span><span class="en">Send</span></button></div>
+</div>
 <div class="card" style="margin-top:16px"><h3>💬 <span class="ar">مجتمع المحاسبين — أسئلة ونقاش</span><span class="en">Accountants community — Q&amp;A wall</span></h3>
  <p class="ar" style="font-size:13px;color:#5b7186">اسأل سؤالًا محاسبيًا أو شارك معلومة. مساحة محترمة: أي محتوى مسيء اضغط «إبلاغ» بجواره.</p>
  <div style="display:flex;gap:8px;margin-bottom:10px"><input id="wtext" placeholder="اكتب سؤالك أو مشاركتك..." style="flex:1;font:inherit;font-size:14px;padding:8px 12px;border:1px solid #0b3b5b33;border-radius:8px"><button id="wpost" class="btn g" style="font-size:14px;padding:8px 16px"><span class="ar">انشر</span><span class="en">Post</span></button></div>
  <div id="wlist"></div>
 </div></main>
-<script src="arena.js?v=2"></script>'''
+<script src="arena.js?v=2"></script><script src="chat.js?v=1"></script>'''
 open('arena.html','w',encoding='utf-8').write(HEAD('arena.html','ساحة التحدي — نقاط وتحديات ومتصدرون | إتقان SOCPA','Challenge arena — points, challenges, leaderboard | Itqan SOCPA','تحديات يومية وامتحانات مختلطة وبالوقت ونقاط ومتصدرون لزمالة الهيئة','Daily challenges, mixed and timed exams, points and leaderboard for SOCPA fellowship',ld)+body+FOOT)
 print('arena.html done')

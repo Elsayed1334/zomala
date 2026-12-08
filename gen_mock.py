@@ -39,12 +39,12 @@ document.getElementById('start').onclick=function(){
 function tick(){var m=Math.floor(left/60),s=left%60;
  document.getElementById('timer').textContent='⏱ '+m+':'+(s<10?'0':'')+s;
  if(left<=0){clearInterval(timerInt);finish()}left--}
-function show(){var q=cur[idx];var l=L();
+function show(){function OT(op,l){return op[l]!==undefined?op[l]:op[l==='ar'?0:1]}var q=cur[idx];var l=L();
  document.getElementById('prog').textContent=(l==='ar'?'سؤال ':'Q ')+(idx+1)+' / '+cur.length;
  document.getElementById('q').textContent=q[l];
  var o=document.getElementById('opts');o.innerHTML='';
  q.o.forEach(function(op,i){var b=document.createElement('button');b.className='optb';if(picks[idx]===i)b.classList.add('sel');
-  b.textContent=op[l];b.onclick=function(){picks[idx]=i;document.querySelectorAll('.optb').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel')};o.appendChild(b)});
+  b.textContent=OT(op,l);b.onclick=function(){picks[idx]=i;document.querySelectorAll('.optb').forEach(function(x){x.classList.remove('sel')});b.classList.add('sel')};o.appendChild(b)});
  var nb=document.getElementById('next');
  nb.innerHTML=idx+1<cur.length?(l==='ar'?'التالي':'Next'):(l==='ar'?'إنهاء وتصحيح':'Finish & mark')}
 document.getElementById('next').onclick=function(){if(idx+1<cur.length){idx++;show()}else{clearInterval(timerInt);finish()}};
@@ -67,7 +67,7 @@ function finish(){var l=L();document.getElementById('quiz').style.display='none'
  document.getElementById('resmsg').insertAdjacentHTML('afterend',chhtml);
  document.getElementById('resmsg').textContent=p>=60?(l==='ar'?'🎉 اجتزت المحاكاة (60%)! راجع أخطاءك بالأسفل وحافظ على المستوى.':'🎉 You passed the 60% mark! Review your mistakes below and keep it up.'):(l==='ar'?'تحت الاجتياز — راجع الشرح وشجرة الفهم للمواضيع اللي غلطت فيها وجرب تاني.':'Below the pass mark — review the explainer and tree for your weak topics and retry.');
  document.getElementById('review').innerHTML=cur.map(function(q,i){var good=picks[i]===q.c;
-  return '<div style="border-top:1px solid #0b3b5b18;padding:10px 0"><b>'+(i+1)+'. '+q[l]+'</b><div style="margin-top:4px;font-weight:700;color:'+(good?'#0e7c7b':'#c0392b')+'">'+(good?'✅':'❌')+' '+(picks[i]>=0?q.o[picks[i]][l]:(l==='ar'?'بدون إجابة':'No answer'))+'</div>'+(good?'':'<div style="color:#0e7c7b;font-weight:700">✅ '+q.o[q.c][l]+'</div>')+'<div style="font-size:14px;color:#5b7186">'+(q.x[l]!==undefined?q.x[l]:q.x[l==='ar'?0:1])+'</div></div>'}).join('')}
+  return '<div style="border-top:1px solid #0b3b5b18;padding:10px 0"><b>'+(i+1)+'. '+q[l]+'</b><div style="margin-top:4px;font-weight:700;color:'+(good?'#0e7c7b':'#c0392b')+'">'+(good?'✅':'❌')+' '+(picks[i]>=0?OT(q.o[picks[i]],l):(l==='ar'?'بدون إجابة':'No answer'))+'</div>'+(good?'':'<div style="color:#0e7c7b;font-weight:700">✅ '+OT(q.o[q.c],l)+'</div>')+'<div style="font-size:14px;color:#5b7186">'+(q.x[l]!==undefined?q.x[l]:q.x[l==='ar'?0:1])+'</div></div>'}).join('')}
 </script>'''
 open('mock.html','w',encoding='utf-8').write(HEAD('mock.html','اختبار تجريبي محاكي للزمالة | إتقان SOCPA','SOCPA fellowship mock exam | Itqan SOCPA','محاكاة امتحان زمالة الهيئة بوقت ودرجة اجتياز 60% لكل مادة أو مزيج شامل','Timed SOCPA fellowship mock exam with a 60% pass mark per subject or mixed',ld)+body+FOOT)
 print('mock done')

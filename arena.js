@@ -53,7 +53,7 @@ function start(m){
 function tick(){var m=Math.floor(left/60),s=left%60;
  document.getElementById('qtimer').textContent='⏱ '+m+':'+(s<10?'0':'')+s;
  if(left<=0){clearInterval(timerInt);finish()}left--}
-function show(){
+function show(){function OT(op,l){return op[l]!==undefined?op[l]:op[l==='ar'?0:1]}
  var q=qs[cur[idx]],l=L();
  document.getElementById('qprog').textContent=(l==='ar'?'سؤال ':'Q ')+(idx+1)+' / '+cur.length+(mode==='daily'?' · 🎯 2x':'');
  document.getElementById('qq').textContent=q[l];
@@ -62,7 +62,7 @@ function show(){
  var o=document.getElementById('qopts');o.innerHTML='';
  q.o.forEach(function(op,i){var b=document.createElement('button');
   b.style.cssText='display:block;width:100%;text-align:start;margin:6px 0;padding:10px 12px;border:1px solid #0b3b5b33;border-radius:10px;background:#fff;cursor:pointer;font:inherit';
-  b.textContent=op[l];
+  b.textContent=OT(op,l);
   b.onclick=function(){answer(i,b)};o.appendChild(b)});
 }
 function answer(i,b){

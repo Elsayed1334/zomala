@@ -40,7 +40,7 @@
  }
  document.addEventListener('DOMContentLoaded',function(){
   var el=document.createElement('div');el.id='zpW';
-  el.style.cssText='position:fixed;bottom:14px;inset-inline-end:14px;z-index:9999;background:linear-gradient(90deg,#b8860b,#d4a017);color:#fff;border-radius:999px;padding:7px 14px;font-size:12.5px;font-family:inherit;box-shadow:0 4px 14px rgba(0,0,0,.25);direction:rtl';
+  el.style.cssText='position:fixed;bottom:10px;inset-inline-end:10px;z-index:9999;background:linear-gradient(90deg,#b8860b,#d4a017);color:#fff;border-radius:999px;padding:3px 9px;font-size:10.5px;line-height:1.4;font-family:inherit;box-shadow:0 2px 8px rgba(0,0,0,.22);direction:rtl;opacity:.92';
   document.body.appendChild(el);paint();
  });
  window.ZP={

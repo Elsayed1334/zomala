@@ -4,15 +4,15 @@ from data import SUBJ,BANK
 from outline import OUT
 from bank2 import EXTRA,BUS_NEW
 CANON='https://elsayed1334.github.io/zomala/'
-V=2
+V=3
 def bank(k):
     return (BUS_NEW if k=="bus" else BANK[k]+EXTRA[k])
 def allq():
     out=[]
     for k in OUT: out+=[(k,q) for q in bank(k)]
     return out
-NAV='''<header class="top"><div class="nav"><a class="brand" href="index.html"><span class="ar">🎓 زمالة SOCPA</span><span class="en">🎓 SOCPA Fellowship</span><small class="brandtag"><span class="ar">دليلك للمذاكرة بالعربي</span><span class="en">Your Arabic study companion</span></small></a><span class="sp"></span>
-<a class="l" href="subjects.html"><span class="ar">المواد</span><span class="en">Subjects</span></a><a class="l" href="quiz.html"><span class="ar">اختبر نفسك</span><span class="en">Quiz</span></a><a class="l" href="mock.html"><span class="ar">اختبار تجريبي</span><span class="en">Mock exam</span></a><a class="l" href="pdfs.html"><span class="ar">ملخصات PDF</span><span class="en">PDF notes</span></a><a class="l" href="guide.html"><span class="ar">التسجيل والحجز</span><span class="en">Registration</span></a><a class="l" href="support.html"><span class="ar">ادعمنا</span><span class="en">Support us</span></a><button class="lang" id="lg">English</button></div></header>
+NAV='''<header class="top"><div class="nav"><a class="brand" href="index.html"><span class="ar">🎓 إتقان SOCPA</span><span class="en">🎓 Itqan SOCPA</span><small class="brandtag"><span class="ar">زمالة الهيئة بالعربي وببساطة</span><span class="en">SOCPA Fellowship in Arabic</span></small></a><span class="sp"></span>
+<a class="l" href="subjects.html"><span class="ar">المواد</span><span class="en">Subjects</span></a><a class="l" href="quiz.html"><span class="ar">اختبر نفسك</span><span class="en">Quiz</span></a><a class="l" href="mock.html"><span class="ar">اختبار تجريبي</span><span class="en">Mock exam</span></a><a class="l" href="pdfs.html"><span class="ar">ملخصات PDF</span><span class="en">PDF notes</span></a><a class="l" href="guide.html"><span class="ar">التسجيل والحجز</span><span class="en">Registration</span></a><a class="l" href="support.html"><span class="ar">ادعمنا</span><span class="en">Support us</span></a><a class="l" href="https://itqan-ifrs.com/"><span class="ar">إتقان IFRS</span><span class="en">Itqan IFRS</span></a><button class="lang" id="lg">English</button></div></header>
 <a id="zcd" href="guide.html" style="display:block;background:linear-gradient(90deg,#123,#0e7c7b);color:#fff;text-align:center;padding:10px 14px;font-size:14px;text-decoration:none"><b>⏳</b></a>
 '''
 def HEAD(path,ta,te,da,de,ld=''):
@@ -22,5 +22,5 @@ def HEAD(path,ta,te,da,de,ld=''):
 <link rel="canonical" href="'''+CANON+path+'''"><link rel="stylesheet" href="site.css?v='''+str(V)+'''"><script src="site.js?v='''+str(V)+'''"></script>
 '''+ld+'''</head><body>
 '''+NAV
-FOOT='''<footer><div class="in"><p><span class="ar">«زمالة» موقع مذاكرة مستقل من إعداد محاسبين، مش تابع للهيئة السعودية للمراجعين والمحاسبين (SOCPA). المحتوى ملخصات وشرح مبسط من تأليفنا مبني على المنهج الرسمي المعلن، والمرجع النهائي دائمًا موقع الهيئة socpa.org.sa وكتبها المعتمدة.</span><span class="en">Zomala is an independent study site, not affiliated with SOCPA. Content is our own simplified explanation built on the published official syllabus; the official socpa.org.sa site and books are always the final reference.</span></p>
-<p><a href="https://socpa.org.sa"><span class="ar">الموقع الرسمي للهيئة</span><span class="en">Official SOCPA site</span></a> · <a href="support.html"><span class="ar">ادعم الموقع</span><span class="en">Support the site</span></a> · <a href="https://github.com/Elsayed1334/zomala/issues"><span class="ar">تواصل</span><span class="en">Contact</span></a></p></div></footer></body></html>'''
+FOOT='''<footer><div class="in"><p><span class="ar">«إتقان SOCPA» موقع مذاكرة مستقل من إعداد محاسبين، مش تابع للهيئة السعودية للمراجعين والمحاسبين (SOCPA). المحتوى ملخصات وشرح مبسط من تأليفنا مبني على المنهج الرسمي المعلن، والمرجع النهائي دائمًا موقع الهيئة socpa.org.sa وكتبها المعتمدة.</span><span class="en">Itqan SOCPA is an independent study site, not affiliated with SOCPA. Content is our own simplified explanation built on the published official syllabus; the official socpa.org.sa site and books are always the final reference.</span></p>
+<p><a href="https://itqan-ifrs.com/"><span class="ar">إتقان IFRS (معايير دولية)</span><span class="en">Itqan IFRS</span></a> · <a href="https://socpa.org.sa"><span class="ar">الموقع الرسمي للهيئة</span><span class="en">Official SOCPA site</span></a> · <a href="support.html"><span class="ar">ادعم الموقع</span><span class="en">Support the site</span></a> · <a href="https://github.com/Elsayed1334/zomala/issues"><span class="ar">تواصل</span><span class="en">Contact</span></a></p></div></footer></body></html>'''

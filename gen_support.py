@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 from shared import *
 body='''<main><h1><span class="ar">💛 ادعم الموقع والتطبيق</span><span class="en">💛 Support the site and app</span></h1>
-<p class="ar">«زمالة» موقع مجاني بالكامل: شرح وملخصات وأسئلة واختبارات تجريبية — من غير اشتراكات ولا إعلانات مزعجة. لو المحتوى فادك، دعمك بيساعدنا نغطي تكاليف الاستضافة والتطوير ونضيف محتوى وأسئلة أكتر. أي مبلغ بيفرق.</p>
-<p class="en">Zomala is completely free: explainers, summaries, questions and mock exams, with no subscriptions. If the content helped you, your support covers hosting and development and helps us add more. Any amount makes a difference.</p>
+<p class="ar">«إتقان SOCPA» موقع مجاني بالكامل: شرح وملخصات وأسئلة واختبارات تجريبية — من غير اشتراكات ولا إعلانات مزعجة. لو المحتوى فادك، دعمك بيساعدنا نغطي تكاليف الاستضافة والتطوير ونضيف محتوى وأسئلة أكتر. أي مبلغ بيفرق.</p>
+<p class="en">Itqan SOCPA is completely free: explainers, summaries, questions and mock exams, with no subscriptions. If the content helped you, your support covers hosting and development and helps us add more. Any amount makes a difference.</p>
 <div class="card supcard"><h3><span class="ar">🏦 التحويل البنكي</span><span class="en">🏦 Bank transfer</span></h3>
 <div class="bankrow"><div><div class="lbl"><span class="ar">اسم المستفيد</span><span class="en">Beneficiary</span></div><div class="val">السيد ابراهيم السيد اسماعيل</div></div><button class="cpb" data-cp="السيد ابراهيم السيد اسماعيل">نسخ</button></div>
 <div class="bankrow"><div><div class="lbl"><span class="ar">البنك</span><span class="en">Bank</span></div><div class="val">مصرف الراجحي · Al Rajhi</div></div></div>
@@ -16,5 +16,5 @@ body='''<main><h1><span class="ar">💛 ادعم الموقع والتطبيق</
 document.querySelectorAll('.cpb').forEach(function(b){b.onclick=function(){var t=b.getAttribute('data-cp');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='✅'}).catch(function(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();b.textContent='✅'});setTimeout(function(){b.textContent='نسخ'},1500)}});
 document.querySelectorAll('.amt').forEach(function(b){b.onclick=function(){document.querySelectorAll('.amt').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var a=b.getAttribute('data-a');var L=document.documentElement.lang;var m=document.getElementById('amsg');var t=document.getElementById('thx');if(a==='0'){m.textContent=L==='ar'?'حوّل أي مبلغ يناسبك على الآيبان بالأعلى 👆':'Transfer any amount to the IBAN above 👆'}else{m.textContent=L==='ar'?('للتحويل '+a+' ريال: انسخ الآيبان بالأعلى وافتح تطبيق بنكك 🙏'):('To give '+a+' SAR: copy the IBAN above and open your bank app 🙏')}t.style.display='block'}});
 </script>'''
-open('support.html','w',encoding='utf-8').write(HEAD('support.html','ادعم موقع زمالة | زمالة SOCPA','Support Zomala | Zomala','ادعم موقع زمالة المجاني لمساعدتنا على تطوير المحتوى والأسئلة','Support the free Zomala site to help us grow the content and question bank')+body+FOOT)
+open('support.html','w',encoding='utf-8').write(HEAD('support.html','ادعم موقع إتقان SOCPA | إتقان SOCPA','Support Itqan SOCPA | Itqan SOCPA','ادعم موقع إتقان SOCPA المجاني لمساعدتنا على تطوير المحتوى والأسئلة','Support the free Itqan SOCPA site to help us grow the content and question bank')+body+FOOT)
 print('support done')

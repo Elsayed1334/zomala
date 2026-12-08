@@ -30,7 +30,7 @@ for sid,(ar,en,topics) in OUT.items():
     html='''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'''+CSS+'''</head><body>
 <div class="hdr"><div class="logo">🎓</div><div><h1>ملخص مادة '''+ar+'''</h1><small>زمالة الهيئة السعودية للمراجعين والمحاسبين — SOCPA Fellowship</small></div></div>
 <h2>الموضوعات الرئيسية وأوزانها في الامتحان</h2><table><tr><th>الموضوع الرئيسي</th><th>الوزن التقريبي</th></tr>'''+rows+'''</table>'''+secs+'''
-<div class="note">📌 هذا الملخص من تأليف موقع «زمالة» مبني على المنهج الرسمي المعلن من الهيئة (ملف «موضوعات اختبار الزمالة»)، وهو للمراجعة السريعة ولا يغني عن كتب الهيئة المعتمدة والموقع الرسمي socpa.org.sa.</div>
+<div class="note">📌 هذا الملخص من تأليف موقع «إتقان SOCPA» مبني على المنهج الرسمي المعلن من الهيئة (ملف «موضوعات اختبار الزمالة»)، وهو للمراجعة السريعة ولا يغني عن كتب الهيئة المعتمدة والموقع الرسمي socpa.org.sa.</div>
 <div class="ft"><span>elsayed1334.github.io/zomala</span><span>ملخص مادة '''+ar+''' — 2026</span></div></body></html>'''
     open('/tmp/pdf-'+sid+'.html','w',encoding='utf-8').write(html)
     subprocess.run(['google-chrome','--headless','--disable-gpu','--no-sandbox','--no-pdf-header-footer','--print-to-pdf=pdfs/'+sid+'-summary.pdf','/tmp/pdf-'+sid+'.html'],check=True,capture_output=True)

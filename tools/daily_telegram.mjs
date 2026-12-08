@@ -76,6 +76,18 @@ async function main() {
 
   if (POLL_ONLY) return;
 
+  // 1b) edit mode: rebuild today's message and edit an existing channel post
+  const EDIT_ID = (process.env.EDIT_MSG_ID || '').trim();
+  if (EDIT_ID) {
+    const d0 = riyadhDate();
+    const z0 = loadZomala();
+    const q0 = z0.qs[pickIndex(d0, z0.qs.length)];
+    const m0 = fmt('📅 سؤال اليوم — زمالة SOCPA (' + d0 + ')', q0, 'https://elsayed1334.github.io/zomala/daily.html');
+    const ed = await tg('editMessageText', { chat_id: CHANNEL, message_id: +EDIT_ID, text: m0, parse_mode: 'HTML', disable_web_page_preview: true });
+    console.log('edit result:', JSON.stringify(ed).slice(0, 300));
+    return;
+  }
+
   // 2) today's question (SOCPA; IFRS joins when its daily lands)
   const d = riyadhDate();
   const z = loadZomala();
@@ -85,7 +97,7 @@ async function main() {
   // 3) channel post (bot must be channel admin)
   const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
   if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(ch));
-  else console.log('channel message id:', ch.result.message_id);
+  else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
 
   // 4) DM subscribers
   for (const id of st.subs) {

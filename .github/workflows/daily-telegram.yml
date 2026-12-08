@@ -4,6 +4,11 @@ on:
     - cron: '0 5 * * *'      # 08:00 Asia/Riyadh: poll subs + send today's question
     - cron: '5-55/15 * * * *' # every 15 min: poll new /start-/stop subscribers
   workflow_dispatch:
+    inputs:
+      edit_msg_id:
+        description: 'Channel message id to edit with today's rebuilt text (optional)'
+        required: false
+        type: string
 permissions:
   contents: write
 concurrency:
@@ -19,6 +24,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           EVENT_NAME: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
+          EDIT_MSG_ID: ${{ github.event.inputs.edit_msg_id }}
         run: |
           if [ "$EVENT_NAME" = "schedule" ] && [ "$SCHEDULE" != "0 5 * * *" ]; then
             node tools/daily_telegram.mjs --poll

@@ -40,3 +40,11 @@ document.addEventListener('DOMContentLoaded',function(){
   sync();
  };
 });
+
+/* grouped nav menu toggle */
+document.addEventListener('DOMContentLoaded',function(){
+ var b=document.getElementById('navbtn'),m=document.getElementById('navmenu');if(!b||!m)return;
+ b.onclick=function(e){e.stopPropagation();m.classList.toggle('open')};
+ document.addEventListener('click',function(e){if(m.classList.contains('open')&&!m.contains(e.target))m.classList.remove('open')});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')m.classList.remove('open')});
+});

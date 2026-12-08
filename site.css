@@ -87,3 +87,14 @@ html[data-theme=dark] [style*="color:#0b3b5b"]{color:#9fc6e8!important}
 html[data-theme=dark] [style*="color:#0e7c7b"]{color:#2dd4bf!important}
 html[data-theme=dark] #dmt{color:#f6b73c;border-color:#ffffff33}
 #dmt{background:transparent;border:1.5px solid #0b3b5b33;border-radius:99px;font-size:15px;padding:6px 11px;cursor:pointer;font:inherit}
+/* grouped nav menu */
+.prim{display:flex;gap:14px;align-items:center}
+.mpanel{display:none;border-top:1px solid #e2e8f0;background:#fff}
+.mpanel.open{display:block}
+.mpanel .mw{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:6px 24px;padding:14px 16px}
+.mpanel .mg b{display:block;color:var(--teal);font-size:13px;margin-bottom:4px}
+.mpanel .mg a.l{display:block;text-decoration:none;font-weight:600;color:var(--navy);padding:5px 0;font-size:15px}
+.tlinks a{white-space:nowrap}
+@media(max-width:900px){.prim{display:none}.mpanel .mw{grid-template-columns:1fr 1fr}}
+html[data-theme=dark] .mpanel{background:#12283a;border-color:#24405a}
+html[data-theme=dark] .mpanel .mg a.l{color:#9fc6e8}

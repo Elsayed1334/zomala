@@ -45,6 +45,6 @@ body='''<main><h1><span class="ar">🏆 ساحة التحدي</span><span class=
  <div style="display:flex;gap:8px;margin-bottom:10px"><input id="wtext" placeholder="اكتب سؤالك أو مشاركتك..." style="flex:1;font:inherit;font-size:14px;padding:8px 12px;border:1px solid #0b3b5b33;border-radius:8px"><button id="wpost" class="btn g" style="font-size:14px;padding:8px 16px"><span class="ar">انشر</span><span class="en">Post</span></button></div>
  <div id="wlist"></div>
 </div></main>
-<script src="arena.js?v=1"></script>'''
+<script src="arena.js?v=2"></script>'''
 open('arena.html','w',encoding='utf-8').write(HEAD('arena.html','ساحة التحدي — نقاط وتحديات ومتصدرون | إتقان SOCPA','Challenge arena — points, challenges, leaderboard | Itqan SOCPA','تحديات يومية وامتحانات مختلطة وبالوقت ونقاط ومتصدرون لزمالة الهيئة','Daily challenges, mixed and timed exams, points and leaderboard for SOCPA fellowship',ld)+body+FOOT)
 print('arena.html done')

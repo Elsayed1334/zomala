@@ -49,5 +49,5 @@ function finish(){var l=L();document.getElementById('quiz').style.display='none'
  var r=document.getElementById('review');
  r.innerHTML=cur.map(function(q,i){return '<div style="border-top:1px solid #0b3b5b18;padding:10px 0"><b>'+(i+1)+'. '+q[l]+'</b><div style="color:#0e7c7b;font-weight:700;margin-top:4px">✅ '+q.o[q.c][l]+'</div><div style="font-size:14px;color:#5b7186">'+q.x[l]+'</div></div>'}).join('')}
 </script>'''
-open('quiz.html','w',encoding='utf-8').write(HEAD('quiz.html','اختبر نفسك في مواد الزمالة | زمالة','Fellowship practice quiz | Zomala','أسئلة اختيار من متعدد لمواد زمالة الهيئة الست بتصحيح فوري وتفسير','Multiple-choice practice for the six SOCPA fellowship subjects with instant marking')+body+FOOT)
+open('quiz.html','w',encoding='utf-8').write(HEAD('quiz.html','اختبر نفسك في مواد الزمالة | زمالة','Fellowship practice quiz | Zomala','أسئلة اختيار من متعدد لمواد زمالة الهيئة الست بتصحيح فوري وتفسير','Multiple-choice practice for the six SOCPA fellowship subjects with instant marking',ld)+body+FOOT)
 print('quiz done')

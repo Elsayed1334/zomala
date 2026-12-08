@@ -57,5 +57,5 @@ function finish(){var l=L();document.getElementById('quiz').style.display='none'
  document.getElementById('review').innerHTML=cur.map(function(q,i){var good=picks[i]===q.c;
   return '<div style="border-top:1px solid #0b3b5b18;padding:10px 0"><b>'+(i+1)+'. '+q[l]+'</b><div style="margin-top:4px;font-weight:700;color:'+(good?'#0e7c7b':'#c0392b')+'">'+(good?'✅':'❌')+' '+(picks[i]>=0?q.o[picks[i]][l]:(l==='ar'?'بدون إجابة':'No answer'))+'</div>'+(good?'':'<div style="color:#0e7c7b;font-weight:700">✅ '+q.o[q.c][l]+'</div>')+'<div style="font-size:14px;color:#5b7186">'+q.x[l]+'</div></div>'}).join('')}
 </script>'''
-open('mock.html','w',encoding='utf-8').write(HEAD('mock.html','اختبار تجريبي محاكي للزمالة | زمالة','SOCPA fellowship mock exam | Zomala','محاكاة امتحان زمالة الهيئة بوقت ودرجة اجتياز 60% لكل مادة أو مزيج شامل','Timed SOCPA fellowship mock exam with a 60% pass mark per subject or mixed')+body+FOOT)
+open('mock.html','w',encoding='utf-8').write(HEAD('mock.html','اختبار تجريبي محاكي للزمالة | زمالة','SOCPA fellowship mock exam | Zomala','محاكاة امتحان زمالة الهيئة بوقت ودرجة اجتياز 60% لكل مادة أو مزيج شامل','Timed SOCPA fellowship mock exam with a 60% pass mark per subject or mixed',ld)+body+FOOT)
 print('mock done')

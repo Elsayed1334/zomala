@@ -98,3 +98,5 @@ html[data-theme=dark] #dmt{color:#f6b73c;border-color:#ffffff33}
 @media(max-width:900px){.prim{display:none}.mpanel .mw{grid-template-columns:1fr 1fr}}
 html[data-theme=dark] .mpanel{background:#12283a;border-color:#24405a}
 html[data-theme=dark] .mpanel .mg a.l{color:#9fc6e8}
+
+.card .btn.w{background:var(--navy);color:#fff;border-color:transparent}

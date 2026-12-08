@@ -37,6 +37,17 @@ for sid,(ar,en,topics) in OUT.items():
             secs+='<ul>'+''.join('<li>'+k+'</li>' for k in dt['k'])+'</ul>'
             secs+='<p style="font-size:10pt;background:#fff8e6;border-radius:6px;padding:6px 10px">'+DX[i]['ex']+'</p>'
         secs='<h2>دليل المراجعة الشامل — 35 موضوعًا بأهم النقاط وأمثلة تطبيقية</h2>'+secs
+    elif sid=='mgr':
+        from deep_mgr_p1 import P1 as M1
+        from deep_mgr_p2 import P2 as M2
+        from deep_mgr_p3 import P3 as M3
+        from deep_mgr_x import X as MX
+        DT=M1+M2+M3
+        for i,dt in enumerate(DT):
+            secs+='<h2>'+str(i+1)+'. '+dt['t'][0]+'</h2>'
+            secs+='<ul>'+''.join('<li>'+k+'</li>' for k in dt['k'])+'</ul>'
+            secs+='<p style="font-size:10pt;background:#fff8e6;border-radius:6px;padding:6px 10px">'+MX[i]['ex']+'</p>'
+        secs='<h2>دليل المراجعة الشامل — 27 موضوعًا بأهم النقاط وأمثلة تطبيقية</h2>'+secs
     else:
      for i,t in enumerate(topics):
         body=re.sub(r'<[^>]+>','',EX[sid][i][0]).strip()

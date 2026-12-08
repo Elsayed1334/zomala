@@ -48,17 +48,19 @@
   }).catch(function(){});
  }
  var pt=null;
+ function pushNow(withPts){
+  if(!A||!A.email)return Promise.resolve();
+  return tok().then(function(t){
+   var Ld=ldGet();
+   var fields={email:{stringValue:A.email},name:{stringValue:Ld.name||'ضيف'},data:{stringValue:JSON.stringify(pgGet())},updated:{integerValue:String(Date.now())}};
+   if(withPts){fields.points={integerValue:String(Ld.pts||0)};fields.streak={integerValue:String(Ld.streak||0)};fields.lastDay={stringValue:Ld.lastDay||''}}
+   return fetch(DOC(),{method:'PATCH',headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({fields:fields})});
+  }).catch(function(){});
+ }
  function push(withPts){
   if(!A||!A.email)return;
   clearTimeout(pt);
-  pt=setTimeout(function(){
-   tok().then(function(t){
-    var Ld=ldGet();
-    var fields={email:{stringValue:A.email},name:{stringValue:Ld.name||'ضيف'},data:{stringValue:JSON.stringify(pgGet())},updated:{integerValue:String(Date.now())}};
-    if(withPts){fields.points={integerValue:String(Ld.pts||0)};fields.streak={integerValue:String(Ld.streak||0)};fields.lastDay={stringValue:Ld.lastDay||''}}
-    return fetch(DOC(),{method:'PATCH',headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({fields:fields})});
-   }).catch(function(){});
-  },1200);
+  pt=setTimeout(function(){pushNow(withPts)},1200);
  }
  // Google OAuth redirect مباشر (من غير firebaseapp handler)
  function gsign(){
@@ -77,7 +79,7 @@
    sessionStorage.removeItem('zomala-gnonce');
    idt('accounts:signInWithIdp',{postBody:'id_token='+encodeURIComponent(idtok)+'&providerId=google.com',requestUri:'https://elsayed1334.github.io/zomala/',returnSecureToken:true}).then(function(j){
     A=null;setAuth(j);A.ver=true;saveA();
-    pull().then(function(){toast(pick('تم تسجيل الدخول بـ Google ✅','Signed in with Google ✅'));setTimeout(function(){location.reload()},900)});
+    pull().then(function(){return pushNow(true)}).then(function(){toast(pick('تم تسجيل الدخول بـ Google ✅','Signed in with Google ✅'));location.reload()});
    }).catch(function(x){toast(emsg(x.message))});
   }catch(e){}
  })();
@@ -118,8 +120,8 @@
   var wrap=function(sel,fn){var e=card.querySelector(sel);if(e)e.onclick=function(){e.disabled=true;Promise.resolve().then(fn).catch(function(x){m(emsg(x.message))}).then(function(){e.disabled=false})}};
   var x=card.querySelector('#zax');x.onclick=close;
   var cred=function(){return {email:card.querySelector('#zae').value.trim(),password:card.querySelector('#zap').value}};
-  wrap('#zars',function(){var c=cred();return idt('accounts:signUp',Object.assign({returnSecureToken:true},c)).then(function(j){A=null;setAuth(j);A.ver=false;saveA();return idt('accounts:sendOobCode',{requestType:'VERIFY_EMAIL',idToken:j.idToken}).catch(function(){})}).then(function(){push(true);close();toast(pick('تم إنشاء حسابك ✅ بعتنا لينك التفعيل على إيميلك','Account created ✅ Verification link sent'));setTimeout(function(){location.reload()},900)})});
-  wrap('#zali',function(){var c=cred();return idt('accounts:signInWithPassword',Object.assign({returnSecureToken:true},c)).then(function(j){A=null;setAuth(j);saveA();return checkVer().then(function(){return pull()}).then(function(){close();toast(pick('تم تسجيل الدخول ✅','Signed in ✅'));setTimeout(function(){location.reload()},900)})})});
+  wrap('#zars',function(){var c=cred();return idt('accounts:signUp',Object.assign({returnSecureToken:true},c)).then(function(j){A=null;setAuth(j);A.ver=false;saveA();return idt('accounts:sendOobCode',{requestType:'VERIFY_EMAIL',idToken:j.idToken}).catch(function(){})}).then(function(){close();toast(pick('تم إنشاء حسابك ✅ بعتنا لينك التفعيل على إيميلك','Account created ✅ Verification link sent'));pushNow(true).then(function(){location.reload()})})});
+  wrap('#zali',function(){var c=cred();return idt('accounts:signInWithPassword',Object.assign({returnSecureToken:true},c)).then(function(j){A=null;setAuth(j);saveA();return checkVer().then(function(){return pull()}).then(function(){return pushNow(true)}).then(function(){close();toast(pick('تم تسجيل الدخول ✅','Signed in ✅'));location.reload()})})});
   wrap('#zagg',function(){gsign()});
   wrap('#zafp',function(){var e=card.querySelector('#zae').value.trim();return idt('accounts:sendOobCode',{requestType:'PASSWORD_RESET',email:e}).then(function(){m(pick('بعتنا لينك تغيير كلمة السر','Password reset link sent'))})});
   wrap('#zare',function(){return tok().then(function(t){return idt('accounts:sendOobCode',{requestType:'VERIFY_EMAIL',idToken:t})}).then(function(){m(pick('اتبعت تاني','Sent again'))})});

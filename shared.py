@@ -1,3 +1,4 @@
+from bank3 import DEEPBANK
 # -*- coding: utf-8 -*-
 import sys; sys.path.insert(0,'/downloads/zomala')
 from data import SUBJ,BANK
@@ -6,7 +7,7 @@ from bank2 import EXTRA,BUS_NEW
 CANON='https://elsayed1334.github.io/zomala/'
 V=4
 def bank(k):
-    return (BUS_NEW if k=="bus" else BANK[k]+EXTRA[k])
+    return (BUS_NEW if k=="bus" else BANK[k]+EXTRA[k]+DEEPBANK.get(k,[]))
 def allq():
     out=[]
     for k in OUT: out+=[(k,q) for q in bank(k)]

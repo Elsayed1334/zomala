@@ -37,9 +37,17 @@ body=('<main><h1><span class="ar">شرح مادة %s — كل الموضوعات
 'document.querySelectorAll(".dopt").forEach(function(b){b.onclick=function(){var q=document.getElementById(b.dataset.q);if(q.dataset.done)return;q.dataset.done=1;var d=window.DQ.find(function(x){return x.id===b.dataset.q});var ok=+b.dataset.i===d.c;b.style.background=ok?"#e8f6f3":"#fdecea";b.style.borderColor=ok?"#0e7c7b":"#c0392b";q.querySelectorAll(".dopt").forEach(function(x){if(+x.dataset.i===d.c)x.style.borderColor="#0e7c7b"});var e=q.querySelector(".dexp");e.style.display="block";e.innerHTML=(ok?"✅ صح! ":"❌ الصحيح: "+d.ok+" — ")+d.x}});</script>')%(ar,en,toc,cards,json.dumps(alldata,ensure_ascii=False))
 open('explain-mgr.html','w',encoding='utf-8').write(HEAD('explain-mgr.html','شرح المحاسبة الإدارية والحكومية — كل الموضوعات | إتقان SOCPA','Managerial & Governmental Accounting full coverage | Itqan SOCPA','شرح مبسط لكل موضوعات المحاسبة الإدارية والحكومية في زمالة الهيئة: 27 موضوعًا بأهم النقاط وأسئلة تفاعلية','Simplified coverage of all 27 SOCPA managerial and governmental accounting topics with key points and interactive questions')+body+FOOT)
 # deep question bank for quiz/mock pools
+sizes=[(c[0],len(c[3])) for c in OUT['mgr'][2]]
+def chap(i):
+    acc=0
+    for t,n in sizes:
+        if i<acc+n: return t
+        acc+=n
+    return sizes[-1][0]
 qs=[]
-for t in TOPICS:
-    for q in t['q']: qs.append(q)
+for ti,t in enumerate(TOPICS):
+    for q in t['q']:
+        q=dict(q); q['ch']=chap(ti); qs.append(q)
 from bank3 import DEEPBANK as _OLD
 _OLD['mgr']=qs
 open('bank3.py','w',encoding='utf-8').write('# -*- coding: utf-8 -*-\n# deep per-topic questions (fin by gen_deep_fin.py, mgr by gen_deep_mgr.py)\nDEEPBANK='+repr(_OLD)+'\n')

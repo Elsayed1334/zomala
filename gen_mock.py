@@ -53,6 +53,16 @@ function finish(){var l=L();document.getElementById('quiz').style.display='none'
  var p=Math.round(ok/cur.length*100);
  document.getElementById('done').style.display='block';
  document.getElementById('res').textContent=(l==='ar'?'نتيجتك: ':'Your score: ')+ok+' / '+cur.length+' ('+p+'%)';
+ var chs={},order=[];
+ cur.forEach(function(q,i){var c=q.ch&&q.ch.length?q.ch:(D.subjects[q.s]?D.subjects[q.s][l]:q.s);if(!chs[c]){chs[c]={ok:0,n:0};order.push(c)}chs[c].n++;if(picks[i]===q.c)chs[c].ok++});
+ var rows=order.map(function(c){return{c:c,r:chs[c].ok/chs[c].n}}).sort(function(a,b){return a.r-b.r});
+ var weakest=rows.length&&rows[0].r<1?rows[0]:null;
+ var link=(sp!=='all')?('explain-'+sp+'.html'):'subjects.html';
+ var chhtml='<div class="card" style="background:#f4f8fb;margin:10px 0"><b>'+(l==='ar'?'📊 تحليل نتيجتك حسب الباب:':'📊 Your score by chapter:')+'</b><table style="width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px">'
+  +rows.map(function(r){var pc=Math.round(r.r*100);var col=r.r>=0.6?'#0e7c7b':'#c0392b';
+    return '<tr style="border-top:1px solid #0b3b5b15"><td style="padding:6px">'+r.c+'</td><td style="padding:6px;text-align:center;font-weight:700;color:'+col+'">'+chs[r.c].ok+'/'+chs[r.c].n+' ('+pc+'%)</td><td style="padding:6px;width:34%"><div style="background:#e5eef5;border-radius:6px;height:8px"><div style="background:'+col+';height:8px;border-radius:6px;width:'+pc+'%"></div></div></td></tr>'}).join('')
+  +'</table>'+(weakest?'<p style="font-size:13.5px;margin:8px 0 0">'+(l==='ar'?'🎯 أضعف باب عندك: «'+weakest.c+'» — راجعه من ':'🎯 Your weakest chapter: "'+weakest.c+'" — revisit it from ')+'<a href="'+link+'">'+(l==='ar'?'صفحة الشرح':'the explainer')+'</a></p>':'')+'</div>';
+ document.getElementById('resmsg').insertAdjacentHTML('afterend',chhtml);
  document.getElementById('resmsg').textContent=p>=60?(l==='ar'?'🎉 اجتزت المحاكاة (60%)! راجع أخطاءك بالأسفل وحافظ على المستوى.':'🎉 You passed the 60% mark! Review your mistakes below and keep it up.'):(l==='ar'?'تحت الاجتياز — راجع الشرح وشجرة الفهم للمواضيع اللي غلطت فيها وجرب تاني.':'Below the pass mark — review the explainer and tree for your weak topics and retry.');
  document.getElementById('review').innerHTML=cur.map(function(q,i){var good=picks[i]===q.c;
   return '<div style="border-top:1px solid #0b3b5b18;padding:10px 0"><b>'+(i+1)+'. '+q[l]+'</b><div style="margin-top:4px;font-weight:700;color:'+(good?'#0e7c7b':'#c0392b')+'">'+(good?'✅':'❌')+' '+(picks[i]>=0?q.o[picks[i]][l]:(l==='ar'?'بدون إجابة':'No answer'))+'</div>'+(good?'':'<div style="color:#0e7c7b;font-weight:700">✅ '+q.o[q.c][l]+'</div>')+'<div style="font-size:14px;color:#5b7186">'+q.x[l]+'</div></div>'}).join('')}

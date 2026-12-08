@@ -35,7 +35,8 @@ function show(){ans=false;var q=cur[idx];var l=L();
 function pick(b,i,q){if(ans)return;ans=true;var l=L();
  var btns=document.querySelectorAll('.optb');
  btns.forEach(function(x,j){x.disabled=true;if(j===q.c)x.classList.add('ok')});
- if(i===q.c){ok++;b.classList.add('ok')}else{b.classList.add('bad')}
+ if(i===q.c){ok++;b.classList.add('ok')}else{b.classList.add('bad');
+  try{var wk=JSON.parse(localStorage.getItem('zomala-weak-v1')||'[]');var ix=D.qs.indexOf(q);if(ix>=0&&wk.indexOf(ix)<0){wk.push(ix);localStorage.setItem('zomala-weak-v1',JSON.stringify(wk))}}catch(e){}}
  var e=document.getElementById('exp');e.style.display='block';
  e.innerHTML=(i===q.c?(l==='ar'?'✅ صح! ':'✅ Correct! '):(l==='ar'?'❌ الصحيح: ':'❌ Correct answer: ')+q.o[q.c][l]+' — ')+q.x[l];
  document.getElementById('score').textContent=(l==='ar'?'صح: ':'Score: ')+ok;
@@ -46,6 +47,7 @@ function finish(){var l=L();document.getElementById('quiz').style.display='none'
  var p=Math.round(ok/cur.length*100);
  document.getElementById('res').textContent=(l==='ar'?'نتيجتك: ':'Your score: ')+ok+' / '+cur.length+' ('+p+'%)';
  document.getElementById('resmsg').textContent=p>=60?(l==='ar'?'🎉 فوق درجة الاجتياز (60%) — استمر!':'🎉 Above the 60% pass mark — keep going!'):(l==='ar'?'تحتاج مراجعة أكتر — ارجع لشرح المادة وشجرة الفهم وجرب تاني.':'Below the pass mark — review the explainer and concept tree, then retry.');
+ if(window.ZP)window.ZP.award(ok*2,'quiz');
  var r=document.getElementById('review');
  r.innerHTML=cur.map(function(q,i){return '<div style="border-top:1px solid #0b3b5b18;padding:10px 0"><b>'+(i+1)+'. '+q[l]+'</b><div style="color:#0e7c7b;font-weight:700;margin-top:4px">✅ '+q.o[q.c][l]+'</div><div style="font-size:14px;color:#5b7186">'+q.x[l]+'</div></div>'}).join('')}
 </script>'''

@@ -50,6 +50,8 @@ function show(){var q=cur[idx];var l=L();
 document.getElementById('next').onclick=function(){if(idx+1<cur.length){idx++;show()}else{clearInterval(timerInt);finish()}};
 function finish(){var l=L();document.getElementById('quiz').style.display='none';
  var ok=0;cur.forEach(function(q,i){if(picks[i]===q.c)ok++});
+ try{var wk=JSON.parse(localStorage.getItem('zomala-weak-v1')||'[]');cur.forEach(function(q,i){var ix=D.qs.indexOf(q);if(ix>=0&&picks[i]!==q.c&&wk.indexOf(ix)<0)wk.push(ix)});localStorage.setItem('zomala-weak-v1',JSON.stringify(wk))}catch(e){}
+ if(window.ZP)window.ZP.award(ok*2,'mock');
  var p=Math.round(ok/cur.length*100);
  document.getElementById('done').style.display='block';
  document.getElementById('res').textContent=(l==='ar'?'نتيجتك: ':'Your score: ')+ok+' / '+cur.length+' ('+p+'%)';

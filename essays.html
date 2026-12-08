@@ -39,7 +39,7 @@ function cur(){return localStorage.getItem('zomala-lang')==='en'?'en':'ar'}
 function render(k){
   var L=cur(), m=META[k], qs=ESSAYS[k], h='';
   h+='<div class="subtabs">'+Object.keys(META).map(function(x){
-    return '<button class="'+(x===k?'on':'')+'" onclick="render(''+x+'')">'+(L==='en'?META[x][1]:META[x][0])+'</button>';
+    return '<button class="'+(x===k?'on':'')+'" onclick="render(\''+x+'\')">'+(L==='en'?META[x][1]:META[x][0])+'</button>';
   }).join('')+'</div>';
   h+='<p style="color:var(--mut,#5b6b7b);font-size:14px">'+(L==='en'
      ? META[k][1]+' — '+qs.length+' essay questions. Write your answer first, then reveal the model answer and grade yourself on the key points.'

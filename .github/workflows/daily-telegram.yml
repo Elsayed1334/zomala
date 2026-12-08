@@ -26,6 +26,7 @@ jobs:
             node tools/daily_telegram.mjs
           fi
       - name: Persist subscriber state
+        if: always()
         run: |
           git config user.name "itqan-daily-bot"
           git config user.email "actions@users.noreply.github.com"

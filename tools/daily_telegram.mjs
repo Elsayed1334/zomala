@@ -23,9 +23,9 @@ function pickIndex(d, len) { // identical to zomala daily.js
 }
 function loadZomala() {
   const js = readFileSync('zomala-data.js', 'utf8');
-  const sandbox = { window: {} };
-  new Function('window', js)(sandbox.window ? sandbox : sandbox); // defines window.ZDATA
-  return sandbox.window.ZDATA;
+  const w = {};
+  new Function('window', js)(w); // defines window.ZDATA
+  return w.ZDATA;
 }
 async function tg(method, body) {
   const r = await fetch(API + method, {

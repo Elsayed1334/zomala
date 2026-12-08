@@ -1,4 +1,4 @@
-// Daily Telegram question bot for @ItqanDailyBot -> @MahasabaBasata channel + DM subscribers.
+// Daily Telegram question bot for @ItqanDailyBot -> @ItqanSOCPA channel + DM subscribers.
 // Modes: node tools/daily_telegram.mjs          -> poll subs + send today's question (channel + DMs)
 //        node tools/daily_telegram.mjs --poll   -> poll subs only (welcome /stop handling)
 // Deterministic pick MUST stay identical to daily.js on the site.
@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, existsSync } from 'fs';
 
 const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
 if (!TOKEN) { console.error('TELEGRAM_BOT_TOKEN missing'); process.exit(1); }
-const CHANNEL = '@MahasabaBasata';
+const CHANNEL = '@ItqanSOCPA';
 const STATE = 'data/tg_state.json';
 const API = 'https://api.telegram.org/bot' + TOKEN + '/';
 const POLL_ONLY = process.argv.includes('--poll');
@@ -96,7 +96,7 @@ async function main() {
 
   // 3) channel post (bot must be channel admin)
   const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
-  if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(ch));
+  if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @ItqanSOCPA?):', JSON.stringify(ch));
   else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
 
   // 4) DM subscribers

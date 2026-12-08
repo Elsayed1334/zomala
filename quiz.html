@@ -1,0 +1,60 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-ar="اختبر نفسك في زمالة SOCPA | زمالة" data-en="SOCPA fellowship quiz | Zomala">اختبر نفسك في زمالة SOCPA | زمالة</title>
+<meta name="description" content="اختبار سريع أونلاين: 10 أسئلة اختيار من متعدد تغطي مواد الزمالة الست بتصحيح فوري وتفسير | A quick online quiz: 10 MCQs across the six fellowship subjects with instant marking and explanations">
+<link rel="canonical" href="https://elsayed1334.github.io/zomala/quiz.html"><link rel="stylesheet" href="site.css?v=1"><script src="site.js?v=1"></script>
+</head><body>
+<header class="top"><div class="nav"><a class="brand" href="index.html"><span class="ar">🎓 زمالة SOCPA</span><span class="en">🎓 SOCPA Fellowship</span><small class="brandtag"><span class="ar">دليلك للمذاكرة بالعربي</span><span class="en">Your Arabic study companion</span></small></a><span class="sp"></span>
+<a class="l" href="subjects.html"><span class="ar">المواد الست</span><span class="en">Subjects</span></a><a class="l" href="quiz.html"><span class="ar">اختبر نفسك</span><span class="en">Quiz</span></a><a class="l" href="guide.html"><span class="ar">دليل التسجيل والحجز</span><span class="en">Registration guide</span></a><button class="lang" id="lg">English</button></div></header>
+<a id="zcd" href="guide.html" style="display:block;background:linear-gradient(90deg,#123,#0e7c7b);color:#fff;text-align:center;padding:10px 14px;font-size:14px;text-decoration:none"><b>⏳</b></a>
+<main><h1><span class="ar">اختبر نفسك في مواد الزمالة</span><span class="en">Test yourself on the fellowship subjects</span></h1>
+<p class="ar">١٠ أسئلة اختيار من متعدد عشوائية من بنك أسئلة «زمالة» بتغطي المواد الست، بتصحيح فوري وتفسير. الأسئلة الحالية نماذج من تأليفنا وبنك الأسئلة بيتوسع باستمرار.</p>
+<p class="en">10 random multiple-choice questions across the six subjects, with instant marking and explanations. Current questions are our own samples; the bank keeps growing.</p>
+<div id="qz" style="margin-top:14px"></div>
+<div id="qstart"><a class="btn g" href="#" id="qb" style="margin:0"><span class="ar">ابدأ الاختبار (10 أسئلة)</span><span class="en">Start the quiz (10 questions)</span></a></div>
+</main>
+<script src="zomala-data.js"></script>
+<script>
+(function(){
+var L=function(){return document.documentElement.lang==='en'?'en':'ar'};
+var T={ar:{q:'سؤال',of:'من',subj:'المادة',next:'التالي',finish:'النتيجة',score:'نتيجتك',again:'اختبار جديد',why:'التفسير:',review:'راجع إجاباتك:',right:'صح ✓',wrong:'غلط ✗',great:'ممتاز!','good':'كويس، راجع أخطاءك وجرّب تاني.',low:'محتاج مذاكرة أكتر — ابدأ بصفحة المواد الست.',subs:'صفحة المواد الست'},
+en:{q:'Question',of:'of',subj:'Subject',next:'Next',finish:'Result',score:'Your score',again:'New quiz',why:'Explanation:',review:'Review your answers:',right:'Correct',wrong:'Wrong',great:'Excellent!','good':'Good — review your mistakes and retry.',low:'Needs more study — start with the six subjects page.',subs:'Six subjects page'}};
+var NAMES={};window.ZSUBJ.forEach(function(s){NAMES[s.id]=s});
+var ALL=[];Object.keys(window.ZBANK).forEach(function(k){window.ZBANK[k].forEach(function(q){ALL.push({s:k,a:q.a,e:q.e,o:q.o,c:q.c,x:q.x})})});
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var qs=[],i=0,score=0,picks=[];
+function shuffle(a){for(var j=a.length-1;j>0;j--){var k=Math.floor(Math.random()*(j+1)),t=a[j];a[j]=a[k];a[k]=t}return a}
+function start(){qs=shuffle(ALL.slice()).slice(0,10);i=0;score=0;picks=[];document.getElementById('qstart').style.display='none';show()}
+function show(){
+ var t=T[L()],q=qs[i],n=NAMES[q.s],h='<div class="card"><div style="display:flex;justify-content:space-between;font-size:13px;color:#5b7186"><span>'+t.q+' '+(i+1)+' '+t.of+' 10</span><span>'+t.subj+': '+esc(L()==='ar'?n.a:n.e)+'</span></div>'
+ +'<h3 style="margin:10px 0">'+esc(L()==='ar'?q.a:q.e)+'</h3><div id="opts">'
+ +q.o.map(function(o,oi){return '<button data-i="'+oi+'" style="display:block;width:100%;text-align:start;margin:6px 0;padding:12px;border:1.5px solid #0b3b5b33;border-radius:12px;background:#fff;font:inherit;cursor:pointer">'+esc(L()==='ar'?o[0]:o[1])+'</button>'}).join('')
+ +'</div><div id="why" style="margin-top:8px"></div><div id="nxt"></div></div>';
+ document.getElementById('qz').innerHTML=h;
+ document.querySelectorAll('#opts button').forEach(function(b){b.onclick=function(){answer(+b.getAttribute('data-i'),b)}});
+}
+function answer(oi){
+ var t=T[L()],q=qs[i],ok=oi===q.c;picks.push({q:q,oi:oi,ok:ok});if(ok)score++;
+ document.querySelectorAll('#opts button').forEach(function(b,j){b.disabled=true;
+  if(j===q.c){b.style.borderColor='#14b8a6';b.style.background='#e6fffb'}
+  else if(j===oi){b.style.borderColor='#d33';b.style.background='#fff0f0'}});
+ var x=L()==='ar'?q.x[0]:q.x[1];
+ document.getElementById('why').innerHTML='<div class="note"><b>'+(ok?t.right:t.wrong)+'</b>'+(x?' · '+t.why+' '+esc(x):'')+'</div>';
+ document.getElementById('nxt').innerHTML='<a class="btn g" href="#" id="nb" style="margin:12px 0 0">'+(i<9?t.next:t.finish)+'</a>';
+ document.getElementById('nb').onclick=function(ev){ev.preventDefault();i<9?(i++,show()):result()};
+}
+function result(){
+ var t=T[L()],msg=score>=8?t.great:score>=5?t.good:t.low;
+ var h='<div class="card" style="text-align:center"><h2>'+t.score+': '+score+' / 10</h2><p>'+msg+'</p>'
+ +'<a class="btn g" href="subjects.html">'+t.subs+'</a>'
+ +'<a class="btn w" style="color:#0b3b5b;border-color:#0b3b5b" href="#" id="ra">'+t.again+'</a></div>'
+ +'<h2>'+t.review+'</h2>'
+ +picks.map(function(p,n){return '<div class="card" style="margin-bottom:10px"><h3 style="margin:0 0 4px">'+(n+1)+'. '+esc(L()==='ar'?p.q.a:p.q.e)+' <small style="color:'+(p.ok?'#14b8a6':'#d33')+'">'+(p.ok?t.right:t.wrong)+'</small></h3>'
+ +'<div style="font-size:14px"><b>'+esc(L()==='ar'?p.q.o[p.q.c][0]:p.q.o[p.q.c][1])+'</b></div>'
+ +(p.q.x[0]||p.q.x[1]?'<div style="font-size:14px;color:#5b7186">'+esc(L()==='ar'?p.q.x[0]:p.q.x[1])+'</div>':'')+'</div>'}).join('');
+ document.getElementById('qz').innerHTML=h;
+ document.getElementById('ra').onclick=function(ev){ev.preventDefault();start()};
+}
+document.getElementById('qb').onclick=function(ev){ev.preventDefault();start()};
+})();
+</script><footer><div class="in"><p><span class="ar">«زمالة» موقع مذاكرة مستقل من إعداد محاسبين، مش تابع للهيئة السعودية للمراجعين والمحاسبين (SOCPA). المحتوى ملخصات وتبسيط من تأليفنا، والمرجع النهائي دائمًا الموقع الرسمي socpa.org.sa ودليل الاختبارات المهنية.</span><span class="en">Zomala is an independent study site, not affiliated with SOCPA. Content is our own simplified explanation; the official socpa.org.sa and the Professional Examinations Guide are always the final reference.</span></p>
+<p><a href="https://socpa.org.sa"><span class="ar">الموقع الرسمي للهيئة</span><span class="en">Official SOCPA site</span></a> · <a href="https://github.com/Elsayed1334/zomala/issues"><span class="ar">تواصل</span><span class="en">Contact</span></a></p></div></footer></body></html>

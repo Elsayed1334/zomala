@@ -4,7 +4,7 @@ from data import SUBJ,BANK
 from outline import OUT
 from bank2 import EXTRA,BUS_NEW
 CANON='https://elsayed1334.github.io/zomala/'
-V=3
+V=4
 def bank(k):
     return (BUS_NEW if k=="bus" else BANK[k]+EXTRA[k])
 def allq():

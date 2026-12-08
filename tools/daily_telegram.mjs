@@ -55,9 +55,13 @@ async function main() {
     st.offset = Math.max(st.offset, u.update_id); changed = true;
     const m = u.message; if (!m || !m.text) continue;
     const id = m.chat.id;
-    if (m.text.startsWith('/start') && !st.subs.includes(id)) {
-      st.subs.push(id);
-      await tg('sendMessage', { chat_id: id, text: 'أهلًا بيك 👋 هيوصلك كل صباح (٨:٠٠ بتوقيت السعودية) سؤال زمالة SOCPA + سؤال IFRS بالإجابة والتفسير.\n/stop لإلغاء الاشتراك في أي وقت.' });
+    if (m.text.startsWith('/start')) {
+      if (!st.subs.includes(id)) st.subs.push(id);
+      st.welcomed = st.welcomed || [];
+      if (!st.welcomed.includes(id)) { // welcome once ever, even if state rolls back
+        st.welcomed.push(id);
+        await tg('sendMessage', { chat_id: id, text: 'أهلًا بيك 👋 هيوصلك كل صباح (٨:٠٠ بتوقيت السعودية) سؤال زمالة SOCPA + سؤال IFRS بالإجابة والتفسير.\n/stop لإلغاء الاشتراك في أي وقت.' });
+      }
       console.log('new subscriber', id);
     } else if (m.text.startsWith('/stop') && st.subs.includes(id)) {
       st.subs = st.subs.filter(x => x !== id);

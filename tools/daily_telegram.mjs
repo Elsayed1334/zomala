@@ -140,23 +140,31 @@ async function main() {
     console.log('ifrs pick:', iq.sid, 'bank size:', ib.length);
   } catch (e) { console.error('IFRS bank load failed:', e.message); }
 
-  // 3) channel posts (bot must be admin in each channel)
+  // 3) channel posts (bot must be admin in each channel) — idempotent per Riyadh date
   if (!IFRS_ONLY) {
-    const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
-    if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @ItqanSOCPA?):', JSON.stringify(ch));
-    else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+    if (st.lastSocpaDate === d) { console.log('SOCPA already posted for', d, '- skipping channel + DMs'); }
+    else {
+      const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
+      if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @ItqanSOCPA?):', JSON.stringify(ch));
+      else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; st.lastSocpaDate = d; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+    }
   }
   if (imsg) {
-    const chi = await tg('sendMessage', { chat_id: CHANNEL_IFRS, text: imsg, parse_mode: 'HTML', disable_web_page_preview: true });
-    if (!chi.ok) console.error('IFRS CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(chi));
-    else { console.log('ifrs channel message id:', chi.result.message_id); st.lastIfrsChannelMsgId = chi.result.message_id; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+    if (st.lastIfrsDate === d) { console.log('IFRS already posted for', d, '- skipping channel'); }
+    else {
+      const chi = await tg('sendMessage', { chat_id: CHANNEL_IFRS, text: imsg, parse_mode: 'HTML', disable_web_page_preview: true });
+      if (!chi.ok) console.error('IFRS CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(chi));
+      else { console.log('ifrs channel message id:', chi.result.message_id); st.lastIfrsChannelMsgId = chi.result.message_id; st.lastIfrsDate = d; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+    }
   }
 
   // 4) DM subscribers (both questions; skipped in --ifrs-only to avoid re-messaging)
-  if (!IFRS_ONLY) for (const id of st.subs) {
+  if (!IFRS_ONLY && st.lastSocpaDate === d && st.lastDmDate === d) console.log('DMs already sent for', d, '- skipping');
+  else if (!IFRS_ONLY) for (const id of st.subs) {
     const r = await tg('sendMessage', { chat_id: id, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
     if (!r.ok) console.error('DM failed for', id, JSON.stringify(r));
     if (imsg) { const r2 = await tg('sendMessage', { chat_id: id, text: imsg, parse_mode: 'HTML', disable_web_page_preview: true }); if (!r2.ok) console.error('IFRS DM failed for', id, JSON.stringify(r2)); }
+    st.lastDmDate = d; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n');
   }
   console.log('done', d);
 }

@@ -107,6 +107,12 @@ async function main() {
     return;
   }
   if (POLL_ONLY) return;
+  if (process.argv.includes('--announce-ifrs')) { // one-off approved post to @MahasabaBasata
+    const txt = readFileSync('data/announce_ifrs.txt', 'utf8').trim();
+    const ar = await tg('sendMessage', { chat_id: CHANNEL_IFRS, text: txt });
+    console.log('announce result:', ar.ok ? 'OK message_id=' + ar.result.message_id : JSON.stringify(ar).slice(0, 300));
+    return;
+  }
 
   // 1b) edit mode: rebuild today's message and edit an existing channel post
   const EDIT_ID = (process.env.EDIT_MSG_ID || '').trim();

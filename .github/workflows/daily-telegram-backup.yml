@@ -1,0 +1,56 @@
+name: Daily Telegram backup
+
+# Safety net for the 08:00 (Asia/Riyadh) run of daily-telegram.yml.
+# At 08:20 Riyadh it reads data/tg_state.json and only runs the bot if today's
+# (Riyadh date) SOCPA or IFRS post is still missing. The bot itself is also
+# idempotent per Riyadh date, so a late original run cannot cause a duplicate.
+on:
+  schedule:
+    - cron: '20 5 * * *' # 08:20 Asia/Riyadh
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Same concurrency group as daily-telegram.yml: the two workflows never overlap,
+# so both always read the freshly committed state instead of racing on it.
+concurrency:
+  group: daily-telegram
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check whether today's posts are missing
+        id: check
+        run: |
+          node -e "
+            const s = require('./data/tg_state.json');
+            const n = new Date();
+            const r = new Date(n.getTime() + (n.getTimezoneOffset() + 180) * 60000);
+            const d = r.getFullYear() + '-' + (r.getMonth() + 1) + '-' + r.getDate();
+            const need = (s.lastSocpaDate !== d || s.lastIfrsDate !== d);
+            console.log('riyadh date:', d, '| socpa:', s.lastSocpaDate, '| ifrs:', s.lastIfrsDate, '| need run:', need);
+            require('fs').appendFileSync(process.env.GITHUB_OUTPUT, 'need=' + need + '\n');
+          "
+
+      - name: Note skip
+        if: steps.check.outputs.need != 'true'
+        run: echo "Today's questions are already posted - backup does nothing."
+
+      - name: Run bot
+        if: steps.check.outputs.need == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: node tools/daily_telegram.mjs
+
+      - name: Persist subscriber state
+        if: always()
+        run: |
+          git config user.name "itqan-daily-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/tg_state.json
+          git diff --cached --quiet || (git commit -m "tg subs update [skip ci]" && git push)

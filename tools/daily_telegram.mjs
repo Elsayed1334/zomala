@@ -17,6 +17,11 @@ const POLL_ONLY = process.argv.includes('--poll');
 const IFRS_ONLY = process.argv.includes('--ifrs-only');
 const DEL_IDX = process.argv.indexOf('--delete');
 
+function riyadhMinutes() {
+  const n = new Date();
+  const r = new Date(n.getTime() + (n.getTimezoneOffset() + 180) * 60000);
+  return r.getHours() * 60 + r.getMinutes();
+}
 function riyadhDate() {
   const n = new Date();
   const r = new Date(n.getTime() + (n.getTimezoneOffset() + 180) * 60000);
@@ -106,7 +111,14 @@ async function main() {
     console.log('delete result:', JSON.stringify(dr).slice(0, 300));
     return;
   }
-  if (POLL_ONLY) return;
+  // poll runs are the reliable sender: they post once the Riyadh clock is >= 08:00,
+  // and dedupe (lastSocpaDate/lastIfrsDate/lastDmDate) prevents any repeat.
+  const RMIN = (process.env.RIYADH_MIN_OVERRIDE ? +process.env.RIYADH_MIN_OVERRIDE : riyadhMinutes());
+  if (POLL_ONLY && RMIN < 8 * 60) {
+    console.log('poll: riyadh minutes', RMIN, '< 480 - not posting yet');
+    return;
+  }
+  if (POLL_ONLY) console.log('poll: riyadh minutes', RMIN, '>= 480 - posting if not already sent');
   if (process.argv.includes('--announce-ifrs')) { // one-off approved post to @MahasabaBasata
     const txt = readFileSync('data/announce_ifrs.txt', 'utf8').trim();
     const ar = await tg('sendMessage', { chat_id: CHANNEL_IFRS, text: txt });

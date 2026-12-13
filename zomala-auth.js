@@ -110,7 +110,11 @@
  function accView(msg){
   var b;
   if(A&&A.email){
-   b='<p style="margin:4px 0">'+pick('مسجّل بـ','Signed in as')+': <b dir="ltr">'+String(A.email).replace(/[&<>"]/g,'')+'</b>'+(A.ver?' ✅':'')+'</p><p style="opacity:.8;font-size:13.5px">'+pick('تقدمك (النقاط + المواضيع المنجزة) بيتزامن على أي جهاز بنفس الحساب.','Your progress (points + done topics) syncs across devices on this account.')+'</p>'
+   b='<p style="margin:2px 0 10px;font-weight:700;font-size:16px">'+pick('حساب واحد لكل شبكة إتقان','One account for the whole Itqan network')+'</p>'
+    +'<label style="font-size:13.5px;opacity:.8">'+pick('الاسم (يظهر للمنافسين)','Name (visible to others)')+'</label>'
+    +inp('zaname','text',pick('اسمك','Your name'),'name')
+    +btn('zasvname',pick('حفظ الاسم','Save name'),'background:#eef3f7;color:#0b3b5b')
+    +'<p style="margin:4px 0">'+pick('مسجّل بـ','Signed in as')+': <b dir="ltr">'+String(A.email).replace(/[&<>"]/g,'')+'</b>'+(A.ver?' ✅':'')+'</p><p style="opacity:.8;font-size:13.5px">'+pick('تقدمك (النقاط + المواضيع المنجزة) بيتزامن على أي جهاز بنفس الحساب.','Your progress (points + done topics) syncs across devices on this account.')+'</p>'
     +(A.ver?'':'<p style="font-size:13.5px;color:#b8860b">'+pick('بعتنا لينك تفعيل على إيميلك — فعّله في أي وقت.','We sent a verification link to your email — verify anytime.')+'</p>'+btn('zare','✉️ '+pick('ابعت اللينك تاني','Resend link'),'background:#eef3f7;color:#0b3b5b')+btn('zach','✅ '+pick('أنا فعّلت','I verified'),'background:#0e7c7b;color:#fff'))
     +btn('zasy','🔄 '+pick('زامن دلوقتي','Sync now'),'background:#b8860b;color:#fff')
     +btn('zaout',pick('تسجيل الخروج','Sign out'),'background:transparent;color:inherit;border:1px solid #999');
@@ -121,8 +125,10 @@
     +btn('zali','🔑 '+pick('تسجيل دخول','Sign in'),'background:#0b3b5b;color:#fff')
     +(location.hostname==='elsayed1334.github.io'?btn('zagg','🔵 '+pick('المتابعة بـ Google','Continue with Google'),'background:#fff;color:#1f1f1f;border:1px solid #dadce0'):'')
     +(window.NET?btn('zagf','🔗 '+pick('الدخول بحساب إتقان IFRS','Sign in with your Itqan IFRS account'),'background:#eef3f7;color:#0b3b5b'):'')
+    +btn('zaguest','👤 '+pick('المتابعة كضيف — من غير تسجيل','Continue as guest — no sign-up'),'background:transparent;color:inherit;border:1px solid #999')
     +btn('zafp',pick('نسيت كلمة السر؟','Forgot password?'),'background:transparent;color:inherit;font-weight:400;font-size:13.5px');
   }
+  b+='<p style="margin:14px 0 0;font-size:13px;opacity:.75;text-align:center">'+pick('مواقع شبكة إتقان','Itqan network')+': <a href="https://itqan-ifrs.com/">IFRS</a> · <a href="https://elsayed1334.github.io/zomala/">SOCPA</a> · <a href="https://elsayed1334.github.io/itqan-quiz/">Quiz</a></p>';
   b+='<p id="zam" style="opacity:.8;font-size:13.5px;min-height:1em">'+(msg||'')+'</p>';
   var card=modal('<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b style="font-size:17px">👤 '+pick('الحساب','Account')+'</b><button id="zax" style="background:none;border:0;font-size:20px;cursor:pointer;color:inherit">✕</button></div>'+b);
   var m=function(t){var e=card.querySelector('#zam');if(e)e.textContent=t};
@@ -133,6 +139,9 @@
   wrap('#zali',function(){var c=cred();return idt('accounts:signInWithPassword',Object.assign({returnSecureToken:true},c)).then(function(j){A=null;setAuth(j);saveA();return checkVer().then(function(){return pull()}).then(function(){return pushNow(true)}).then(function(){close();toast(pick('تم تسجيل الدخول ✅','Signed in ✅'));location.reload()})})});
   wrap('#zagg',function(){gsign()});
   wrap('#zagf',function(){return NET.goIfrs('')});
+  var nEl=card.querySelector('#zaname');if(nEl)nEl.value=(ldGet().name||'');
+  wrap('#zasvname',function(){var v=(card.querySelector('#zaname').value||'').trim().slice(0,20);var d=ldGet();d.name=v;ldSet(d);push(true);m(pick('تم حفظ الاسم ✅','Name saved ✅'))});
+  wrap('#zaguest',function(){close();toast(pick('تمام، أنت داخل كضيف — تقدّمك محفوظ على الجهاز ده','You are in as a guest — progress is saved on this device'));return Promise.resolve()});
   wrap('#zafp',function(){var e=card.querySelector('#zae').value.trim();return idt('accounts:sendOobCode',{requestType:'PASSWORD_RESET',email:e}).then(function(){m(pick('بعتنا لينك تغيير كلمة السر','Password reset link sent'))})});
   wrap('#zare',function(){return tok().then(function(t){return idt('accounts:sendOobCode',{requestType:'VERIFY_EMAIL',idToken:t})}).then(function(){m(pick('اتبعت تاني','Sent again'))})});
   wrap('#zach',function(){return checkVer().then(function(v){if(v){return pull().then(function(){accView(pick('تم التفعيل ✅','Verified ✅'))})}m(pick('لسه ما اتفعلش، اضغط اللينك في الإيميل','Not verified yet, tap the link in the email'))})});

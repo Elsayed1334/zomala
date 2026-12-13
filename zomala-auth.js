@@ -107,7 +107,7 @@
     +btn('zasy','🔄 '+pick('زامن دلوقتي','Sync now'),'background:#b8860b;color:#fff')
     +btn('zaout',pick('تسجيل الخروج','Sign out'),'background:transparent;color:inherit;border:1px solid #999');
   }else{
-   b='<p style="margin:4px 0 10px">'+pick('سجّل بإيميلك أو Google علشان تحفظ نقاطك وتقدمك وتفتحه من أي جهاز.','Register with your email or Google to keep your points and progress on any device.')+'</p>'
+   b='<p style="margin:2px 0 8px;font-weight:700;font-size:16px">'+pick('حساب واحد لكل شبكة إتقان','One account for the whole Itqan network')+'</p><p style="margin:4px 0 10px">'+pick('سجّل بإيميلك أو Google علشان تحفظ نقاطك وتقدمك وتفتحه من أي جهاز.','Register with your email or Google to keep your points and progress on any device.')+'</p>'
     +inp('zae','email','Email','email')+inp('zap','password',pick('كلمة السر (6+ حروف)','Password (6+ chars)'),'current-password')
     +btn('zars','📝 '+pick('إنشاء حساب','Register'),'background:#b8860b;color:#fff')
     +btn('zali','🔑 '+pick('تسجيل دخول','Sign in'),'background:#0b3b5b;color:#fff')

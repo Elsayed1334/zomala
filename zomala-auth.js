@@ -5,7 +5,10 @@
  var AK='zomala-vc-auth',LK='zomala-zp-local',PK='zomala-progress-v1';
  var CID='270743202291-s9aovkdugp269eb92dg2fdu6j9pg4rki.apps.googleusercontent.com';
  var A=null;try{A=JSON.parse(localStorage.getItem(AK)||'null')}catch(e){A=null}
- function saveA(){try{if(A)localStorage.setItem(AK,JSON.stringify(A));else localStorage.removeItem(AK)}catch(e){}}
+ // جلسة شبكة إتقان المشتركة (كويز + SOCPA على نفس الأصل، وأي حساب داخل من إتقان IFRS)
+ if(!A&&window.NET){var n0=NET.get();if(n0&&n0.rt){A={uid:n0.uid,email:n0.email,tok:n0.tok,rt:n0.rt,exp:n0.exp,ver:n0.ver}}}
+ function saveA(){try{if(A)localStorage.setItem(AK,JSON.stringify(A));else localStorage.removeItem(AK)}catch(e){}
+  try{if(window.NET){if(A&&A.rt)NET.set({uid:A.uid,email:A.email,tok:A.tok,rt:A.rt,exp:A.exp,ver:A.ver,src:'socpa'});else NET.clear()}}catch(e){}}
  function ar(){return document.documentElement.lang!=='en'}
  function pick(a,e){return ar()?a:e}
  function toast(msg){try{var d=document.createElement('div');d.style.cssText='position:fixed;bottom:64px;inset-inline-start:50%;transform:translateX(-50%);background:#0b3b5b;color:#fff;padding:10px 18px;border-radius:12px;z-index:10001;font-size:14px;box-shadow:0 4px 14px rgba(0,0,0,.3);max-width:90vw';d.textContent=msg;document.body.appendChild(d);setTimeout(function(){d.remove()},5000)}catch(e){}}
@@ -75,11 +78,16 @@
    if(!idtok)return;
    history.replaceState(null,'',location.pathname+location.search);
    var pl=JSON.parse(atob(idtok.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')));
-   if(!pl.nonce||pl.nonce!==sessionStorage.getItem('zomala-gnonce')){toast(pick('تعذر تسجيل الدخول بـ Google','Google sign-in failed'));return}
+   var stt=new URLSearchParams(location.search).get('state')||'';
+   if(!pl.nonce||(pl.nonce!==sessionStorage.getItem('zomala-gnonce')&&pl.nonce!==stt)){toast(pick('تعذر تسجيل الدخول بـ Google','Google sign-in failed'));return}
    sessionStorage.removeItem('zomala-gnonce');
    idt('accounts:signInWithIdp',{postBody:'id_token='+encodeURIComponent(idtok)+'&providerId=google.com',requestUri:'https://elsayed1334.github.io/zomala/',returnSecureToken:true}).then(function(j){
     A=null;setAuth(j);A.ver=true;saveA();
-    pull().then(function(){return pushNow(true)}).then(function(){toast(pick('تم تسجيل الدخول بـ Google ✅','Signed in with Google ✅'));location.reload()});
+    var isPop=!!window.opener&&!!stt;
+    pull().then(function(){return pushNow(true)}).then(function(){
+      if(isPop){try{window.opener.postMessage({type:'itqan-net',email:A.email},location.origin)}catch(e){};try{window.close()}catch(e){};return}
+      toast(pick('تم تسجيل الدخول بـ Google ✅','Signed in with Google ✅'));location.reload()
+    });
    }).catch(function(x){toast(emsg(x.message))});
   }catch(e){}
  })();
@@ -130,6 +138,15 @@
   var o=card.querySelector('#zaout');if(o)o.onclick=function(){A=null;saveA();close();toast(pick('تم تسجيل الخروج','Signed out'));setTimeout(function(){location.reload()},600)};
  }
  document.addEventListener('DOMContentLoaded',function(){
+  if(!A&&window.NET&&!sessionStorage.getItem('netadopt')){
+   NET.boot().then(function(s){
+    if(!s||!s.rt||A)return;
+    A={uid:s.uid,email:s.email,tok:s.tok,rt:s.rt,exp:s.exp,ver:s.ver};saveA();
+    try{sessionStorage.setItem('netadopt','1')}catch(e){}
+    toast(pick('دخلت بحساب شبكة إتقان: '+(s.email||''),'Signed in with your Itqan account: '+(s.email||'')));
+    setTimeout(function(){location.reload()},900);
+   }).catch(function(){});
+  }
   var b=document.getElementById('zacc');
   if(b){
    b.onclick=accView.bind(null,'');

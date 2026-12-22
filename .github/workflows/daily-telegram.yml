@@ -21,8 +21,30 @@ concurrency:
 jobs:
   bot:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+      - name: Wait for 08:00 Asia/Riyadh
+        # Self-healing: GitHub drops or delays most cron fires on this repo (2026-12-19,
+        # 2026-12-21 and 2026-12-22 all needed a manual run), so whichever scheduled run
+        # lands first waits for 08:00 Riyadh instead of exiting, and becomes that day's
+        # sender. The bot is idempotent per Riyadh date (data/tg_state.json), so any run
+        # that arrives later just finds today's question already posted and skips it.
+        if: github.event_name == 'schedule'
+        env:
+          RIYADH_MIN_OVERRIDE: ${{ vars.RIYADH_MIN_OVERRIDE }}
+        run: |
+          MAX_WAIT=340
+          waited=0
+          while :; do
+            rmin=$(node -e 'const n=new Date();const r=new Date(n.getTime()+(n.getTimezoneOffset()+180)*60000);console.log(r.getHours()*60+r.getMinutes())')
+            if [ -n "$RIYADH_MIN_OVERRIDE" ]; then rmin=$RIYADH_MIN_OVERRIDE; fi
+            echo "riyadh minutes: $rmin (target 480), waited ${waited}m"
+            if [ "$rmin" -ge 480 ]; then break; fi
+            if [ "$waited" -ge "$MAX_WAIT" ]; then echo "gave up waiting for 08:00 Riyadh"; exit 0; fi
+            sleep 60
+            waited=$((waited + 1))
+          done
       - name: Run bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

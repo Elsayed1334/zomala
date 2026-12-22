@@ -111,7 +111,7 @@ def page(d):
 <link rel="stylesheet" href="explain.css">
 </head><body>
 <header class="top"><div class="nav">
- <a class="brand" href="index.html"><span class="ico">🎓</span><span class="ar">إتقان SOCPA</span><span class="en">Itqan SOCPA</span></a>
+ <a class="brand" href="index.html"><span class="ar">إتقان SOCPA</span><span class="en">Itqan SOCPA</span></a>
  <span class="sp"></span>
  <a class="l" href="index.html"><span class="ar">كل الشروح</span><span class="en">All deep dives</span></a>
  <a class="l" href="../index.html"><span class="ar">الموقع</span><span class="en">Site</span></a>
@@ -147,7 +147,7 @@ def all_page(items):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>كل الشروح المفصلة — ملف واحد | إتقان SOCPA</title>
 <link rel="stylesheet" href="explain.css"></head><body class="allpage">
-<header class="top"><div class="nav"><a class="brand" href="index.html"><span class="ico">🎓</span><span class="ar">إتقان SOCPA</span><span class="en">Itqan SOCPA</span></a><span class="sp"></span><a class="l" href="index.html"><span class="ar">كل الشروح</span><span class="en">All deep dives</span></a><button class="lang" id="lg">English</button><button class="lang pb" id="pb" type="button"><span class="ar">تحميل PDF</span><span class="en">Save as PDF</span></button></div></header>
+<header class="top"><div class="nav"><a class="brand" href="index.html"><span class="ar">إتقان SOCPA</span><span class="en">Itqan SOCPA</span></a><span class="sp"></span><a class="l" href="index.html"><span class="ar">كل الشروح</span><span class="en">All deep dives</span></a><button class="lang" id="lg">English</button><button class="lang pb" id="pb" type="button"><span class="ar">تحميل PDF</span><span class="en">Save as PDF</span></button></div></header>
 <main>
  <p class="pdfhint"><span class="ar">ده ملف واحد فيه كل الشروح (%d موضوع). اضغط «تحميل PDF» واختار «حفظ كـ PDF» — كل موضوع يبدأ في صفحة جديدة على ورق A4.</span><span class="en">One file with every deep dive (%d topics). Press "Save as PDF" and choose "Save as PDF" — each topic starts on a new A4 page.</span></p>
  %s
@@ -176,7 +176,7 @@ def index_page(items):
 <meta name="description" content="شرح مفصل لكل موضوع من مواضيع زمالة الهيئة السعودية للمراجعين والمحاسبين: الفكرة من الأساس، شجرة مفاهيم، خطوة بخطوة، أمثلة بالأرقام، وأخطاء الامتحان — مع تحميل PDF.">
 <link rel="canonical" href="%(canon)sindex.html">
 <link rel="stylesheet" href="explain.css"></head><body>
-<header class="top"><div class="nav"><a class="brand" href="index.html"><span class="ico">🎓</span><span class="ar">إتقان SOCPA</span><span class="en">Itqan SOCPA</span></a><span class="sp"></span><a class="l" href="../index.html"><span class="ar">الموقع</span><span class="en">Site</span></a><button class="lang" id="lg">English</button></div></header>
+<header class="top"><div class="nav"><a class="brand" href="index.html"><span class="ar">إتقان SOCPA</span><span class="en">Itqan SOCPA</span></a><span class="sp"></span><a class="l" href="../index.html"><span class="ar">الموقع</span><span class="en">Site</span></a><button class="lang" id="lg">English</button></div></header>
 <main>
  <h1><span class="ar">الشرح المفصل لمواد الزمالة</span><span class="en">Deep dives on the fellowship subjects</span></h1>
  <p class="sub"><span class="ar">لكل موضوع: الفكرة من الأساس، شجرة مفاهيم، المعالجة خطوة بخطوة، أمثلة محلولة بالأرقام، وأخطاء الامتحان المتكررة — بترتيب المواد الست.</span><span class="en">For every topic: the idea from first principles, a concept map, step-by-step treatment, worked examples with numbers, and the exam mistakes that repeat — grouped by the six subjects.</span></p>

@@ -1,0 +1,198 @@
+{
+  "slug": "fin-revenue",
+  "subj": "fin",
+  "id": "IFRS 15",
+  "ar_title": "الإيرادات من العقود مع العملاء",
+  "en_title": "Revenue from contracts with customers",
+  "ar_sub": "متى نعترف بالإيراد وبأي مبلغ — النموذج الخماسي كامل",
+  "en_sub": "When to recognise revenue and for how much — the full five-step model",
+  "ar_full": "الإيرادات من العقود مع العملاء (IFRS 15)",
+  "en_full": "Revenue from contracts with customers (IFRS 15)",
+  "ar_desc": "شرح مفصل للإيراد في زمالة SOCPA: نموذج الخمس خطوات، الالتزامات الأدائية، سعر المعاملة، التخصيص، أمثلة بالأرقام وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "الإيراد في IFRS 15 هو المقابل الذي تستحقه المنشأة مقابل نقل سلعة أو خدمة إلى العميل، ويُعترف به عند نقل السيطرة — لا عند إصدار الفاتورة ولا عند التحصيل. المعيار كله يدور حول سؤالين: هل انتقلت السيطرة؟ وبأي مبلغ نعترف؟"},
+      {"t": "p", "x": "قبل 2018 كان في معيارين منفصلين: IAS 18 للسلع والخدمات وIAS 11 لعقود الإنشاء. الاتنين كانوا بيقيسوا الإيراد بانتقال المخاطر والمزايا، فكان نفس العقد يتعالج بشكلين مختلفين في صناعتين مختلفتين. IFRS 15 استبدل ده بنموذج واحد من خمس خطوات ينطبق على كل العقود مع العملاء."},
+      {"t": "p", "x": "الفكرة الجوهرية: العقد مجموعة وعود (التزامات أدائية). كل وعد منفصل يُقاس ويُعترف به لوحده. فالتحليل يبدأ بتفكيك العقد إلى التزامات، ثم بتحديد سعر المعاملة، ثم بتوزيع السعر على الالتزامات."},
+      {"t": "note", "x": "تمييز مهم للامتحان: السيطرة هي القدرة على توجيه استخدام الأصل والحصول على منافعه. مش مجرد انتقال المخاطر والمزايا (تلك كانت صيغة IAS 18 القديمة)، وليست نفسها انتقال الملكية القانونية."}
+    ],
+    "tree": [
+      {"t": "العقد مع العميل", "c": [
+        {"t": "شروط إثبات العقد", "c": [
+          {"t": "موافقة الأطراف والتزامهم بالتنفيذ"},
+          {"t": "حقوق كل طرف قابلة للتحديد والتنفيذ"},
+          {"t": "شروط سداد محددة"},
+          {"t": "جوهر تجاري (تدفقات مستقبلية تتغير)"},
+          {"t": "احتمال تحصيل المقابل (مرجح)"}
+        ]},
+        {"t": "الالتزامات الأدائية", "c": [
+          {"t": "منفصل: العميل يستفيد منه وحده أو مع موارد متاحة"},
+          {"t": "منفصل: متميز في سياق العقد"},
+          {"t": "غير منفصل: يُدمج في التزام واحد (مثال: بناء مصنع متكامل)"}
+        ]},
+        {"t": "سعر المعاملة", "c": [
+          {"t": "مقابل ثابت"},
+          {"t": "مقابل متغير: خصومات، مردودات، حوافز، غرامات تأخير"},
+          {"t": "مكوّن تمويل مهم (دفعة مقدمة أو آجلة طويلة)"},
+          {"t": "مقابل غير نقدي"},
+          {"t": "مقابل مستحق للعميل"}
+        ]},
+        {"t": "تخصيص السعر", "c": [
+          {"t": "على أساس أسعار البيع المستقلة"},
+          {"t": "تخصيص الخصم تناسبيًا على كل الالتزامات"},
+          {"t": "استثناء: لو دليل موضوعي إن الخصم يخص التزامًا واحدًا"}
+        ]},
+        {"t": "الاعتراف بالإيراد", "c": [
+          {"t": "في نقطة زمنية: نقل السيطرة (غالب السلع)"},
+          {"t": "على مدى فترة: السيطرة تنتقل تدريجيًا (خدمات، إنشاء)"},
+          {"t": "قياس التقدم: مدخلات (تكلفة، ساعات) أو مخرجات (وحدات، قيمة)"}
+        ]},
+        {"t": "تكاليف العقد", "c": [
+          {"t": "تكلفة الحصول (عمولة بيع): تُرسمل لو قابلة للاسترداد"},
+          {"t": "تكلفة الإيفاء: تُرسمل لو مرتبطة بعقد وبتولّد موارد"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "الخطوة 1 — إثبات العقد: تأكد من الشروط الخمسة. لو غير مستوفاة، لا إيراد؛ وأي مبلغ مستلم يُسجل التزامًا (إيراد مؤجل) حتى تستوفي الشروط أو ينتهي العقد.",
+        "الخطوة 2 — تحديد الالتزامات الأدائية: فكك العقد إلى وعود منفصلة. الجهاز مع تركيب معقد = التزام واحد؛ الجهاز مع تركيب بسيط وضمان ممتد = ثلاثة التزامات (أو اثنان).",
+        "الخطوة 3 — تحديد سعر المعاملة: ابدأ بالمقابل الثابت، وضِف المقابل المتغير بمبلغ لا يُرجَّح حدوث انعكاس جوهري له لاحقًا (قيد السقف)، وعدّل مكوّن التمويل المهم، وقِس المقابل غير النقدي بالقيمة العادلة.",
+        "الخطوة 4 — التخصيص: وزّع السعر على الالتزامات بنسبة أسعار البيع المستقلة. لو في خصم، وزّعه تناسبيًا إلا إذا كان الدليل يخص التزامًا بعينه.",
+        "الخطوة 5 — الاعتراف: اعترف عند نقل السيطرة. للخدمات والإنشاء: قِس التقدم (تكلفة إلى إجمالي التكلفة المتوقعة، أو وحدات منجزة) واعترف بالنسبة نفسها من الإيراد.",
+        "الخطوة 6 — القيود والإفصاح: تفصيل الإيراد، أرصدة العقود (أصل عقد / التزام عقد)، الأحكام والتقديرات الهامة، وتفصيل الالتزامات المتبقية (المبلغ والتوقيت)."
+      ]},
+      {"t": "note", "x": "أصل العقد = ما تم الاعتراف به من إيراد قبل الفاتورة. التزام العقد = ما تم تحصيله قبل الاعتراف بالإيراد (دفعة مقدمة). الاثنان يُعرضان في قائمة المركز المالي ضمن أرصدة العقود."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال 1 — تخصيص سعر المعاملة. تعاقدت المنشأة على بيع جهاز مع خدمة صيانة سنتين بمبلغ إجمالي 100,000 ريال. سعر البيع المستقل للجهاز 80,000 وللصيانة 30,000."},
+      {"t": "calc", "x": [
+        ["سعر العقد الإجمالي", "100,000"],
+        ["مجموع أسعار البيع المستقلة (80,000 + 30,000)", "110,000"],
+        ["نصيب الجهاز = 100,000 × 80/110", "72,727"],
+        ["نصيب الصيانة = 100,000 × 30/110", "27,273"]
+      ]},
+      {"t": "je", "x": [
+        ["عند التسليم — إثبات إيراد الجهاز", "72,727", ""],
+        ["التزام عقد (إيراد صيانة مؤجل)", "", "27,273"],
+        ["إيراد المبيعات", "", "72,727"]
+      ]},
+      {"t": "p", "x": "ثم يُعترف بـ 27,273 ÷ 24 شهرًا = 1,136 شهريًا على مدى فترة الصيانة، لأن الالتزام يُستوفى على مدى الفترة."},
+      {"t": "p", "x": "مثال 2 — المقابل المتغير. عقد بقيمة 500,000 مع حافز إنجاز 50,000 يُمنح لو سُلّم قبل 30 يومًا. احتمال التسليم المبكر 60%، والمبلغ الأكثر احتمالًا (لو السيناريو ثنائي) هو 50,000، لكن قيد السقف يمنع الاعتراف به لأن الانعكاس جوهري. الحل العملي: لا تعترف بالحافز حتى تتضح الإمكانية، وتفصح عن العقد كأصل/التزام حسب الحال."},
+      {"t": "p", "x": "مثال 3 — عقد إنشاء بنسبة الإتمام. قيمة العقد 1,200,000، التكلفة المتوقعة 900,000، التكلفة الفعلية للسنة الأولى 270,000."},
+      {"t": "calc", "x": [
+        ["نسبة الإتمام = 270,000 ÷ 900,000", "30%"],
+        ["إيراد السنة = 1,200,000 × 30%", "360,000"],
+        ["التكلفة المعترف بها", "270,000"],
+        ["الربح الإجمالي للسنة", "90,000"]
+      ]},
+      {"t": "note", "x": "لو التكلفة المتوقعة زادت لـ 1,300,000 والعقد ثابت، يصبح العقد خاسرًا: يُعترف بالخسارة المتوقعة كاملة فورًا (مخصص خسارة عقد) لا على أساس النسبة."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "الاعتراف بالإيراد عند إصدار الفاتورة أو عند التحصيل بدل نقل السيطرة.",
+        "تخصيص الخصم على الالتزام الأول فقط بدل توزيعه تناسبيًا على كل الالتزامات.",
+        "الاعتراف بالمقابل المتغير كاملًا بدون قيد السقف (لن يحدث انعكاس جوهري).",
+        "دمج التزامات منفصلة في التزام واحد (بيع جهاز + ضمان ممتد) أو العكس.",
+        "إهمال مكوّن التمويل المهم في الدفعة المقدمة الكبيرة أو الآجل الطويل.",
+        "معالجة بضاعة الأمانة (consignment) كمبيعات قبل بيعها للعميل النهائي.",
+        "مصروف عمولة البيع فورًا بدل رسملتها كتكلفة حصول على العقد.",
+        "الاعتراف بالإيراد في عقد قابل للإلغاء بدون جزاء — الحقوق غير قابلة للتنفيذ فلا يوجد عقد.",
+        "الخلط بين أصل العقد (إيراد قبل الفاتورة) والتزام العقد (تحصيل قبل الإيراد)."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "Under IFRS 15 revenue is the consideration a company expects to be entitled to in exchange for transferring goods or services to a customer, recognised when control transfers — not when an invoice is issued or cash is collected. The standard turns on two questions: has control passed, and for how much?"},
+      {"t": "p", "x": "Before 2018, IAS 18 covered goods and services and IAS 11 covered construction contracts. Both measured revenue by a transfer of risks and rewards, so the same contract could be treated two different ways in two industries. IFRS 15 replaced them with one five-step model that applies to every contract with a customer."},
+      {"t": "p", "x": "The core idea: a contract is a set of promises, called performance obligations. Each distinct promise is measured and recognised on its own. So the analysis starts by breaking the contract apart, then prices it, then allocates the price."},
+      {"t": "note", "x": "Exam distinction: control is the ability to direct the use of an asset and obtain its benefits. It is not the transfer of risks and rewards (that was the old IAS 18 wording), and it is not the same as legal title."}
+    ],
+    "tree": [
+      {"t": "Contract with a customer", "c": [
+        {"t": "Contract criteria", "c": [
+          {"t": "Parties have approved and are committed"},
+          {"t": "Rights are identifiable and enforceable"},
+          {"t": "Payment terms are defined"},
+          {"t": "Commercial substance"},
+          {"t": "Collection is probable"}
+        ]},
+        {"t": "Performance obligations", "c": [
+          {"t": "Distinct: customer benefits on its own or with available resources"},
+          {"t": "Distinct: separately identifiable within the contract"},
+          {"t": "Not distinct: combined into one obligation"}
+        ]},
+        {"t": "Transaction price", "c": [
+          {"t": "Fixed consideration"},
+          {"t": "Variable consideration: discounts, rebates, incentives, penalties"},
+          {"t": "Significant financing component"},
+          {"t": "Non-cash consideration"},
+          {"t": "Consideration payable to the customer"}
+        ]},
+        {"t": "Allocation", "c": [
+          {"t": "Based on stand-alone selling prices"},
+          {"t": "Discounts allocated proportionately"},
+          {"t": "Exception where evidence supports a specific obligation"}
+        ]},
+        {"t": "Recognition", "c": [
+          {"t": "At a point in time (most goods)"},
+          {"t": "Over time (services, construction)"},
+          {"t": "Progress measured by inputs or outputs"}
+        ]},
+        {"t": "Contract costs", "c": [
+          {"t": "Costs to obtain: capitalise if recoverable"},
+          {"t": "Costs to fulfil: capitalise if they relate to the contract and generate resources"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "Step 1 — Identify the contract: test the five criteria. If they are not met, no revenue is recognised and any cash received is a liability.",
+        "Step 2 — Identify performance obligations: split the contract into distinct promises. Equipment plus complex installation is one obligation; equipment plus simple installation plus an extended warranty is two or three.",
+        "Step 3 — Determine the transaction price: start from fixed consideration, include variable consideration only up to the amount for which a significant reversal is not expected, adjust for a significant financing component, and measure non-cash consideration at fair value.",
+        "Step 4 — Allocate: spread the price across obligations using stand-alone selling prices, allocating any discount proportionately unless the evidence supports a specific obligation.",
+        "Step 5 — Recognise: recognise when control transfers. For services and construction, measure progress (costs incurred over total expected costs, or units delivered) and recognise the same percentage of revenue.",
+        "Step 6 — Journal entries and disclosure: revenue disaggregation, contract balances (contract asset or contract liability), significant judgements, and the remaining performance obligations with timing."
+      ]},
+      {"t": "note", "x": "Contract asset = revenue recognised before invoicing. Contract liability = cash received before revenue is recognised (a prepayment). Both sit in the statement of financial position as contract balances."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — allocating the transaction price. Equipment plus two years of maintenance sold for 100,000. Stand-alone selling prices are 80,000 for the equipment and 30,000 for maintenance."},
+      {"t": "calc", "x": [
+        ["Total contract price", "100,000"],
+        ["Sum of stand-alone prices (80,000 + 30,000)", "110,000"],
+        ["Equipment = 100,000 x 80/110", "72,727"],
+        ["Maintenance = 100,000 x 30/110", "27,273"]
+      ]},
+      {"t": "je", "x": [
+        ["On delivery — equipment revenue", "72,727", ""],
+        ["Contract liability (deferred maintenance)", "", "27,273"],
+        ["Sales revenue", "", "72,727"]
+      ]},
+      {"t": "p", "x": "The 27,273 is then recognised at 1,136 per month over the 24-month maintenance period, because that obligation is satisfied over time."},
+      {"t": "p", "x": "Example 2 — variable consideration. A 500,000 contract carries a 50,000 early-completion bonus payable if delivery beats the deadline by 30 days. If early delivery is only 60% likely, the bonus is constrained: it is not recognised until the uncertainty resolves, because a significant reversal is possible."},
+      {"t": "p", "x": "Example 3 — construction recognised over time. Contract price 1,200,000, total expected cost 900,000, cost incurred in year 1 270,000."},
+      {"t": "calc", "x": [
+        ["Progress = 270,000 / 900,000", "30%"],
+        ["Year 1 revenue = 1,200,000 x 30%", "360,000"],
+        ["Cost recognised", "270,000"],
+        ["Gross profit for the year", "90,000"]
+      ]},
+      {"t": "note", "x": "If expected cost rises to 1,300,000 on a fixed price, the contract is loss-making: the whole expected loss is recognised immediately as a provision, not spread over the progress percentage."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Recognising revenue on invoice or on cash receipt instead of on transfer of control.",
+        "Allocating a discount to the first obligation instead of proportionately.",
+        "Recognising variable consideration in full without applying the constraint.",
+        "Combining distinct obligations into one, or splitting an obligation that is not distinct.",
+        "Ignoring a significant financing component on large prepayments or long credit terms.",
+        "Treating consignment stock as a sale before the end customer buys it.",
+        "Expensing a sales commission immediately instead of capitalising it as a cost to obtain a contract.",
+        "Recognising revenue on a contract either party can cancel without penalty — the rights are not enforceable.",
+        "Confusing a contract asset (revenue before invoicing) with a contract liability (cash before revenue)."
+      ]}
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "slug": "law-companies",
+  "subj": "law",
+  "id": "نظام الشركات",
+  "ar_title": "نظام الشركات: الأشكال والمسؤولية والتأسيس",
+  "en_title": "Companies law: forms, liability and incorporation",
+  "ar_sub": "من يتحمل الخسارة؟ وأي شكل يصلح لأي مشروع — بالنظام السعودي الساري",
+  "en_sub": "Who bears the loss, and which form fits which business — under the law in force",
+  "ar_full": "نظام الشركات: الأشكال والمسؤولية والتأسيس",
+  "en_full": "Companies law: forms, liability and incorporation",
+  "ar_desc": "شرح مفصل لنظام الشركات السعودي في زمالة SOCPA: أشكال الشركات بعد نظام 2022، حدود مسؤولية الشريك، رأس المال، التأسيس والحوكمة، والتحول والاندماج والتصفية — بأمثلة وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "الشركة في النظام السعودي كيان قانوني مستقل: لها ذمة مالية مستقلة عن ذمم الشركاء، وتكتسب شخصيتها الاعتبارية بإتمام إجراءات التأسيس وفق النظام، لا بمجرد توقيع عقد بين الشركاء. هذا الاستقلال هو أصل كل الأحكام: من يتحمل الخسارة؟ ومن يدير؟ ومن يستطيع التصرف في الأموال؟"},
+      {"t": "p", "x": "الفكرة الجوهرية: اختيار شكل الشركة مقايضة بين ثلاث خصائص. المسؤولية (محدودة أم غير محدودة)، والمرونة في الإدارة (شريك واحد يدير أم حوكمة مجالس ولجان)، والقدرة على جمع رأس المال (أسهم قابلة للتداول أم حصص لا تُتداول بحرية). كل شكل يوازن بينها بشكل مختلف، والامتحان يسأل عن الأثر العملي لذلك."},
+      {"t": "p", "x": "النظام الساري هو نظام الشركات الصادر بالمرسوم الملكي رقم (م/132) وتاريخ 1/12/1443هـ، ونُشر في 23/12/1443هـ، وعمل به بعد مائة وثمانين يومًا من النشر (19 يناير 2023م)، وحل محل نظام الشركات م/3 لعام 1437هـ ونظام الشركات المهنية م/17 لعام 1441هـ."},
+      {"t": "note", "x": "تغيير مهم يُسأل عنه: النظام الحالي لم يعد يعرف شكل «شركة التوصية بالأسهم» ولا «شركة المحاصة» كأشكال نظامية. الأشكال التي يتضمنها: التضامن، التوصية البسيطة، المساهمة، المساهمة المبسطة، ذات المسؤولية المحدودة، والشركة غير الربحية، والشركة المهنية، مع أحكام للشركة القابضة والتابعة."}
+    ],
+    "tree": [
+      {"t": "أشكال الشركات في النظام الساري", "c": [
+        {"t": "شركة التضامن", "c": [
+          {"t": "مسؤولية تضامنية غير محدودة لكل شريك"},
+          {"t": "الشركاء شركاء متضامنون في الإدارة عمومًا"},
+          {"t": "لا تُقبل مساهمة بغير رأس المال كقاعدة (العمل والحصة)"}
+        ]},
+        {"t": "شركة التوصية البسيطة", "c": [
+          {"t": "شريك متضامن: مسؤولية غير محدودة"},
+          {"t": "شريك موصٍ: مسؤولية محدودة بقدر حصته ولا يشارك في الإدارة"}
+        ]},
+        {"t": "شركة المساهمة", "c": [
+          {"t": "مسؤولية المساهم محدودة بقيمة أسهمه"},
+          {"t": "رأس مال مصدر لا يقل عن 500,000 ريال ويُدفع 25% منه عند التأسيس"},
+          {"t": "حوكمة كاملة: جمعية عامة، مجلس إدارة، مراجع، لجنة مراجعة"}
+        ]},
+        {"t": "شركة المساهمة المبسطة", "c": [
+          {"t": "لا حد أدنى لرأس المال — يحدده النظام الأساس"},
+          {"t": "يجوز النص على رأس مال مصرح به"},
+          {"t": "مساهم واحد ممكن، ومسؤوليته محدودة بما خصصه"},
+          {"t": "أُدخلت للشركات الناشئة والعائلية وهياكل رأس المال الجريء"}
+        ]},
+        {"t": "الشركة ذات المسؤولية المحدودة", "c": [
+          {"t": "مسؤولية الشريك محدودة بقدر حصته"},
+          {"t": "لا تُطرح حصصها للاكتتاب العام"},
+          {"t": "الأكثر شيوعًا للمنشآت الصغيرة والمتوسطة"}
+        ]},
+        {"t": "الشركة غير الربحية", "c": [
+          {"t": "غرضها غير هادف للربح"},
+          {"t": "لها شخصية اعتبارية وأحكام خاصة في النظام"}
+        ]},
+        {"t": "الشركة المهنية", "c": [
+          {"t": "تعمل في مهنة مرخصة (محاسبة، هندسة، طب...)"},
+          {"t": "المسؤولية المهنية الشخصية تبقى على الشريك الممارس"}
+        ]}
+      ]},
+      {"t": "التأسيس", "c": [
+        {"t": "عقد تأسيس للشركات الشخصية أو نظام أساس للمساهمة"},
+        {"t": "استيفاء المتطلبات النظامية والسجل التجاري"},
+        {"t": "النشر والاكتساب الرسمي للشخصية الاعتبارية"}
+      ]},
+      {"t": "الحوكمة", "c": [
+        {"t": "الجمعية العامة (عادية/غير عادية)"},
+        {"t": "مجلس الإدارة والمسؤولية عن الإدارة"},
+        {"t": "المراجع الخارجي ولجنة المراجعة"},
+        {"t": "حدود الإقراض والضمانات لأعضاء الإدارة"}
+      ]},
+      {"t": "تغيير الكيان", "c": [
+        {"t": "التحول بين الأشكال"},
+        {"t": "الاندماج والاستحواذ والتقسيم"},
+        {"t": "انقضاء الشركة وتصفيتها"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "حدد الغرض والنشاط: مهنة مرخصة تستدعي الشركة المهنية، غرض خيري يستدعي غير الربحية، مشروع ناشئ يستدعي المساهمة المبسطة.",
+        "حدد تحمّل المخاطرة: هل يقبل الشريك أن تصل يده إلى أمواله الشخصية (تضامن) أم يريد سقفًا لحصته؟",
+        "حدد طريقة جمع رأس المال: طرح عام أو مستثمرون يريدون أسهمًا قابلة للتداول تستدعي شركة مساهمة.",
+        "جهّز عقد التأسيس أو النظام الأساس بما يتوافق مع النظام ولائحته التنفيذية، مع تحديد رأس المال والحصص والإدارة.",
+        "أكمل إجراءات التأسيس والسجل التجاري والنشر، فلا شخصية اعتبارية قبل ذلك.",
+        "اضبط الحوكمة: جمعية عامة ومجلس إدارة ومراجع ولجنة مراجعة حسب الشكل وحجم الشركة.",
+        "عند التغيير: التزم بأحكام التحول أو الاندماج أو التقسيم، وعند الانقضاء بأحكام التصفية وتعيين المصفي."
+      ]},
+      {"t": "note", "x": "في المساهمة يجب ألا يقل رأس المال المصدر عن خمسمائة ألف ريال، وألا يقل المدفوع منه عند التأسيس عن الربع. أما المساهمة المبسطة فلا يسري عليها هذا الحد الأدنى، ويحدد نظامها الأساس رأس مالها المصدر والمدفوع."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال 1 — أثر الشكل على الخسارة. شركة ذات مسؤولية محدودة برأس مال 100,000 ريال، حصة شريك 60%. تعثرت الشركة بخسائر تراكمية 500,000 ريال تفوق رأس مالها."},
+      {"t": "calc", "x": [
+        ["رأس المال المدفوع", "100,000"],
+        ["حصته في رأس المال", "60,000"],
+        ["أقصى ما يخسره الشريك في ذات المسؤولية المحدودة", "حصته (60,000)"],
+        ["لو كانت شركة تضامن لتحمل الشريك", "الخسارة كاملة بالتضامن"]
+      ]},
+      {"t": "p", "x": "هذا هو الفرق العملي بين الشكلين: في التضامن تُفتح ذمة الشريك الشخصية للدائنين، وفي المساهمة والمحدودة ومساهمة مبسطة تقف الخسارة عند حد الحصة أو السهم."},
+      {"t": "p", "x": "مثال 2 — رأس المال في المساهمة. شركة مساهمة رأس مالها المصدر 2,000,000 ريال. المدفوع عند التأسيس لا يقل عن 25% = 500,000 ريال، والباقي يُستدعى وفق ما يقرره النظام الأساس والنظام."},
+      {"t": "calc", "x": [
+        ["رأس المال المصدر", "2,000,000"],
+        ["الحد الأدنى للمدفوع عند التأسيس = 25%", "500,000"],
+        ["الباقي غير المدفوع", "1,500,000"]
+      ]},
+      {"t": "p", "x": "مثال 3 — مساهمة مبسطة بمساهم واحد. مؤسس واحد أسس شركة مساهمة مبسطة برأس مال 50,000 ريال. مسؤوليته محدودة بما خصصه من رأس مال، ولا يسري الحد الأدنى للمساهمة، ويجوز أن ينص النظام الأساس على رأس مال مصرح به."},
+      {"t": "note", "x": "الشركة المهنية لا تُعفي الشريك من المسؤولية المهنية: لو أخطأ المحاسب أو المهندس في عمله، تبقى مسؤوليته الشخصية والمهنية قائمة بجانب مسؤولية الشركة."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "الاعتماد على نظام الشركات القديم (م/3) وذكر «شركة التوصية بالأسهم» أو «المحاصة» كأشكال قائمة.",
+        "الخلط بين المسؤولية المحدودة وغير المحدودة عند تحديد مركز الشريك الموصي.",
+        "نسيان أن المساهمة المبسطة لا حد أدنى لرأس مالها، أو تطبيق حد المساهمة عليها.",
+        "الخلط بين الشركة القابضة والشركة التابعة في وصف العلاقة.",
+        "اعتبار الشركة تكتسب شخصيتها الاعتبارية بمجرد توقيع العقد دون إتمام إجراءات التأسيس.",
+        "إغفال أن الشريك الموصي لا يشارك في الإدارة وإلا فقد حماية المسؤولية المحدودة.",
+        "الخلط بين الاندماج (ذوبان كيان في آخر) والاستحواذ (شراء حصة مسيطرة مع بقاء الكيان).",
+        "تجاهل أحكام التصفية عند الانقضاء، وتوزيع الأموال قبل سداد الدائنين.",
+        "الاعتماد على نص قديم أو لائحة ملغاة — يُراجع دائمًا النظام الساري ولائحته التنفيذية."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "A company under Saudi law is a separate legal entity: it has its own financial liability separate from the partners, and it acquires legal personality by completing incorporation under the law, not merely by signing a contract. That separation drives everything else — who bears a loss, who manages, and who may deal with the assets."},
+      {"t": "p", "x": "The core idea: choosing a company form trades off three things — liability (limited or unlimited), management flexibility (one owner-manager or full board governance), and the ability to raise capital (transferable shares or restricted interests). Each form balances them differently, and exams test the practical consequence."},
+      {"t": "p", "x": "The law in force is the Companies Law issued by Royal Decree M/132 dated 1/12/1443H, published 23/12/1443H and effective one hundred and eighty days after publication (19 January 2023). It replaced the Companies Law M/3 of 1437H and the Professional Companies Law M/17 of 1441H."},
+      {"t": "note", "x": "A change that gets examined: the current law no longer recognises the joint-stock limited partnership (توصية بالأسهم) or the concealed partnership (محاصة) as statutory forms. Its forms are: general partnership, limited partnership, joint-stock company, simplified joint-stock company, limited liability company, non-profit company and professional company, with rules for holding and subsidiary companies."}
+    ],
+    "tree": [
+      {"t": "Forms under the law in force", "c": [
+        {"t": "General partnership", "c": [
+          {"t": "Joint and several, unlimited liability for every partner"},
+          {"t": "Partners generally manage the business"}
+        ]},
+        {"t": "Limited partnership", "c": [
+          {"t": "General partner: unlimited liability"},
+          {"t": "Limited partner: liability capped at the contribution, and no management role"}
+        ]},
+        {"t": "Joint-stock company", "c": [
+          {"t": "Shareholder liability limited to the shares held"},
+          {"t": "Issued capital at least 500,000 SAR with 25% paid on incorporation"},
+          {"t": "Full governance: general assembly, board, auditor, audit committee"}
+        ]},
+        {"t": "Simplified joint-stock company", "c": [
+          {"t": "No minimum capital — set in the articles"},
+          {"t": "Authorised capital permitted"},
+          {"t": "Single shareholder possible with limited liability"},
+          {"t": "Introduced for startups, family businesses and venture structures"}
+        ]},
+        {"t": "Limited liability company", "c": [
+          {"t": "Liability limited to the partner's interest"},
+          {"t": "Interests are not offered to the public"},
+          {"t": "The common form for SMEs"}
+        ]},
+        {"t": "Non-profit company", "c": [
+          {"t": "Purpose is not profit"},
+          {"t": "Separate legal personality with its own rules"}
+        ]},
+        {"t": "Professional company", "c": [
+          {"t": "Practises a licensed profession"},
+          {"t": "The practising partner keeps personal professional liability"}
+        ]}
+      ]},
+      {"t": "Incorporation", "c": [
+        {"t": "Partnership agreement or articles of association"},
+        {"t": "Statutory requirements and commercial registration"},
+        {"t": "Publication and acquisition of legal personality"}
+      ]},
+      {"t": "Governance", "c": [
+        {"t": "General assembly (ordinary and extraordinary)"},
+        {"t": "Board of directors and its responsibility"},
+        {"t": "External auditor and audit committee"},
+        {"t": "Limits on loans and guarantees to directors"}
+      ]},
+      {"t": "Changing the entity", "c": [
+        {"t": "Conversion between forms"},
+        {"t": "Merger, acquisition and division"},
+        {"t": "Termination and liquidation"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "Identify the purpose: a licensed profession needs a professional company, a charitable purpose a non-profit company, a startup a simplified joint-stock company.",
+        "Decide on risk: will a partner accept personal assets being exposed (partnership), or must exposure stop at the contribution?",
+        "Decide how capital is raised: a public offering or investors wanting tradeable shares points to a joint-stock company.",
+        "Prepare the partnership agreement or articles in line with the law and its implementing regulations, fixing capital, interests and management.",
+        "Complete incorporation, commercial registration and publication — there is no legal personality before that.",
+        "Put governance in place: general assembly, board, auditor and audit committee according to form and size.",
+        "On change, follow the rules for conversion, merger or division; on termination, follow the liquidation rules and the appointment of a liquidator."
+      ]},
+      {"t": "note", "x": "A joint-stock company's issued capital may not be less than 500,000 SAR and at least one quarter must be paid on incorporation. A simplified joint-stock company is not subject to that minimum; its articles set the issued and paid-up capital."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — how the form changes the loss. An LLC with capital of 100,000; one partner holds 60%. Accumulated losses reach 500,000, more than the capital."},
+      {"t": "calc", "x": [
+        ["Paid-up capital", "100,000"],
+        ["That partner's interest", "60,000"],
+        ["Maximum loss in an LLC", "the interest (60,000)"],
+        ["In a general partnership the partner would bear", "the whole loss jointly"]
+      ]},
+      {"t": "p", "x": "That is the practical difference: in a partnership the creditor reaches the partner's personal assets; in a joint-stock, LLC or simplified joint-stock company the loss stops at the share or interest."},
+      {"t": "p", "x": "Example 2 — joint-stock capital. Issued capital of 2,000,000. At least 25% must be paid on incorporation."},
+      {"t": "calc", "x": [
+        ["Issued capital", "2,000,000"],
+        ["Minimum paid on incorporation = 25%", "500,000"],
+        ["Unpaid balance", "1,500,000"]
+      ]},
+      {"t": "p", "x": "Example 3 — single-shareholder simplified joint-stock company. One founder incorporates with capital of 50,000. Liability is limited to the capital contributed, the joint-stock minimum does not apply, and the articles may provide for authorised capital."},
+      {"t": "note", "x": "A professional company does not remove professional liability: if the accountant or engineer is negligent, personal professional liability survives alongside the company's liability."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Relying on the old law (M/3) and listing the joint-stock limited partnership or the concealed partnership as current forms.",
+        "Confusing limited and unlimited liability when describing a limited partner's position.",
+        "Applying the joint-stock minimum capital to a simplified joint-stock company.",
+        "Confusing a holding company with a subsidiary.",
+        "Assuming legal personality arises on signing the contract rather than on completing incorporation.",
+        "Forgetting that a limited partner who takes part in management loses the protection of limited liability.",
+        "Confusing a merger (one entity absorbs another) with an acquisition (buying control while the entity survives).",
+        "Ignoring liquidation rules and distributing assets before creditors are paid.",
+        "Relying on a repealed text — always check the law in force and its implementing regulations."
+      ]}
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "aud-evidence",
+  "subj": "aud",
+  "id": "ISA 500–580",
+  "ar_title": "الحصول على أدلة المراجعة",
+  "en_title": "Obtaining audit evidence",
+  "ar_sub": "الكفاية والملاءمة، إجراءات الحصول على الدليل، العينات، والإقرارات المكتوبة",
+  "en_sub": "Sufficiency and appropriateness, evidence procedures, sampling and written representations",
+  "ar_full": "الحصول على أدلة المراجعة (ISA 500 – ISA 580)",
+  "en_full": "Obtaining audit evidence (ISA 500 – ISA 580)",
+  "ar_desc": "شرح مفصل لأدلة المراجعة في زمالة SOCPA: كفاية وملاءمة الدليل، موثوقية المصدر، التأكيدات الخارجية، العينات وإسقاط الخطأ، والإقرارات المكتوبة — بأمثلة رقمية وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "دليل المراجعة هو كل المعلومات التي يستخدمها المراجع للوصول إلى استنتاجاته التي يبني عليها رأيه. والرأي نفسه تأكيد معقول لا تأكيد مطلق، لأن الدليل في المراجعة إقناعي لا قاطع: المراجع يجمع دليلًا كافيًا ومناسبًا حتى تنخفض مخاطر المراجعة إلى مستوى منخفض مقبول."},
+      {"t": "p", "x": "الفكرة الجوهرية: الدليل يُقاس بخصيصتين مختلفتين تمامًا. الكفاية = الكمية، والملاءمة = الجودة (هل الدليل مرتبط بالتأكيد المطلوب؟ وهل مصدره موثوق؟). دليل كثير من مصدر ضعيف لا يعوّض دليلًا قليلًا من مصدر قوي."},
+      {"t": "p", "x": "ترتيب الموثوقية الذي يتكرر في الامتحان: دليل من مصدر خارجي مستقل أقوى من دليل داخلي؛ دليل داخلي في ظل ضوابط فعالة أقوى من دليل داخلي بلا ضوابط؛ دليل حصل عليه المراجع مباشرة (فحص، ملاحظة، إعادة حساب) أقوى من دليل غير مباشر؛ المستندات أقوى من الاستفسارات الشفهية."},
+      {"t": "note", "x": "قاعدة لا استثناء لها: الاستفسار وحده لا يكفي أبدًا كدليل مراجعة، ولا يُعد بديلًا عن إجراءات أخرى. الاستفسار يوجّه المراجع إلى مكان الدليل، لكنه ليس الدليل."}
+    ],
+    "tree": [
+      {"t": "إجراءات الحصول على الدليل", "c": [
+        {"t": "فحص السجلات والمستندات (داخلي/خارجي)"},
+        {"t": "فحص الأصول ماديًا (وجود)"},
+        {"t": "الملاحظة (كيف يؤدي الشخص إجراءً)"},
+        {"t": "الاستفسار (من داخل أو خارج المنشأة)"},
+        {"t": "التأكيد الخارجي (ISA 505)"},
+        {"t": "إعادة الحساب (دقة العمليات الحسابية)"},
+        {"t": "إعادة التنفيذ (تشغيل ضابط من جديد)"},
+        {"t": "الإجراءات التحليلية (ISA 520)"}
+      ]},
+      {"t": "التأكيدات التي يغطيها الدليل", "c": [
+        {"t": "الوجود: الأصل موجود فعلًا"},
+        {"t": "الاكتمال: كل ما يجب تسجيله سُجل"},
+        {"t": "التقييم والتخصيص: المبلغ صحيح"},
+        {"t": "الحقوق والالتزامات: ملكية المنشأة"},
+        {"t": "العرض والإفصاح: مصنف وموصوف صحيحًا"}
+      ]},
+      {"t": "إجراءات إلزامية في كل مراجعة", "c": [
+        {"t": "حضور الجرد الفعلي (ISA 501)"},
+        {"t": "تأكيدات أرصدة المدينين (ISA 505)"},
+        {"t": "الاستفسار عن الدعاوى والنزاعات (ISA 502)"},
+        {"t": "الأطراف ذات العلاقة (ISA 550)"},
+        {"t": "الأحداث اللاحقة (ISA 560)"},
+        {"t": "الاستمرارية (ISA 570)"},
+        {"t": "الإقرارات المكتوبة (ISA 580)"}
+      ]},
+      {"t": "العينات (ISA 530)", "c": [
+        {"t": "إحصائية: عشوائية، تُقاس مخاطر المعاينة"},
+        {"t": "غير إحصائية: حكم مهني، لا تُقاس رياضيًا"},
+        {"t": "عينة الأخطاء تُسقط على المجتمع كله"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "حدد البند وتأكيداته: للمخزون تحتاج وجودًا وتقييمًا؛ للمدينين تحتاج وجودًا واكتمالًا وتقييمًا (التحصيل).",
+        "اختر الإجراء المناسب للتأكيد: الجرد للموجودات المادية، التأكيد الخارجي للمبالغ عند الغير، فحص المستندات للحقوق والالتزامات.",
+        "حدد حجم العينة ومخاطر المعاينة، واختر طريقة الاختيار (عشوائية أو منهجية أو مركّزة على البنود الكبيرة).",
+        "نفّذ الإجراء ووثّق النتائج، وسجّل كل خطأ بدقة: القيمة الدفترية والقيمة المدققة.",
+        "قيّم نتائج العينة: احسب نسبة الخطأ وأسقطها على المجتمع، ثم أضف الأخطاء المعروفة المؤكدة.",
+        "قارن إجمالي الخطأ المسقط بالأهمية النسبية، وقرّر هل تحتاج إجراءات إضافية أم لا.",
+        "احصل على إقرارات مكتوبة من الإدارة مؤرخة بتاريخ تقرير المراجع، تغطي المسؤوليات والإفصاحات الكاملة.",
+        "قيّم كفاية الأدلة إجمالًا قبل إصدار الرأي — لو غير كافية، خفض الرأي أو اطلب إجراءات إضافية."
+      ]},
+      {"t": "note", "x": "لا يطلب المراجع تأكيدات خارجية فقط للعملاء: تُستخدم أيضًا للبنوك والموردين والمحامين وأمناء الحفظ. ولو لم يصل الرد، ينفّذ إجراءات بديلة (فحص مستندات ما بعد التاريخ، اختبار التحصيلات اللاحقة)."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال 1 — عينة أرصدة المدينين. المجتمع 4,000 بند بقيمة دفترية 2,000,000 ريال. العينة 100 بند بقيمة دفترية 50,000 ريال، وُجد فيها خطأ واحد 1,500 ريال."},
+      {"t": "calc", "x": [
+        ["نسبة الخطأ في العينة = 1,500 ÷ 50,000", "3%"],
+        ["الخطأ المسقط = 3% × 2,000,000", "60,000"],
+        ["أخطاء معروفة مؤكدة خارج العينة", "25,000"],
+        ["إجمالي الخطأ المقدّر", "85,000"]
+      ]},
+      {"t": "p", "x": "لو الأهمية النسبية 100,000 ريال، فالخطأ المقدّر أقل منها، لكنه قريب منها؛ تقييم المراجع قد يدفعه لزيادة العينة أو لطلب تصحيح من الإدارة قبل إصدار الرأي."},
+      {"t": "p", "x": "مثال 2 — تأكيدات خارجية. أُرسلت 40 تأكيدًا، وصل 32 ردًا إيجابيًا، و8 لم تُرد. لا يجوز اعتبار الصامتين صحيحين: تُنفّذ إجراءات بديلة لكل واحد منهم (فحص فاتورة الشحن وأمر البيع والتحصيل اللاحق)."},
+      {"t": "note", "x": "الرد الشفهي على التأكيد لا يُعد دليلًا موثوقًا؛ المطلوب رد مكتوب من الطرف الثالث مباشرة إلى المراجع. ولو شك المراجع في موثوقية الرد، يتحقق من المصدر."},
+      {"t": "p", "x": "مثال 3 — قياس كفاية الدليل. تأكيد الوجود للمخزون يمكن تغطيته بحضور الجرد والفحص المادي. تأكيد التقييم (هل المخزون مسجل بأقل من التكلفة أو القيمة القابلة للتحقق؟) لا يُغطى بالجرد، ويحتاج فحص أسعار البيع اللاحقة وحساب صافي القيمة القابلة للتحقق."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "اعتبار الاستفسار الشفهي من الإدارة دليلًا كافيًا على الوجود أو الاكتمال.",
+        "استخدام إقرارات الإدارة كبديل عن إجراءات المراجعة بدل أن تكون مكمّلة لها.",
+        "تأريخ الإقرارات المكتوبة بنهاية السنة المالية بدل تاريخ تقرير المراجع.",
+        "تجاهل التأكيدات التي لم تُرد واعتبارها مطابقة، بدل تنفيذ إجراءات بديلة.",
+        "الخلط بين الكفاية (الكمية) والملاءمة (الجودة) في الإجابة على السؤال النظري.",
+        "عدم إسقاط أخطاء العينة على المجتمع كله، والاكتفاء بالخطأ المكتشف.",
+        "الاعتماد على مستندات داخلية (أوامر شراء، إيصالات استلام) بدون اختبار الضوابط التي تحكمها.",
+        "تغطية تأكيد الوجود فقط وإهمال الاكتمال، أو العكس — كل تأكيد يحتاج دليلًا خاصًا.",
+        "اعتبار أن العينة الإحصائية بلا مخاطر معاينة، أو أن زيادة حجم العينة تعالج خطأ منهجيًا في التصميم."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "Audit evidence is all the information the auditor uses to reach the conclusions on which the opinion is based. The opinion itself is reasonable assurance, not absolute assurance, because evidence is persuasive rather than conclusive: the auditor gathers enough appropriate evidence to reduce audit risk to an acceptably low level."},
+      {"t": "p", "x": "The core idea: evidence is judged on two separate things. Sufficiency is quantity; appropriateness is quality — is it relevant to the assertion, and is the source reliable? A large amount of weak evidence never substitutes for a small amount of strong evidence."},
+      {"t": "p", "x": "The reliability order that keeps appearing in exams: evidence from an independent external source beats internal evidence; internal evidence under effective controls beats internal evidence without them; evidence the auditor obtained directly (inspection, observation, recalculation) beats indirect evidence; documents beat oral enquiry."},
+      {"t": "note", "x": "A rule with no exceptions: enquiry alone is never sufficient audit evidence and never replaces another procedure. Enquiry points the auditor towards evidence; it is not the evidence."}
+    ],
+    "tree": [
+      {"t": "Evidence procedures", "c": [
+        {"t": "Inspection of records and documents"},
+        {"t": "Physical inspection of assets (existence)"},
+        {"t": "Observation of a process being performed"},
+        {"t": "Enquiry of internal or external parties"},
+        {"t": "External confirmation (ISA 505)"},
+        {"t": "Recalculation"},
+        {"t": "Reperformance of a control"},
+        {"t": "Analytical procedures (ISA 520)"}
+      ]},
+      {"t": "Assertions the evidence must cover", "c": [
+        {"t": "Existence"},
+        {"t": "Completeness"},
+        {"t": "Valuation and allocation"},
+        {"t": "Rights and obligations"},
+        {"t": "Presentation and disclosure"}
+      ]},
+      {"t": "Procedures required in every audit", "c": [
+        {"t": "Attendance at the physical inventory count (ISA 501)"},
+        {"t": "External confirmation of receivables (ISA 505)"},
+        {"t": "Enquiry about litigation and claims (ISA 502)"},
+        {"t": "Related parties (ISA 550)"},
+        {"t": "Subsequent events (ISA 560)"},
+        {"t": "Going concern (ISA 570)"},
+        {"t": "Written representations (ISA 580)"}
+      ]},
+      {"t": "Sampling (ISA 530)", "c": [
+        {"t": "Statistical: random, sampling risk is measurable"},
+        {"t": "Non-statistical: judgement based"},
+        {"t": "Errors found must be projected to the population"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "Identify the item and its assertions: inventory needs existence and valuation; receivables need existence, completeness and valuation (recoverability).",
+        "Choose the procedure that matches the assertion: count for physical assets, external confirmation for amounts held by third parties, document inspection for rights and obligations.",
+        "Set sample size and sampling risk, and choose the selection method (random, systematic or targeted at large items).",
+        "Perform the procedure and document results, recording every error precisely — book value and audited value.",
+        "Evaluate the sample: compute the error rate, project it to the population, and add known errors found outside the sample.",
+        "Compare total projected misstatement with materiality and decide whether more work is needed.",
+        "Obtain written representations dated as of the auditor's report date, covering responsibilities and completeness of disclosures.",
+        "Assess whether the evidence is sufficient overall before issuing the opinion — if not, perform more work or modify the opinion."
+      ]},
+      {"t": "note", "x": "External confirmations are not only for customers: they are used for banks, suppliers, lawyers and custodians. If no reply arrives, the auditor performs alternative procedures such as checking post-year-end cash receipts."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — receivables sampling. Population 4,000 items with book value 2,000,000. A sample of 100 items with book value 50,000 contains one error of 1,500."},
+      {"t": "calc", "x": [
+        ["Sample error rate = 1,500 / 50,000", "3%"],
+        ["Projected misstatement = 3% x 2,000,000", "60,000"],
+        ["Known errors outside the sample", "25,000"],
+        ["Total estimated misstatement", "85,000"]
+      ]},
+      {"t": "p", "x": "With materiality at 100,000, the estimate is below it but close. The auditor may extend testing or ask management to correct before the opinion is issued."},
+      {"t": "p", "x": "Example 2 — external confirmations. 40 requests were sent, 32 positive replies arrived and 8 did not. Non-respondents cannot be assumed correct: alternative procedures are performed for each — shipping documents, the sales order and subsequent cash receipt."},
+      {"t": "note", "x": "A verbal confirmation is not reliable evidence; the reply must be written and come directly from the third party to the auditor. If reliability is doubtful, the auditor verifies the source."},
+      {"t": "p", "x": "Example 3 — sufficiency for different assertions. Existence of inventory is covered by attending the count and physical inspection. Valuation is not: it needs subsequent selling prices and a lower-of-cost-and-net-realisable-value calculation."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Treating oral enquiry of management as sufficient evidence of existence or completeness.",
+        "Using written representations as a substitute for audit procedures rather than a complement.",
+        "Dating written representations at the year end instead of the auditor's report date.",
+        "Ignoring unanswered confirmations and treating them as agreed.",
+        "Confusing sufficiency (quantity) with appropriateness (quality) in a theory answer.",
+        "Failing to project sample errors to the population.",
+        "Relying on internal documents without testing the controls over them.",
+        "Covering existence but not completeness, or the reverse — each assertion needs its own evidence.",
+        "Assuming a statistical sample carries no sampling risk, or that a bigger sample fixes a biased design."
+      ]}
+    ]
+  }
+}

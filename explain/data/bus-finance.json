@@ -1,0 +1,218 @@
+{
+  "slug": "bus-finance",
+  "subj": "bus",
+  "id": "الإدارة المالية",
+  "ar_title": "الإدارة المالية: قرارات الاستثمار والتمويل والتقييم",
+  "en_title": "Financial management: investment, financing and appraisal",
+  "ar_sub": "النسب، التعادل، صافي القيمة الحالية، تكلفة رأس المال، ورأس المال العامل",
+  "en_sub": "Ratios, break-even, NPV, cost of capital and working capital",
+  "ar_full": "الإدارة المالية: قرارات الاستثمار والتمويل والتقييم",
+  "en_full": "Financial management: investment, financing and appraisal",
+  "ar_desc": "شرح مفصل للإدارة المالية في بيئة الأعمال لزمالة SOCPA: النسب المالية، تحليل التعادل، NPV وIRR وفترة الاسترداد، WACC ورأس المال العامل، بأمثلة رقمية وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "الإدارة المالية تدير ثلاث قرارات: قرار الاستثمار (في أي أصول نضع المال)، وقرار التمويل (من أين نحصل على المال وبأي مزيج من دين وحقوق ملكية)، وقرار التوزيع (كم نوزع على الملاك وكم نحتفظ للنمو). الهدف النهائي تعظيم قيمة المنشأة وثروة المالكين مع موازنة المخاطر والسيولة."},
+      {"t": "p", "x": "الفكرة الجوهرية: المال له تكلفة زمنية. أي قرار استثماري يقارن تدفقات نقدية مستقبلية بقيمتها اليوم بعد خصمها بمعدل يعكس مخاطرها. الربح المحاسبي ليس تدفقًا نقديًا، فالقرار يُبنى على التدفق النقدي الحر لا على صافي الربح."},
+      {"t": "p", "x": "في ورقة بيئة الأعمال يُختبر هذا الجزء بوزن كبير، ويركز على خمس أدوات: النسب المالية، تحليل التعادل، معايير تقييم المشروعات (NPV وIRR وفترة الاسترداد)، تكلفة رأس المال المرجحة، وإدارة رأس المال العامل."},
+      {"t": "note", "x": "صافي القيمة الحالية هو المعيار الأول لأنه يقيس الزيادة في قيمة المنشأة بالريال مباشرة. معدل العائد الداخلي مقياس نسبي وقد يضلل عند المفاضلة بين مشروعات مختلفة الحجم أو عند تدفقات غير تقليدية (سالب ثم موجب ثم سالب)."}
+    ],
+    "tree": [
+      {"t": "قرارات الإدارة المالية", "c": [
+        {"t": "الاستثمار: تقييم المشروعات والأصول"},
+        {"t": "التمويل: مزيج الدين وحقوق الملكية"},
+        {"t": "التوزيع: سياسة توزيع الأرباح والاحتفاظ"}
+      ]},
+      {"t": "أدوات التحليل", "c": [
+        {"t": "النسب المالية", "c": [
+          {"t": "سيولة: التداول، السريعة"},
+          {"t": "ربحية: هامش الربح، العائد على الأصول، العائد على حقوق الملكية"},
+          {"t": "نشاط: دوران المخزون والمدينين والأصول"},
+          {"t": "رفع مالي: الدين إلى حقوق الملكية، تغطية الفوائد"}
+        ]},
+        {"t": "تحليل التعادل", "c": [
+          {"t": "هامش المساهمة = سعر البيع − التكلفة المتغيرة للوحدة"},
+          {"t": "نقطة التعادل بالوحدات = التكاليف الثابتة ÷ هامش المساهمة"},
+          {"t": "هامش الأمان = المبيعات الفعلية − مبيعات التعادل"}
+        ]},
+        {"t": "تقييم المشروعات", "c": [
+          {"t": "صافي القيمة الحالية NPV"},
+          {"t": "معدل العائد الداخلي IRR"},
+          {"t": "فترة الاسترداد (مخفّضة وغير مخفّضة)"},
+          {"t": "مؤشر الربحية"}
+        ]},
+        {"t": "تكلفة رأس المال", "c": [
+          {"t": "تكلفة الدين بعد الدرع الضريبي"},
+          {"t": "تكلفة حقوق الملكية (CAPM أو نموذج التوزيعات)"},
+          {"t": "WACC بأوزان سوقية"}
+        ]},
+        {"t": "رأس المال العامل", "c": [
+          {"t": "صافي رأس المال العامل = الأصول المتداولة − الخصوم المتداولة"},
+          {"t": "دورة التشغيل النقدية"},
+          {"t": "إدارة المخزون والمدينين والدائنين"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "قدّر التدفقات النقدية الحرة للمشروع: التدفق التشغيلي بعد الضريبة، ناقص الاستثمار في الأصول الثابتة، ناقص الزيادة في رأس المال العامل، مضافًا إليها قيمة الإنقاذ في نهاية العمر.",
+        "حدد معدل الخصم المناسب: WACC لو المشروع بنفس مخاطر الشركة، أو معدل أعلى لمشروع أعلى مخاطرة.",
+        "احسب NPV = القيمة الحالية للتدفقات − الاستثمار المبدئي. القرار: اقبل لو NPV موجب.",
+        "احسب IRR وقارنه بمعدل العائق (WACC). لو تعارض الترتيب مع NPV في مشروعات متبادلة، اتبع NPV.",
+        "احسب فترة الاسترداد كمؤشر سيولة ومخاطرة، لا كمعيار ربحية.",
+        "قيّم الأثر على النسب المالية ورأس المال العامل قبل التنفيذ، لا بعده.",
+        "تابع الأداء الفعلي مقابل التقديرات (post-audit) واستخدم الفروق في القرارات القادمة."
+      ]},
+      {"t": "note", "x": "قاعدة الاتساق: التدفق ومعدل الخصم يجب أن يكونا على نفس الأساس. التدفقات الاسمية تُخصم بمعدل اسمي، والحقيقية بمعدل حقيقي. الخلط بينهما أشهر خطأ حسابي في هذا الجزء."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال 1 — صافي القيمة الحالية. مشروع تكلفته المبدئية 500,000 ريال، ويولد 200,000 ريال سنويًا لمدة 4 سنوات، ومعدل الخصم 10%."},
+      {"t": "calc", "x": [
+        ["معامل القيمة الحالية لسنة واحدة 1 ÷ 1.10", "0.9091"],
+        ["معامل 4 سنوات (مبلغ سنوي)", "3.1699"],
+        ["القيمة الحالية للتدفقات = 200,000 × 3.1699", "633,973"],
+        ["الاستثمار المبدئي", "(500,000)"],
+        ["صافي القيمة الحالية", "133,973"],
+        ["معدل العائد الداخلي التقريبي", "21.9%"]
+      ]},
+      {"t": "p", "x": "NPV موجب وIRR أعلى من 10%، فالقرار: اقبل المشروع. لاحظ أن NPV هو المبلغ الذي تُضيفه قيمة المشروع للمنشأة بالريال."},
+      {"t": "p", "x": "مثال 2 — تكلفة رأس المال المرجحة. هيكل التمويل: 60% حقوق ملكية بتكلفة 15%، و40% دين بتكلفة 8% بعد الضريبة."},
+      {"t": "calc", "x": [
+        ["حقوق الملكية: 0.60 × 15%", "9.0%"],
+        ["الدين: 0.40 × 8%", "3.2%"],
+        ["WACC", "12.2%"]
+      ]},
+      {"t": "p", "x": "مثال 3 — تحليل التعادل. سعر البيع 40 ريالًا، التكلفة المتغيرة 25 ريالًا، التكاليف الثابتة 240,000 ريال."},
+      {"t": "calc", "x": [
+        ["هامش المساهمة للوحدة = 40 − 25", "15"],
+        ["نقطة التعادل = 240,000 ÷ 15", "16,000 وحدة"],
+        ["مبيعات التعادل = 16,000 × 40", "640,000"],
+        ["لو المبيعات الفعلية 20,000 وحدة، هامش الأمان = 4,000 × 40", "160,000"]
+      ]},
+      {"t": "p", "x": "مثال 4 — النسب. صافي الربح 180,000، المبيعات 1,500,000، إجمالي الأصول 900,000، حقوق الملكية 500,000."},
+      {"t": "calc", "x": [
+        ["هامش الربح الصافي = 180,000 ÷ 1,500,000", "12%"],
+        ["دوران الأصول = 1,500,000 ÷ 900,000", "1.67 مرة"],
+        ["العائد على الأصول = 12% × 1.67", "20%"],
+        ["العائد على حقوق الملكية = 180,000 ÷ 500,000", "36%"]
+      ]},
+      {"t": "note", "x": "العائد على حقوق الملكية أعلى من العائد على الأصول لأن الشركة تستخدم دينًا؛ هذا أثر الرفع المالي. ولو زاد الدين كثيرًا تنخفض تغطية الفوائد وتزيد المخاطرة المالية."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "استخدام صافي الربح بدل التدفق النقدي في تقييم المشروع.",
+        "نسيان الزيادة في رأس المال العامل أو قيمة الإنقاذ في التدفقات.",
+        "خصم مشروع عالي المخاطرة بمعدل الشركة نفسه دون تعديل.",
+        "الخلط بين التدفقات الاسمية والمعدل الحقيقي.",
+        "اختيار المشروع بمعدل IRR عند تعارضه مع NPV في مشروعات متبادلة الحجم.",
+        "اعتبار فترة الاسترداد مقياس ربحية بدل كونها مقياس سيولة ومخاطرة.",
+        "حساب WACC بأوزان دفترية بدل أوزان سوقية، أو نسيان الدرع الضريبي للدين.",
+        "الخلط بين هامش الربح ومعدل دوران الأصول عند تحليل DuPont.",
+        "استخدام صافي الربح بدل هامش المساهمة في حساب نقطة التعادل.",
+        "إغفال أن زيادة الدين ترفع العائد على حقوق الملكية وترفع المخاطرة في نفس الوقت."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "Financial management runs three decisions: investment (which assets the money goes into), financing (where the money comes from and the mix of debt and equity) and distribution (how much is paid out and how much is retained). The goal is to maximise the value of the firm and the owners' wealth while balancing risk and liquidity."},
+      {"t": "p", "x": "The core idea: money has a time value. Every investment decision compares future cash flows with their value today after discounting at a rate that reflects their risk. Accounting profit is not cash flow, so decisions rest on free cash flow, not net profit."},
+      {"t": "p", "x": "In the business environment paper this area carries a large weight and concentrates on five tools: financial ratios, break-even analysis, project appraisal (NPV, IRR, payback), weighted average cost of capital, and working capital management."},
+      {"t": "note", "x": "NPV is the primary criterion because it measures the increase in the value of the firm in currency. IRR is a relative measure and can mislead when comparing projects of different size or with unconventional cash flows."}
+    ],
+    "tree": [
+      {"t": "Financial decisions", "c": [
+        {"t": "Investment: appraising projects and assets"},
+        {"t": "Financing: the debt and equity mix"},
+        {"t": "Distribution: dividend and retention policy"}
+      ]},
+      {"t": "Analysis tools", "c": [
+        {"t": "Ratios", "c": [
+          {"t": "Liquidity: current and quick"},
+          {"t": "Profitability: margin, ROA, ROE"},
+          {"t": "Activity: inventory, receivable and asset turnover"},
+          {"t": "Gearing: debt to equity, interest cover"}
+        ]},
+        {"t": "Break-even", "c": [
+          {"t": "Contribution per unit = price - variable cost"},
+          {"t": "Break-even units = fixed costs / contribution"},
+          {"t": "Margin of safety = actual sales - break-even sales"}
+        ]},
+        {"t": "Appraisal", "c": [
+          {"t": "Net present value"},
+          {"t": "Internal rate of return"},
+          {"t": "Payback (discounted and undiscounted)"},
+          {"t": "Profitability index"}
+        ]},
+        {"t": "Cost of capital", "c": [
+          {"t": "After-tax cost of debt"},
+          {"t": "Cost of equity (CAPM or dividend growth)"},
+          {"t": "WACC using market weights"}
+        ]},
+        {"t": "Working capital", "c": [
+          {"t": "Net working capital = current assets - current liabilities"},
+          {"t": "Cash operating cycle"},
+          {"t": "Managing inventory, receivables and payables"}
+        ]}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "Estimate the project's free cash flows: after-tax operating cash flow, less capital expenditure, less the increase in working capital, plus any terminal value.",
+        "Choose the discount rate: WACC when the project carries the company's risk, a higher rate for a riskier project.",
+        "Compute NPV = present value of cash flows minus the initial investment. Accept when NPV is positive.",
+        "Compute IRR and compare it with the hurdle rate. Where ranking conflicts with NPV on mutually exclusive projects, follow NPV.",
+        "Compute payback as a liquidity and risk indicator, not as a profitability measure.",
+        "Assess the effect on the ratios and on working capital before committing, not after.",
+        "Post-audit actual results against the estimates and feed the differences into later decisions."
+      ]},
+      {"t": "note", "x": "Consistency rule: cash flows and discount rate must sit on the same basis. Nominal flows are discounted at a nominal rate and real flows at a real rate; mixing them is the most common arithmetic error here."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — NPV. A project costs 500,000 and generates 200,000 a year for four years; the discount rate is 10%."},
+      {"t": "calc", "x": [
+        ["One-year discount factor 1 / 1.10", "0.9091"],
+        ["Four-year annuity factor", "3.1699"],
+        ["PV of cash flows = 200,000 x 3.1699", "633,973"],
+        ["Initial investment", "(500,000)"],
+        ["Net present value", "133,973"],
+        ["Approximate IRR", "21.9%"]
+      ]},
+      {"t": "p", "x": "NPV is positive and IRR exceeds 10%, so accept. NPV is the amount the project adds to the value of the firm."},
+      {"t": "p", "x": "Example 2 — WACC. Capital structure: 60% equity at 15% and 40% debt at 8% after tax."},
+      {"t": "calc", "x": [
+        ["Equity: 0.60 x 15%", "9.0%"],
+        ["Debt: 0.40 x 8%", "3.2%"],
+        ["WACC", "12.2%"]
+      ]},
+      {"t": "p", "x": "Example 3 — break-even. Selling price 40, variable cost 25, fixed costs 240,000."},
+      {"t": "calc", "x": [
+        ["Contribution per unit = 40 - 25", "15"],
+        ["Break-even = 240,000 / 15", "16,000 units"],
+        ["Break-even revenue = 16,000 x 40", "640,000"],
+        ["At 20,000 units, margin of safety = 4,000 x 40", "160,000"]
+      ]},
+      {"t": "p", "x": "Example 4 — ratios. Net profit 180,000, sales 1,500,000, total assets 900,000, equity 500,000."},
+      {"t": "calc", "x": [
+        ["Net margin = 180,000 / 1,500,000", "12%"],
+        ["Asset turnover = 1,500,000 / 900,000", "1.67 times"],
+        ["Return on assets = 12% x 1.67", "20%"],
+        ["Return on equity = 180,000 / 500,000", "36%"]
+      ]},
+      {"t": "note", "x": "ROE exceeds ROA because the company uses debt: that is gearing at work. Push debt too far and interest cover falls and financial risk rises."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Using net profit instead of cash flow when appraising a project.",
+        "Omitting the working capital increase or the terminal value from the cash flows.",
+        "Discounting a high-risk project at the company's own rate without adjustment.",
+        "Mixing nominal cash flows with a real discount rate.",
+        "Ranking mutually exclusive projects by IRR when it conflicts with NPV.",
+        "Treating payback as a profitability measure rather than a liquidity and risk measure.",
+        "Computing WACC with book weights instead of market weights, or forgetting the tax shield on debt.",
+        "Confusing margin with asset turnover in a DuPont analysis.",
+        "Using net profit instead of contribution when computing break-even.",
+        "Forgetting that more debt raises ROE and raises risk at the same time."
+      ]}
+    ]
+  }
+}

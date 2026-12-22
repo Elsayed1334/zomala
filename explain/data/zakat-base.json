@@ -1,0 +1,194 @@
+{
+  "slug": "zakat-base",
+  "subj": "zakat",
+  "id": "الزكاة",
+  "ar_title": "الزكاة: وعاء الزكاة وزكاة الشركات",
+  "en_title": "Zakat: the zakat base and corporate zakat",
+  "ar_sub": "من هو المكلف، كيف يُحسب الوعاء بطريقتيه، والمصاريف الجائزة وغير الجائزة",
+  "en_sub": "Who is liable, how the base is computed under both methods, and which expenses are deductible",
+  "ar_full": "الزكاة: وعاء الزكاة وزكاة الشركات",
+  "en_full": "Zakat: the zakat base and corporate zakat",
+  "ar_desc": "شرح مفصل للزكاة في زمالة SOCPA: المكلفون ونسبة 2.5%، طريقة مصادر الأموال وطريقة الأنشطة، المصاريف الجائزة وغير الجائزة، أمثلة رقمية كاملة وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "الزكاة في السعودية تُفرض على الشخص السعودي أو مواطن دول مجلس التعاون الخليجي (والشركات المملوكة لهم) بنسبة 2.5% من الوعاء الزكوي، والوعاء ليس هو الربح المحاسبي ولا صافي الربح الضريبي. الربح المحاسبي نقطة بداية تُعدّل، والوعاء هو مجموع الأموال الزكوية التي حال عليها الحول."},
+      {"t": "p", "x": "الفكرة الجوهرية: الزكاة تُحسب بطريقتين وتُؤخذ بالأكبر منهما لصالح الهيئة. طريقة مصادر الأموال (حقوق الملكية المعدلة + الالتزامات طويلة الأجل − الأصول الثابتة وما في حكمها)، وطريقة الأنشطة (صافي الربح المعدل). سبب وجود الطريقتين أن الشركة قد تكون أموالها في أصول ثابتة (فلا زكاة عليها) أو في أموال متداولة، وكل طريقة تلتقط حالة مختلفة."},
+      {"t": "p", "x": "المعدّل 2.5% هو للسنة الهجرية. لو كانت السنة المالية ميلادية يُستخدم معدّل مكافئ = 2.5% × 365 ÷ 354 = 2.5777%، لأن السنة الميلادية أطول بأحد عشر يومًا. الامتحان يسأل عن هذا التحويل كثيرًا."},
+      {"t": "note", "x": "قاعدة الحسم: المصروف يُحسم لو كان فعليًا وموثقًا ومرتبطًا بالنشاط. المصاريف الشخصية، والغرامات والمخالفات، والزكاة نفسها، والضرائب غير المدفوعة لا تُحسم. والمخصصات: المصرح بها من الهيئة تُحسم، وغير المصرح بها تُضاف إلى الوعاء."}
+    ],
+    "tree": [
+      {"t": "المكلفون", "c": [
+        {"t": "الشخص السعودي ومواطن دول الخليج"},
+        {"t": "الشركات المملوكة لهم (بحسب نسبة الملكية)"},
+        {"t": "الشخص غير السعودي: يخضع لضريبة الدخل لا للزكاة"},
+        {"t": "الملكية المختلطة: تُقسم النسبة بين زكاة وضريبة"}
+      ]},
+      {"t": "الوعاء الزكوي", "c": [
+        {"t": "طريقة مصادر الأموال", "c": [
+          {"t": "رأس المال المدفوع"},
+          {"t": "الأرباح المدورة والاحتياطيات"},
+          {"t": "المخصصات غير المصرح بها"},
+          {"t": "الالتزامات طويلة الأجل"},
+          {"t": "يُخصم: الأصول الثابتة وما في حكمها (بعد الإهلاك)"},
+          {"t": "يُخصم: الاستثمارات طويلة الأجل غير الزكوية"}
+        ]},
+        {"t": "طريقة الأنشطة", "c": [
+          {"t": "صافي الربح المحاسبي"},
+          {"t": "يُضاف: المصاريف غير الجائزة"},
+          {"t": "يُخصم: الإيرادات غير الخاضعة"},
+          {"t": "يُعدّل: الإهلاك والزكاة المدفوعة"}
+        ]},
+        {"t": "الوعاء = الأكبر بين الطريقتين"}
+      ]},
+      {"t": "المعدّل", "c": [
+        {"t": "سنة هجرية: 2.5%"},
+        {"t": "سنة ميلادية: 2.5777%"},
+        {"t": "الوعاء لا يقل عن الحد الأدنى المقرر نظامًا"}
+      ]},
+      {"t": "حالات خاصة", "c": [
+        {"t": "الشركات القابضة والأنشطة التمويلية والتأمين"},
+        {"t": "الأوقاف والجمعيات الخيرية"},
+        {"t": "غير حاملي الدفاتر: الأساس التقديري"},
+        {"t": "الربط والاعتراض والاستئناف أمام اللجان"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "حدد صفة المكلف ونسبة الملكية: سعودي/خليجي بالكامل زكاة، أو مختلط فيُقسم الوعاء بين زكاة وضريبة.",
+        "ابدأ من القوائم المالية المدققة: حقوق الملكية، الالتزامات طويلة الأجل، الأصول الثابتة بصافي القيمة الدفترية.",
+        "احسب طريقة مصادر الأموال: (رأس المال + الأرباح المدورة + الاحتياطيات + المخصصات غير المصرح بها + الالتزامات طويلة الأجل) − (الأصول الثابتة + ما في حكمها + الاستثمارات غير الزكوية).",
+        "احسب طريقة الأنشطة: صافي الربح المعدل بعد إضافة المصاريف غير الجائزة وخصم الإيرادات غير الخاضعة.",
+        "خذ الأكبر من الطريقتين هو الوعاء الزكوي.",
+        "اضرب الوعاء في المعدّل: 2.5% لو السنة هجرية، أو 2.5777% لو ميلادية.",
+        "افصح عن الزكاة كمصروف في قائمة الدخل (أو ضمن التزامات حسب السياسة)، وسجل التزام الزكاة المستحقة في المركز المالي.",
+        "راجع الإقرار الزكوي والتزم بمواعيد التقديم، واعرف مدة الاعتراض والاستئناف."
+      ]},
+      {"t": "note", "x": "انتبه: خصم الالتزامات قصيرة الأجل ليس قاعدة مطلقة؛ المعالجة المعتمدة أن الالتزامات المرتبطة بأصول زكوية تُخصم من تلك الأصول، أما الالتزامات طويلة الأجل فتُضاف في طريقة مصادر الأموال وتُخصم معها الأصول الثابتة. الفهم أهم من حفظ صيغة."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال 1 — حساب الوعاء بالطريقتين. بيانات شركة سعودية مملوكة بالكامل لسعوديين في نهاية السنة المالية (ميلادية): رأس المال المدفوع 1,000,000، الأرباح المدورة 400,000، مخصصات غير مصرح بها 50,000، التزامات طويلة الأجل 300,000، الأصول الثابتة بعد الإهلاك 700,000، صافي الربح المعدل 350,000."},
+      {"t": "calc", "x": [
+        ["طريقة مصادر الأموال: 1,000,000 + 400,000 + 50,000 + 300,000", "1,750,000"],
+        ["يُخصم الأصول الثابتة", "(700,000)"],
+        ["وعاء طريقة مصادر الأموال", "1,050,000"],
+        ["وعاء طريقة الأنشطة (صافي الربح المعدل)", "350,000"],
+        ["الوعاء الزكوي = الأكبر", "1,050,000"],
+        ["الزكاة = 1,050,000 × 2.5777%", "27,066"]
+      ]},
+      {"t": "p", "x": "مثال 2 — تعديل المصاريف. نفس الشركة بها: مصاريف شخصية للمالك 40,000، غرامات تأخير سداد 15,000، زكاة مدفوعة عن السنة السابقة 25,000. كلها غير جائزة الحسم، فتُضاف إلى صافي الربح في طريقة الأنشطة."},
+      {"t": "calc", "x": [
+        ["صافي الربح المحاسبي", "280,000"],
+        ["+ مصاريف شخصية", "40,000"],
+        ["+ غرامات", "15,000"],
+        ["+ زكاة السنة السابقة", "25,000"],
+        ["صافي الربح المعدل", "360,000"]
+      ]},
+      {"t": "note", "x": "لو كانت السنة المالية هجرية لكانت الزكاة 1,050,000 × 2.5% = 26,250. الفرق بين المعدّلين (816 ريالًا في هذا المثال) هو أثر أيام السنة، وليس خطأً في الحساب."},
+      {"t": "p", "x": "مثال 3 — الملكية المختلطة. لو كان 25% من رأس المال مملوكًا لغير سعودي، يُقسم الوعاء: 75% زكاة و25% ضريبة دخل، ويُقدم إقرار واحد موحد لكل نشاط."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "استخدام الربح المحاسبي كوعاء زكوي مباشرة بدون تعديل.",
+        "استخدام 2.5% مع سنة ميلادية بدون تحويل إلى 2.5777%.",
+        "نسيان أخذ الأكبر بين الطريقتين، أو حساب طريقة واحدة فقط.",
+        "حسم المصاريف الشخصية والغرامات والزكاة نفسها.",
+        "معالجة المخصصات غير المصرح بها كأنها حسم، بدل إضافتها للوعاء.",
+        "الخلط بين المكلف بالزكاة والمكلف بضريبة الدخل في الملكية المختلطة.",
+        "خصم الأصول الثابتة مرتين (في الطريقتين) أو عدم خصمها إطلاقًا.",
+        "الاعتماد على اللائحة القديمة أو نسب قديمة — يُراجع دائمًا دليل الهيئة الساري.",
+        "إغفال أن الزكاة دين على الشركة يُسجل التزامًا، لا توزيع أرباح."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "In Saudi Arabia zakat applies to Saudi nationals and GCC citizens (and companies they own) at 2.5% of the zakat base. The base is not accounting profit and not taxable income: accounting profit is a starting point that gets adjusted, while the base is the pool of zakatable funds held for a full lunar year."},
+      {"t": "p", "x": "The core idea: the base is computed two ways and the higher figure is used. The sources-of-funds method (adjusted equity plus long-term liabilities minus fixed assets and similar), and the activities method (adjusted net profit). Two methods exist because a company's wealth may sit in fixed assets, which are not zakatable, or in working capital, and each method captures a different position."},
+      {"t": "p", "x": "The 2.5% rate applies to a lunar year. For a Gregorian financial year the equivalent rate is 2.5% x 365 / 354 = 2.5777%, because the Gregorian year is eleven days longer. Exams test this conversion often."},
+      {"t": "note", "x": "Deductibility: an expense is deductible when it is actual, documented and business-related. Personal expenses, fines and penalties, zakat itself and unpaid taxes are not deductible. Provisions approved by ZATCA are deductible; unapproved provisions are added back to the base."}
+    ],
+    "tree": [
+      {"t": "Who is liable", "c": [
+        {"t": "Saudi and GCC individuals"},
+        {"t": "Companies they own, in proportion to ownership"},
+        {"t": "Non-Saudis: income tax, not zakat"},
+        {"t": "Mixed ownership: split between zakat and tax"}
+      ]},
+      {"t": "Zakat base", "c": [
+        {"t": "Sources of funds", "c": [
+          {"t": "Paid-up capital"},
+          {"t": "Retained earnings and reserves"},
+          {"t": "Unapproved provisions"},
+          {"t": "Long-term liabilities"},
+          {"t": "Less: fixed assets and similar"},
+          {"t": "Less: long-term non-zakatable investments"}
+        ]},
+        {"t": "Activities", "c": [
+          {"t": "Accounting net profit"},
+          {"t": "Add back non-deductible expenses"},
+          {"t": "Deduct non-subject revenue"},
+          {"t": "Adjust for depreciation and zakat paid"}
+        ]},
+        {"t": "Base = the higher of the two"}
+      ]},
+      {"t": "Rate", "c": [
+        {"t": "Lunar year: 2.5%"},
+        {"t": "Gregorian year: 2.5777%"},
+        {"t": "Minimum base set by regulation"}
+      ]},
+      {"t": "Special cases", "c": [
+        {"t": "Holding companies, financing and insurance"},
+        {"t": "Awqaf and charities"},
+        {"t": "Taxpayers without regular books: estimated basis"},
+        {"t": "Assessment, objection and appeal"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "Establish the taxpayer status and ownership ratio: fully Saudi or GCC is zakat, mixed ownership is split between zakat and income tax.",
+        "Start from the audited statements: equity, long-term liabilities, fixed assets at net book value.",
+        "Compute the sources-of-funds base: (capital + retained earnings + reserves + unapproved provisions + long-term liabilities) minus (fixed assets and similar + non-zakatable investments).",
+        "Compute the activities base: adjusted net profit after adding back non-deductible expenses and deducting non-subject revenue.",
+        "Take the higher of the two as the zakat base.",
+        "Apply the rate: 2.5% for a lunar year or 2.5777% for a Gregorian year.",
+        "Present zakat as an expense in profit or loss and the unpaid amount as a liability.",
+        "File the return on time and know the objection and appeal windows."
+      ]},
+      {"t": "note", "x": "Do not memorise a single formula blindly: short-term liabilities linked to zakatable assets reduce those assets, while long-term liabilities are added in the sources-of-funds method where fixed assets are deducted."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — both methods. A wholly Saudi-owned company at a Gregorian year end: paid-up capital 1,000,000, retained earnings 400,000, unapproved provisions 50,000, long-term liabilities 300,000, fixed assets net of depreciation 700,000, adjusted net profit 350,000."},
+      {"t": "calc", "x": [
+        ["Sources of funds: 1,000,000 + 400,000 + 50,000 + 300,000", "1,750,000"],
+        ["Less fixed assets", "(700,000)"],
+        ["Sources-of-funds base", "1,050,000"],
+        ["Activities base (adjusted net profit)", "350,000"],
+        ["Zakat base = the higher", "1,050,000"],
+        ["Zakat = 1,050,000 x 2.5777%", "27,066"]
+      ]},
+      {"t": "p", "x": "Example 2 — expense adjustments. The same company has owner's personal expenses of 40,000, late-payment fines of 15,000 and zakat paid for the prior year of 25,000. None is deductible, so all are added back in the activities method."},
+      {"t": "calc", "x": [
+        ["Accounting net profit", "280,000"],
+        ["+ personal expenses", "40,000"],
+        ["+ fines", "15,000"],
+        ["+ prior-year zakat", "25,000"],
+        ["Adjusted net profit", "360,000"]
+      ]},
+      {"t": "note", "x": "For a lunar year the zakat would be 1,050,000 x 2.5% = 26,250. The 816 difference is the length of the year, not a calculation error."},
+      {"t": "p", "x": "Example 3 — mixed ownership. If 25% of the capital is foreign-owned, the base is split: 75% zakat and 25% income tax, filed in one combined return."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Using accounting profit directly as the zakat base with no adjustments.",
+        "Applying 2.5% to a Gregorian year instead of 2.5777%.",
+        "Forgetting to take the higher of the two methods, or computing only one.",
+        "Deducting personal expenses, fines or zakat itself.",
+        "Treating unapproved provisions as deductible instead of adding them back.",
+        "Confusing zakat and income tax in a mixed-ownership company.",
+        "Deducting fixed assets twice, or not at all.",
+        "Relying on an outdated ZATCA guide or old rates.",
+        "Ignoring that zakat is a liability of the company, not a dividend."
+      ]}
+    ]
+  }
+}

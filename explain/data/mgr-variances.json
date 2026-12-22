@@ -1,0 +1,192 @@
+{
+  "slug": "mgr-variances",
+  "subj": "mgr",
+  "id": "الانحرافات",
+  "ar_title": "التكاليف المعيارية وتحليل الانحرافات",
+  "en_title": "Standard costing and variance analysis",
+  "ar_sub": "من التكلفة المعيارية إلى تفكيك الانحراف ومعرفة المسؤول",
+  "en_sub": "From the standard cost to a split variance and the person responsible",
+  "ar_full": "التكاليف المعيارية وتحليل الانحرافات",
+  "en_full": "Standard costing and variance analysis",
+  "ar_desc": "شرح مفصل للتكاليف المعيارية وتحليل الانحرافات في زمالة SOCPA: انحراف السعر والكمية والمعدل والكفاءة والتكاليف الصناعية الثابتة، بأمثلة رقمية كاملة وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "التكلفة المعيارية هي التكلفة التي يجب أن تكون: كمية معيارية لكل وحدة مضروبة في سعر معياري، تُحدد مقدمًا قبل الإنتاج. الانحراف هو الفرق بين التكلفة الفعلية والتكلفة المعيارية للإنتاج الفعلي، والغرض منه ليس محاسبة أحد، بل تحديد أين انحرف الأداء ومن يملك قرار تصحيحه."},
+      {"t": "p", "x": "الفكرة الجوهرية: الانحراف الكلي وحده لا يقول شيئًا. لو تكلفة المواد زادت 290 ريالًا، ممكن يكون السبب أن السعر ارتفع أو أن الاستهلاك زاد، والمسؤول مختلف تمامًا في الحالتين: مسؤول المشتريات في الأولى، ومسؤول الإنتاج في الثانية. لذلك نفكك كل انحراف إلى مكوّن سعري ومكوّن كمّي."},
+      {"t": "p", "x": "اصطلاح الإشارة: الانحراف الملائم (F) يقلل التكلفة ويزيد الربح، وغير الملائم (U) يزيد التكلفة ويقلل الربح. في قائمة تسوية الربح يُطرح الملائم ويُضاف غير الملائم إلى الربح المعياري."},
+      {"t": "note", "x": "قاعدة تُسأل كثيرًا: انحراف السعر يُحسب دائمًا على الكمية الفعلية، وانحراف الكمية يُحسب دائمًا بالسعر المعياري. السبب أن السعر والكمية لا يُفصلان لو حسبنا الاثنين على الفعلي أو على المعياري."}
+    ],
+    "tree": [
+      {"t": "التكلفة المعيارية", "c": [
+        {"t": "معيار المواد المباشرة: كمية معيارية × سعر معياري"},
+        {"t": "معيار العمالة المباشرة: ساعات معيارية × معدل معياري"},
+        {"t": "التكاليف الصناعية المتغيرة: معدل معياري × أساس (ساعة/وحدة)"},
+        {"t": "التكاليف الصناعية الثابتة: موازنة ثابتة ÷ طاقة عادية"}
+      ]},
+      {"t": "الانحرافات", "c": [
+        {"t": "مواد مباشرة", "c": [
+          {"t": "انحراف السعر = (السعر الفعلي − السعر المعياري) × الكمية الفعلية"},
+          {"t": "انحراف الكمية = (الكمية الفعلية − الكمية المعيارية للإنتاج الفعلي) × السعر المعياري"}
+        ]},
+        {"t": "عمالة مباشرة", "c": [
+          {"t": "انحراف المعدل = (المعدل الفعلي − المعدل المعياري) × الساعات الفعلية"},
+          {"t": "انحراف الكفاءة = (الساعات الفعلية − الساعات المعيارية) × المعدل المعياري"}
+        ]},
+        {"t": "تكاليف صناعية متغيرة", "c": [
+          {"t": "انحراف المعدل (الإنفاق) = الفعلي − (الساعات الفعلية × المعدل المعياري)"},
+          {"t": "انحراف الكفاءة = (الساعات الفعلية − الساعات المسموحة) × المعدل المعياري"}
+        ]},
+        {"t": "تكاليف صناعية ثابتة", "c": [
+          {"t": "انحراف الموازنة = الفعلي − الموازنة"},
+          {"t": "انحراف الحجم = (الطاقة العادية − الساعات المسموحة) × المعدل الثابت"}
+        ]}
+      ]},
+      {"t": "المسؤولية", "c": [
+        {"t": "انحراف السعر: المشتريات (أو ظروف السوق)"},
+        {"t": "انحراف الكمية والكفاءة: الإنتاج"},
+        {"t": "انحراف الحجم: الطاقة والتخطيط"},
+        {"t": "انحراف الموازنة الثابتة: مراكز الخدمات والإدارة"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "حدد المعيار لكل وحدة: كمية المواد وسعرها، ساعات العمالة ومعدلها، ومعدل التكاليف الصناعية.",
+        "احسب التكلفة المعيارية للإنتاج الفعلي (المعيار للوحدة × عدد الوحدات الفعلية) — مش المعيار المخطط للإنتاج المخطط.",
+        "احسب التكلفة الفعلية من السجلات: كميات فعلية، أسعار فعلية، ساعات فعلية، معدلات فعلية.",
+        "فكك الانحراف الكلي إلى مكوّن سعري ومكوّن كمّي/كفاءة، واحسب إشارة كل مكوّن (F أو U).",
+        "اربط كل انحراف بالمسؤول عنه، واكتب تعليقًا: هل السبب سعر شراء أعلى؟ استهلاك زائد؟ ساعات إضافية بسبب إعادة عمل؟",
+        "في التكاليف الثابتة: افصل انحراف الموازنة (إنفاق) عن انحراف الحجم (طاقة)، لأن الأول مسؤوليته إدارية والثاني تخطيطي.",
+        "جهّز تقرير الانحرافات واقترح إجراء تصحيحي — الامتحان يطلب غالبًا التعليق لا الحساب فقط."
+      ]}
+    ],
+    "examples": [
+      {"t": "p", "x": "المعيار للوحدة: مواد 2 كجم × 5 ريال = 10 ريال، عمالة 1.5 ساعة × 20 ريال = 30 ريالًا. الإنتاج الفعلي 1,000 وحدة. تم شراء واستخدام 2,100 كجم بتكلفة 10,290 ريالًا (سعر فعلي 4.90)، وتم العمل 1,450 ساعة بمعدل 21 ريالًا (30,450 ريالًا)."},
+      {"t": "calc", "x": [
+        ["الكمية المعيارية للإنتاج الفعلي = 1,000 × 2", "2,000 كجم"],
+        ["الساعات المعيارية = 1,000 × 1.5", "1,500 ساعة"],
+        ["انحراف سعر المواد = (4.90 − 5.00) × 2,100", "210 ملائم"],
+        ["انحراف كمية المواد = (2,100 − 2,000) × 5", "500 غير ملائم"],
+        ["صافي انحراف المواد", "290 غير ملائم"],
+        ["انحراف معدل العمالة = (21 − 20) × 1,450", "1,450 غير ملائم"],
+        ["انحراف كفاءة العمالة = (1,450 − 1,500) × 20", "1,000 ملائم"],
+        ["صافي انحراف العمالة", "450 غير ملائم"]
+      ]},
+      {"t": "p", "x": "التفسير: المواد أغلى 10 هللات للكيلو لكن الاستهلاك زاد 100 كجم — الزيادة في الكمية أكبر من أثر السعر، والمسؤول الإنتاج. العمالة: المعدل زاد ريالًا (ربما ساعات إضافية أو عمالة أقل خبرة) لكن الكفاءة تحسنت بنصف ساعة لكل وحدة."},
+      {"t": "p", "x": "التكاليف الصناعية المتغيرة: المعدل المعياري 3 ريال للساعة، الساعات الفعلية 1,450، الفعلي 4,800 ريال، الساعات المسموحة 1,500."},
+      {"t": "calc", "x": [
+        ["انحراف المعدل = 4,800 − (1,450 × 3 = 4,350)", "450 غير ملائم"],
+        ["انحراف الكفاءة = (1,450 − 1,500) × 3", "150 ملائم"],
+        ["صافي انحراف المتغيرة", "300 غير ملائم"]
+      ]},
+      {"t": "p", "x": "التكاليف الصناعية الثابتة: الموازنة 12,000، الفعلي 12,400، الطاقة العادية 1,600 ساعة، الساعات المسموحة 1,500، المعدل الثابت 12,000 ÷ 1,600 = 7.5 ريال للساعة."},
+      {"t": "calc", "x": [
+        ["انحراف الموازنة = 12,400 − 12,000", "400 غير ملائم"],
+        ["انحراف الحجم = (1,600 − 1,500) × 7.5", "750 غير ملائم"],
+        ["صافي انحراف الثابتة", "1,150 غير ملائم"]
+      ]},
+      {"t": "note", "x": "انحراف الحجم غير ملائم دائمًا عندما يكون الإنتاج أقل من الطاقة العادية، لأنه يعني أن التكاليف الثابتة وُزعت على وحدات أقل فارتفعت حصة الوحدة. لا يُعاتب عليه مدير الإنتاج إذا كان السبب نقص طلبات."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "استخدام الإنتاج المخطط بدل الإنتاج الفعلي في حساب الكمية المعيارية المسموحة.",
+        "عكس إشارة F وU، أو طرح الانحرافات في الاتجاه الخطأ عند تسوية الربح.",
+        "حساب انحراف السعر على الكمية المعيارية بدل الفعلية، والكمية بالسعر الفعلي بدل المعياري.",
+        "الخلط بين انحراف معدل العمالة (سعر الساعة) وانحراف الكفاءة (عدد الساعات).",
+        "احتساب انحراف المعدل للعمالة على الساعات المعيارية — الصحيح الساعات الفعلية.",
+        "نسيان أن التكاليف الثابتة تنقسم إلى انحراف موازنة وانحراف حجم، وحساب انحراف واحد فقط.",
+        "إغفال الانحرافات المتداخلة (mix و yield) عند وجود أكثر من مادة خام.",
+        "تفسير الانحراف الملائم دائمًا كأداء جيد — سعر أقل قد يعني شراء مواد أقل جودة تسببت في زيادة الاستهلاك."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "A standard cost is the cost that should be incurred: a standard quantity per unit at a standard price, set before production. A variance is the difference between actual cost and the standard cost of actual output. Its purpose is not to blame anyone but to show where performance departed from plan and who controls the fix."},
+      {"t": "p", "x": "The core idea: a total variance tells you nothing. If materials cost 290 more, the cause may be a higher price or higher usage, and the responsible manager is completely different in each case — purchasing in the first, production in the second. So every variance is split into a price element and a quantity element."},
+      {"t": "p", "x": "Sign convention: a favourable variance (F) reduces cost and increases profit; an adverse one (U) increases cost and reduces profit. In a reconciliation, favourable variances are added to and adverse ones deducted from the standard profit."},
+      {"t": "note", "x": "A rule that is tested constantly: the price variance always uses the actual quantity, and the quantity variance always uses the standard price. That is what keeps the two effects from double counting."}
+    ],
+    "tree": [
+      {"t": "Standard cost", "c": [
+        {"t": "Direct materials: standard quantity x standard price"},
+        {"t": "Direct labour: standard hours x standard rate"},
+        {"t": "Variable overhead: standard rate x base"},
+        {"t": "Fixed overhead: budget / normal capacity"}
+      ]},
+      {"t": "Variances", "c": [
+        {"t": "Materials", "c": [
+          {"t": "Price = (actual price - standard price) x actual quantity"},
+          {"t": "Usage = (actual quantity - standard quantity for actual output) x standard price"}
+        ]},
+        {"t": "Labour", "c": [
+          {"t": "Rate = (actual rate - standard rate) x actual hours"},
+          {"t": "Efficiency = (actual hours - standard hours) x standard rate"}
+        ]},
+        {"t": "Variable overhead", "c": [
+          {"t": "Expenditure = actual - (actual hours x standard rate)"},
+          {"t": "Efficiency = (actual hours - allowed hours) x standard rate"}
+        ]},
+        {"t": "Fixed overhead", "c": [
+          {"t": "Budget = actual - budget"},
+          {"t": "Volume = (normal capacity - allowed hours) x fixed rate"}
+        ]}
+      ]},
+      {"t": "Responsibility", "c": [
+        {"t": "Price variance: purchasing or market conditions"},
+        {"t": "Usage and efficiency: production"},
+        {"t": "Volume: capacity and planning"},
+        {"t": "Fixed budget variance: service and admin centres"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "Set the standard per unit: material quantity and price, labour hours and rate, overhead rate.",
+        "Compute the standard cost of actual output (standard per unit x actual units), not the standard for planned output.",
+        "Take actual figures from the records: actual quantities, prices, hours and rates.",
+        "Split the total variance into price and quantity/efficiency elements and label each F or U.",
+        "Attach each variance to the manager who controls it and write the likely cause: dearer buying, excess usage, overtime, rework.",
+        "For fixed overhead, separate the budget (expenditure) variance from the volume variance: one is a spending matter, the other a planning matter.",
+        "Produce the variance report with a corrective action — exams usually ask for the comment, not only the arithmetic."
+      ]}
+    ],
+    "examples": [
+      {"t": "p", "x": "Standard per unit: materials 2 kg x 5 = 10, labour 1.5 hours x 20 = 30. Actual output 1,000 units. 2,100 kg were bought and used for 10,290 (actual price 4.90) and 1,450 hours were worked at 21 (30,450)."},
+      {"t": "calc", "x": [
+        ["Standard quantity for actual output = 1,000 x 2", "2,000 kg"],
+        ["Standard hours = 1,000 x 1.5", "1,500 hours"],
+        ["Materials price = (4.90 - 5.00) x 2,100", "210 F"],
+        ["Materials usage = (2,100 - 2,000) x 5", "500 U"],
+        ["Net materials variance", "290 U"],
+        ["Labour rate = (21 - 20) x 1,450", "1,450 U"],
+        ["Labour efficiency = (1,450 - 1,500) x 20", "1,000 F"],
+        ["Net labour variance", "450 U"]
+      ]},
+      {"t": "p", "x": "Reading it: materials cost 0.10 more per kg but 100 kg extra were used — the usage effect is larger, and production owns it. Labour cost 1 more per hour, possibly overtime or less experienced staff, while efficiency improved by half an hour per unit."},
+      {"t": "p", "x": "Variable overhead: standard rate 3 per hour, actual hours 1,450, actual cost 4,800, allowed hours 1,500."},
+      {"t": "calc", "x": [
+        ["Expenditure = 4,800 - (1,450 x 3 = 4,350)", "450 U"],
+        ["Efficiency = (1,450 - 1,500) x 3", "150 F"],
+        ["Net variable overhead variance", "300 U"]
+      ]},
+      {"t": "p", "x": "Fixed overhead: budget 12,000, actual 12,400, normal capacity 1,600 hours, allowed hours 1,500, fixed rate 12,000 / 1,600 = 7.5 per hour."},
+      {"t": "calc", "x": [
+        ["Budget variance = 12,400 - 12,000", "400 U"],
+        ["Volume variance = (1,600 - 1,500) x 7.5", "750 U"],
+        ["Net fixed overhead variance", "1,150 U"]
+      ]},
+      {"t": "note", "x": "The volume variance is adverse whenever output is below normal capacity, because fixed cost is spread over fewer units. It is not the production manager's fault when the cause is a shortfall of orders."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Using planned output instead of actual output when computing the allowed standard quantity.",
+        "Reversing the F and U signs, or adding variances the wrong way in a profit reconciliation.",
+        "Computing the price variance on standard quantity, or the usage variance at actual price.",
+        "Confusing the labour rate variance with the efficiency variance.",
+        "Computing the labour rate variance on standard hours instead of actual hours.",
+        "Reporting one fixed overhead variance instead of separating budget and volume.",
+        "Ignoring mix and yield variances when more than one raw material is used.",
+        "Treating every favourable variance as good performance — a cheaper price may mean poorer material that raised usage."
+      ]}
+    ]
+  }
+}

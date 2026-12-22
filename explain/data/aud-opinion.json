@@ -1,0 +1,158 @@
+{
+  "slug": "aud-opinion",
+  "subj": "aud",
+  "id": "ISA 700–706",
+  "ar_title": "تكوين الرأي وتقرير المراجع المستقل",
+  "en_title": "Forming an opinion and the auditor's report",
+  "ar_sub": "أنواع الآراء الأربعة، ومتى يكون التحفظي ومتى العكسي ومتى الامتناع",
+  "en_sub": "The four opinion types, and when to qualify, disclaim or go adverse",
+  "ar_full": "تكوين الرأي وتقرير المراجع المستقل (ISA 700 – ISA 706)",
+  "en_full": "Forming an opinion and the auditor's report (ISA 700 – ISA 706)",
+  "ar_desc": "شرح مفصل لتقرير المراجع في زمالة SOCPA: عناصر التقرير، الرأي غير المعدل والمعدل، مصفوفة الجوهرية والانتشار، Key Audit Matters، بأمثلة وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "الرأي هو مخرج المراجعة كلها: هل القوائم المالية معدة، من كل النواحي الجوهرية، وفق الإطار المالي المطبق؟ المراجع لا يقول «صحيحة» ولا «سليمة تمامًا» — يقول رأيًا محدود النطاق بمفهوم الجوهرية، وهذا هو الفرق بين التأكيد المعقول والتأكيد المطلق."},
+      {"t": "p", "x": "الفكرة الجوهرية: اختيار نوع الرأي ما هو قرار مزاجي، بل نتيجة سؤالين بالترتيب. الأول: هل في تحريف (أو عدم قدرة على الحصول على دليل)؟ لو لا، فالرأي غير معدل. الثاني: لو في، هل التحريف جوهري؟ ولو جوهري، هل هو منتشر في القوائم أم محصور في بند؟ الجوهرية والانتشار هما اللذان يحددان النوع."},
+      {"t": "p", "x": "الانتشار يعني أن أثر المسألة لا ينحصر في بند واحد، بل يمتد إلى القوائم ككل أو إلى نسبة كبيرة منها، أو يمثل جزءًا جوهريًا منها. ولهذا قد يكون التحريف جوهريًا وغير منتشر فيكون الرأي تحفظيًا، أو جوهريًا ومنتشرًا فيكون عكسيًا."},
+      {"t": "note", "x": "قاعدة تُسأل دائمًا: عدم القدرة على الحصول على دليل ≠ تحريف. الأول يتعلق بنطاق المراجعة فيؤدي إلى تحفظي أو امتناع، والثاني يتعلق بالقوائم نفسها فيؤدي إلى تحفظي أو عكسي. الامتناع لا يُستخدم أبدًا عند وجود تحريف معروف."}
+    ],
+    "tree": [
+      {"t": "عناصر تقرير المراجع", "c": [
+        {"t": "عنوان ومرسل إليه"},
+        {"t": "الرأي (في المقدمة)"},
+        {"t": "أساس الرأي"},
+        {"t": "الاستمرارية إن وُجدت شكوك جوهرية"},
+        {"t": "مسائل المراجعة الرئيسية (KAM) للمنشآت المقيدة"},
+        {"t": "مسؤوليات الإدارة عن القوائم"},
+        {"t": "مسؤوليات المراجع"},
+        {"t": "التوقيع واسم الشريك ومدة الارتباط والتاريخ والعنوان"}
+      ]},
+      {"t": "أنواع الرأي", "c": [
+        {"t": "غير معدل (نظيف): القوائم معدة وفق الإطار"},
+        {"t": "تحفظي: جوهري وغير منتشر — أو عدم قدرة جوهري وغير منتشر"},
+        {"t": "عكسي: تحريف جوهري ومنتشر"},
+        {"t": "امتناع: عدم قدرة على الحصول على دليل جوهري ومنتشر"}
+      ]},
+      {"t": "أقسام إضافية", "c": [
+        {"t": "KAM: إلزامية للمنشآت المقيدة في سوق، اختيارية لغيرها"},
+        {"t": "مسألة جوهرية أخرى (ISA 706) عند الحاجة"},
+        {"t": "فقرات التأكيد الأخرى (ISA 720) عن المعلومات الأخرى"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "قيّم الأدلة التي جمعتها: هل هي كافية ومناسبة لكل تأكيد جوهري؟ لو لا، فأنت أمام مسألة نطاق.",
+        "اجمع التحريفات غير المصححة (المعروفة والمسقطة) وقارنها بالأهمية النسبية.",
+        "لو لا يوجد تحريف جوهري ولا قيود على النطاق: أصدر رأيًا غير معدل.",
+        "لو في تحريف جوهري: حدد هل هو منتشر أم لا، ثم اختر بين التحفظي والعكسي.",
+        "لو في قيود على النطاق: حدد هل الأثر جوهري ومنتشر، ثم اختر بين التحفظي والامتناع.",
+        "صُغ «أساس الرأي» بدقة: وصف المسألة وأثرها على القوائم (أو على نطاق المراجعة).",
+        "حدد KAM للمنشآت المقيدة: المسائل الأكثر أهمية في مراجعة السنة الحالية، واشرح كيف عالجتها.",
+        "أرّخ التقرير بتاريخ كفاية الأدلة، ووقّع باسم الشريك واسم المكتب."
+      ]},
+      {"t": "note", "x": "لا يجوز للمراجع أن يضع رأيًا معدلًا ثم يستخدم لغة غامضة في أساس الرأي. أساس الرأي يجب أن يذكر المسألة والأثر بمبالغ أو وصف محدد، وإلا كان التقرير غير متوافق مع ISA 705."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال 1 — مصفوفة القرار. الأهمية النسبية 100,000 ريال. الأخطاء المكتشفة غير المصححة 250,000 ريال في تقييم المخزون فقط (يمثل 3% من إجمالي الأصول)."},
+      {"t": "table", "head": ["طبيعة المسألة", "جوهري وغير منتشر", "جوهري ومنتشر"], "rows": [
+        ["تحريف في القوائم", "رأي تحفظي", "رأي عكسي"],
+        ["عدم قدرة على الحصول على دليل", "رأي تحفظي", "امتناع عن الرأي"]
+      ]},
+      {"t": "p", "x": "في هذا المثال: تحريف جوهري (250,000 > 100,000) لكنه محصور في بند المخزون وغير منتشر، فالرأي تحفظي مع أساس رأي يذكر البند والمبلغ وأثره."},
+      {"t": "p", "x": "مثال 2 — قيد على النطاق. منعت الإدارة المراجع من حضور جرد المخزون، والمخزون يمثل 45% من إجمالي الأصول. لا يوجد دليل بديل."},
+      {"t": "calc", "x": [
+        ["أهمية المخزون من الأصول", "45%"],
+        ["هل الأثر جوهري؟", "نعم"],
+        ["هل هو منتشر؟", "نعم — يمثل جزءًا جوهريًا من القوائم"],
+        ["نوع الرأي", "امتناع عن الرأي"]
+      ]},
+      {"t": "p", "x": "لو كان المخزون 4% من الأصول ومحصورًا، لكان الرأي تحفظيًا (استثناء من نطاق المراجعة) لا امتناعًا."},
+      {"t": "p", "x": "مثال 3 — KAM. منشأة مقيدة في السوق، أهم مسألتين: تقييم العقارات الاستثمارية بالقيمة العادلة (تقدير جوهري)، والاعتراف بإيراد عقود طويلة الأجل. كل مسألة تُشرح في فقرة: لماذا هي مهمة، وكيف عالجها المراجع، والنتيجة. ولا تُوصف KAM كتعديل للرأي."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "استخدام الامتناع عند وجود تحريف معروف — الامتناع مخصص لعدم القدرة على الحصول على دليل.",
+        "اختيار الرأي العكسي عند تحريف جوهري غير منتشر (الصحيح: تحفظي).",
+        "اعتبار أن أي مسألة ذكرت كـKAM هي تعديل للرأي (KAM ليست تعديلًا).",
+        "إغفال فقرة «أساس الرأي» أو كتابتها بعبارات عامة بدون وصف المسألة.",
+        "تأريخ التقرير قبل الحصول على كل الأدلة أو قبل إقرارات الإدارة.",
+        "إصدار رأي غير معدل رغم وجود شك جوهري في الاستمرارية (يلزم فقرة استمرارية أو تعديل).",
+        "الخلط بين «مسألة جوهرية أخرى» و«KAM» في المتطلبات والفئة المستهدفة.",
+        "نسيان أن KAM إلزامية للمنشآت المقيدة فقط، وممنوعة أو اختيارية بحسب الحالة لغير المقيدة."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "The opinion is the whole point of the audit: are the financial statements prepared, in all material respects, in accordance with the applicable financial reporting framework? The auditor does not say the statements are 'true' or 'correct'; the opinion is bounded by materiality, which is the difference between reasonable and absolute assurance."},
+      {"t": "p", "x": "The core idea: choosing an opinion type is not a matter of taste, it is the answer to two questions in order. First, is there a misstatement, or an inability to obtain evidence? If neither, the opinion is unmodified. Second, if there is, is it material, and if material, is it pervasive?"},
+      {"t": "p", "x": "Pervasive means the effect is not confined to one item: it affects the statements as a whole, a substantial proportion of them, or represents a substantial part of them. So a material but non-pervasive misstatement gives a qualified opinion, while a material and pervasive one gives an adverse opinion."},
+      {"t": "note", "x": "A rule that is always examined: inability to obtain evidence is not a misstatement. The first is a scope matter and leads to qualified or disclaimer; the second concerns the statements themselves and leads to qualified or adverse. A disclaimer is never used when a known misstatement exists."}
+    ],
+    "tree": [
+      {"t": "Elements of the report", "c": [
+        {"t": "Title and addressee"},
+        {"t": "Opinion (up front)"},
+        {"t": "Basis for opinion"},
+        {"t": "Going concern section where material uncertainty exists"},
+        {"t": "Key audit matters (listed entities)"},
+        {"t": "Management's responsibilities"},
+        {"t": "Auditor's responsibilities"},
+        {"t": "Signature, engagement partner, tenure, date and address"}
+      ]},
+      {"t": "Opinion types", "c": [
+        {"t": "Unmodified: statements comply with the framework"},
+        {"t": "Qualified: material but not pervasive misstatement, or material scope limitation"},
+        {"t": "Adverse: material and pervasive misstatement"},
+        {"t": "Disclaimer: material and pervasive inability to obtain evidence"}
+      ]},
+      {"t": "Additional sections", "c": [
+        {"t": "KAM: required for listed entities, optional otherwise"},
+        {"t": "Emphasis of matter (ISA 706) where needed"},
+        {"t": "Other information section (ISA 720)"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "Assess the evidence: sufficient and appropriate for every material assertion? If not, you have a scope issue.",
+        "Accumulate uncorrected misstatements (known and projected) and compare with materiality.",
+        "No material misstatement and no scope limitation: issue an unmodified opinion.",
+        "Material misstatement: decide whether it is pervasive, then choose qualified or adverse.",
+        "Scope limitation: decide whether the effect is material and pervasive, then choose qualified or disclaimer.",
+        "Write the basis for opinion precisely: describe the matter and its effect on the statements or on the scope.",
+        "For listed entities, identify KAM: the most significant matters of the current audit and how they were addressed.",
+        "Date the report when sufficient evidence is obtained, and sign with the partner and firm name."
+      ]},
+      {"t": "note", "x": "A modified opinion cannot be paired with vague wording in the basis paragraph. The basis must name the matter and its effect with specific amounts or a specific description."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — decision matrix. Materiality 100,000. Uncorrected misstatements of 250,000 relate only to inventory valuation, 3% of total assets."},
+      {"t": "table", "head": ["Nature of the matter", "Material, not pervasive", "Material and pervasive"], "rows": [
+        ["Misstatement in the statements", "Qualified opinion", "Adverse opinion"],
+        ["Inability to obtain evidence", "Qualified opinion", "Disclaimer of opinion"]
+      ]},
+      {"t": "p", "x": "Here the misstatement is material (250,000 > 100,000) but confined to inventory, so the opinion is qualified, with a basis paragraph naming the item, the amount and the effect."},
+      {"t": "p", "x": "Example 2 — scope limitation. Management barred the auditor from the inventory count and inventory is 45% of total assets with no alternative evidence."},
+      {"t": "calc", "x": [
+        ["Inventory as a share of assets", "45%"],
+        ["Material?", "Yes"],
+        ["Pervasive?", "Yes — a substantial part of the statements"],
+        ["Opinion", "Disclaimer"]
+      ]},
+      {"t": "p", "x": "Had inventory been 4% of assets and confined, the opinion would be qualified, not a disclaimer."},
+      {"t": "p", "x": "Example 3 — KAM. A listed entity's two most significant matters: fair value of investment property (a significant estimate) and revenue recognition on long-term contracts. Each gets a paragraph: why it matters, how the auditor addressed it, and the outcome. KAM is never described as a modification."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Using a disclaimer where a known misstatement exists — a disclaimer is for inability to obtain evidence.",
+        "Choosing adverse for a material but non-pervasive misstatement.",
+        "Treating a KAM as a modification of the opinion.",
+        "Omitting the basis for opinion, or writing it in generic terms with no description.",
+        "Dating the report before all evidence and written representations are obtained.",
+        "Issuing an unmodified opinion despite a material going concern uncertainty.",
+        "Confusing an emphasis of matter paragraph with KAM.",
+        "Forgetting that KAM is required only for listed entities."
+      ]}
+    ]
+  }
+}

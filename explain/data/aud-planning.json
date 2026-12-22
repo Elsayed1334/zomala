@@ -1,0 +1,162 @@
+{
+  "slug": "aud-planning",
+  "subj": "aud",
+  "id": "ISA 300–320",
+  "ar_title": "التخطيط لأعمال المراجعة والأهمية النسبية",
+  "en_title": "Audit planning, risk assessment and materiality",
+  "ar_sub": "فهم المنشأة، تقييم المخاطر، والأهمية النسبية اللي بتحدد حجم الشغل",
+  "en_sub": "Understanding the entity, assessing risk, and the materiality that sizes the work",
+  "ar_full": "التخطيط لأعمال المراجعة والأهمية النسبية (ISA 300 – ISA 320)",
+  "en_full": "Audit planning, risk assessment and materiality (ISA 300 – ISA 320)",
+  "ar_desc": "شرح مفصل للتخطيط في المراجعة لزمالة SOCPA: استراتيجية المراجعة، فهم المنشأة، مخاطر التحريف الجوهري، الأهمية النسبية وأهمية الأداء وحد التافه، بأمثلة رقمية وأخطاء الامتحان.",
+  "ar": {
+    "idea": [
+      {"t": "p", "x": "التخطيط في المراجعة ليس مرحلة تُنهى مرة واحدة في بداية الارتباط ثم تُنسى، بل عملية مستمرة ومتكررة طوال المراجعة: كلما ظهر دليل جديد تعدّل الخطة. مخرجاته شيئان: استراتيجية المراجعة (الإطار العام: نطاق وتوقيت وطبيعة الشغل والموارد)، وخطة المراجعة (تفاصيل الإجراءات على مستوى كل بند)."},
+      {"t": "p", "x": "الفكرة الجوهرية: المراجعة ليست فحصًا لكل قيد، بل توجيه للجهد نحو ما يمكن أن يخطئ. لذلك يبدأ التخطيط بفهم المنشأة وبيئتها (بما فيها الضوابط الداخلية)، ثم تقييم مخاطر التحريف الجوهري، ثم تحديد الأهمية النسبية التي تحدد كم شغلًا يكفي."},
+      {"t": "p", "x": "مخاطر المراجعة = مخاطر متأصلة × مخاطر رقابة × مخاطر اكتشاف. الأولى والثانية على المنشأة، والثالثة على المراجع: يخفضها بزيادة الإجراءات الجوهرية أو بتحسين فهمه للضوابط. ولهذا يزيد حجم العمل في البنود عالية المخاطر."},
+      {"t": "note", "x": "الأهمية النسبية تُحدد بمعيار كمّي (نسبة من الربح قبل الضريبة أو الإيرادات أو إجمالي الأصول أو حقوق الملكية بحسب الأنسب للمنشأة) مع تعديل نوعي للأحكام: البنود الحساسة، معاملات الأطراف ذات العلاقة، ومتطلبات الجهات التنظيمية. الرقم وحده لا يكفي."}
+    ],
+    "tree": [
+      {"t": "قبول الارتباط والاستمرار", "c": [
+        {"t": "الاستقلال والأخلاقيات"},
+        {"t": "الكفاءة والوقت والموارد"},
+        {"t": "اتفاقية الارتباط وحدود المسؤولية"}
+      ]},
+      {"t": "فهم المنشأة", "c": [
+        {"t": "الصناعة والأنظمة والبيئة الاقتصادية"},
+        {"t": "هيكل الملكية والحوكمة"},
+        {"t": "السياسات المحاسبية والتقديرات"},
+        {"t": "الأهداف والاستراتيجية ومخاطر الأعمال"},
+        {"t": "الضوابط الداخلية وبيئة تقنية المعلومات"}
+      ]},
+      {"t": "تقييم المخاطر", "c": [
+        {"t": "على مستوى القوائم المالية ككل"},
+        {"t": "على مستوى التأكيدات لكل بند"},
+        {"t": "مخاطر الاحتيال (ISA 240): الاعتراف بالإيراد، تجاوز الإدارة للضوابط"},
+        {"t": "الاستجابة: إجراءات على مستوى عام + إجراءات جوهرية"}
+      ]},
+      {"t": "الأهمية النسبية", "c": [
+        {"t": "الأهمية على مستوى القوائم"},
+        {"t": "أهمية الأداء (أقل منها) لتغطية الأخطاء غير المكتشفة"},
+        {"t": "حد التافه (trivial) للبنود التي لا تُجمع"},
+        {"t": "مراجعة الأهمية عند تغير الظروف"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "قبول الارتباط: تحقق من الاستقلال والكفاءة والقدرة على أداء العمل في الوقت المحدد.",
+        "افهم المنشأة وبيئتها: النشاط، الأنظمة، الأطراف ذات العلاقة، السياسات المحاسبية، ومخاطر الأعمال.",
+        "قيّم الضوابط الداخلية وبيئة تقنية المعلومات لتحديد الاعتماد عليها.",
+        "حدد المخاطر على مستوى القوائم (مثل ضغط تحقيق أرباح أو ضعف الرقابة الإدارية) وعلى مستوى التأكيدات لكل بند.",
+        "حدد الأهمية النسبية الكمية، ثم أهمية الأداء (غالبًا 50%–75% منها)، ثم حد التافه.",
+        "ضع استراتيجية المراجعة: نطاق وتوقيت وطبيعة الإجراءات والموارد والتخصص المطلوب.",
+        "اكتب خطة المراجعة: برامج لكل بند ومخاطر مرتفعة، مع مواعيد ومسؤولين.",
+        "راجع الخطة وأعد تقييم المخاطر عند ظهور نتائج جديدة، ووثّق كل تعديل وأسبابه."
+      ]},
+      {"t": "note", "x": "قاعدة عملية: أهمية الأداء تُحسب أقل من الأهمية العامة لأن المراجع يحتاج هامشًا للأخطاء التي لم يكتشفها. ولو اكتُشفت أخطاء أكثر من المتوقع، تُخفض أهمية الأداء وتزيد الإجراءات."}
+    ],
+    "examples": [
+      {"t": "p", "x": "مثال 1 — حساب الأهمية النسبية. شركة ربحها قبل الضريبة 2,000,000 ريال، وإيراداتها 18,000,000، وإجمالي أصولها 25,000,000. اختار المراجع 5% من الربح قبل الضريبة كأساس."},
+      {"t": "calc", "x": [
+        ["الأهمية على مستوى القوائم = 5% × 2,000,000", "100,000"],
+        ["أهمية الأداء = 75% منها", "75,000"],
+        ["حد التافه = 5% من الأهمية", "5,000"]
+      ]},
+      {"t": "p", "x": "لو كانت الشركة خاسرة أو الربح متقلبًا، فالأساس الأنسب قد يكون الإيرادات أو إجمالي الأصول، لأن الربح لا يعطي مقياسًا مستقرًا."},
+      {"t": "p", "x": "مثال 2 — مخاطر مرتفعة. نفس الشركة تعمل في تجارة التجزئة، لديها مخزون بطيء الحركة، وتقديرات كبيرة لمخصص التقادم، ومدير مالي جديد، ونظام محاسبي تغيّر في منتصف السنة."},
+      {"t": "table", "head": ["الخطر", "لماذا مرتفع", "الاستجابة"], "rows": [
+        ["تقييم المخزون", "تقدير ذاتي وحكم إداري", "اختبار صافي القيمة القابلة للتحقق وفحص أسعار البيع اللاحقة"],
+        ["الاعتراف بالإيراد", "مفترض مرتفع في كل مراجعة (ISA 240)", "اختبار القطع وفحص مستندات الشحن والمرتجعات"],
+        ["تغيير النظام", "احتمال أخطاء ترحيل وبيانات", "اختبار أرصدة افتتاحية ومطابقات النظامين"]
+      ]},
+      {"t": "note", "x": "مخاطر الاحتيال لا تُغلق ببند واحد: ISA 240 يفترض وجود خطر احتيال في الاعتراف بالإيراد، ويفترض إمكانية تجاوز الإدارة للضوابط، ويطلب إجراءات محددة للرد على كل منهما."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "اعتبار التخطيط مرحلة منتهية عند بداية العمل وعدم تعديله عند ظهور أدلة جديدة.",
+        "استخدام أساس واحد للأهمية النسبية لكل الشركات (الربح قبل الضريبة) حتى لو كانت خاسرة.",
+        "الخلط بين الأهمية العامة وأهمية الأداء وحد التافه.",
+        "إغفال المخاطر النوعية (أطراف ذات علاقة، تقديرات، معاملات غير معتادة) والاعتماد على النسبة فقط.",
+        "تجاهل مخاطر الاحتيال أو التعامل معها كخطر عادي بدون الإجراءات الإلزامية.",
+        "عدم ربط الاستجابة للمخاطر بنتيجة التقييم (خطر مرتفع بإجراءات عادية).",
+        "تجاهل فهم بيئة تقنية المعلومات والاعتماد الكامل على تقارير النظام.",
+        "الاعتماد على إدارة المنشأة في تحديد المخاطر بدون تحليل مستقل."
+      ]}
+    ]
+  },
+  "en": {
+    "idea": [
+      {"t": "p", "x": "Audit planning is not a stage completed once at the start and forgotten; it is a continuous, iterative process. It produces two things: the audit strategy (the overall scope, timing, nature of work and resources) and the audit plan (the detailed procedures for each area)."},
+      {"t": "p", "x": "The core idea: an audit is not a check of every entry, it is a direction of effort towards what can go wrong. Planning starts with understanding the entity and its environment, including internal control, then assessing the risks of material misstatement, then setting materiality, which sizes the work."},
+      {"t": "p", "x": "Audit risk = inherent risk x control risk x detection risk. The first two belong to the entity; the third belongs to the auditor, who reduces it through more substantive work or a better understanding of controls. That is why higher-risk areas get more work."},
+      {"t": "note", "x": "Materiality is a quantitative benchmark (a percentage of profit before tax, revenue, total assets or equity, whichever suits the entity) adjusted for qualitative judgements: sensitive items, related party transactions and regulatory requirements. The number alone is not enough."}
+    ],
+    "tree": [
+      {"t": "Acceptance and continuance", "c": [
+        {"t": "Independence and ethics"},
+        {"t": "Competence, time and resources"},
+        {"t": "Engagement letter and scope"}
+      ]},
+      {"t": "Understanding the entity", "c": [
+        {"t": "Industry, regulation and economic environment"},
+        {"t": "Ownership and governance"},
+        {"t": "Accounting policies and estimates"},
+        {"t": "Objectives, strategy and business risks"},
+        {"t": "Internal control and IT environment"}
+      ]},
+      {"t": "Risk assessment", "c": [
+        {"t": "At the financial statement level"},
+        {"t": "At the assertion level for each area"},
+        {"t": "Fraud risks (ISA 240): revenue recognition and management override"},
+        {"t": "Response: overall procedures plus substantive procedures"}
+      ]},
+      {"t": "Materiality", "c": [
+        {"t": "Materiality for the statements as a whole"},
+        {"t": "Performance materiality (lower) to absorb undetected error"},
+        {"t": "Trivial threshold"},
+        {"t": "Revision when circumstances change"}
+      ]}
+    ],
+    "steps": [
+      {"t": "ol", "x": [
+        "Accept the engagement: confirm independence, competence and the ability to deliver on time.",
+        "Understand the entity: activity, regulation, related parties, accounting policies and business risks.",
+        "Assess internal control and the IT environment to decide how far to rely on controls.",
+        "Identify risks at the financial statement level and at the assertion level for each area.",
+        "Set quantitative materiality, then performance materiality (often 50%–75% of it), then the trivial threshold.",
+        "Set the audit strategy: scope, timing, nature of procedures, resources and any specialists.",
+        "Write the audit plan: programmes for each area, prioritising higher-risk ones, with dates and owners.",
+        "Review the plan and reassess risk as results come in, documenting every change and its reason."
+      ]},
+      {"t": "note", "x": "Practical rule: performance materiality is set below overall materiality because the auditor needs headroom for undetected error. If more errors appear than expected, lower it and extend procedures."}
+    ],
+    "examples": [
+      {"t": "p", "x": "Example 1 — materiality. Profit before tax 2,000,000, revenue 18,000,000, total assets 25,000,000. The auditor selects 5% of profit before tax."},
+      {"t": "calc", "x": [
+        ["Overall materiality = 5% x 2,000,000", "100,000"],
+        ["Performance materiality = 75% of that", "75,000"],
+        ["Trivial threshold = 5% of materiality", "5,000"]
+      ]},
+      {"t": "p", "x": "If the company were loss-making or earnings volatile, revenue or total assets would be the better benchmark, because profit is not a stable measure."},
+      {"t": "p", "x": "Example 2 — higher-risk areas. A retailer with slow-moving inventory, large obsolescence estimates, a new finance manager and a system change mid-year."},
+      {"t": "table", "head": ["Risk", "Why it is higher", "Response"], "rows": [
+        ["Inventory valuation", "Subjective estimate and management judgement", "Test net realisable value against post-year-end selling prices"],
+        ["Revenue recognition", "Presumed fraud risk in every audit (ISA 240)", "Cut-off testing, shipping documents and returns"],
+        ["System change", "Possible migration and data errors", "Test opening balances and reconcile the two systems"]
+      ]},
+      {"t": "note", "x": "Fraud risk is not closed with one item: ISA 240 presumes a fraud risk in revenue recognition, presumes management override of controls, and requires specific responses to both."}
+    ],
+    "mistakes": [
+      {"t": "ul", "x": [
+        "Treating planning as finished at the start and never updating it as evidence arrives.",
+        "Using profit before tax as the benchmark for every entity, including loss-making ones.",
+        "Confusing overall materiality with performance materiality and the trivial threshold.",
+        "Ignoring qualitative risks (related parties, estimates, unusual transactions) and relying on the percentage alone.",
+        "Treating fraud risk as an ordinary risk without the required procedures.",
+        "Failing to link the response to the risk assessment.",
+        "Ignoring the IT environment and relying entirely on system reports.",
+        "Taking management's own risk assessment at face value without independent analysis."
+      ]}
+    ]
+  }
+}

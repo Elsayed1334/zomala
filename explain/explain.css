@@ -88,6 +88,8 @@ html[lang=ar] em.ar,html[lang=en] em.en{display:block}
   ul.tree .tn{color:#000}
   a{color:#000!important;text-decoration:none}
   .std.brk,.brk{break-before:page}
+  .std h1.brk{break-before:page}
+  .allpage .printfoot{position:static;margin-top:5mm;padding-top:1.5mm;border-top:.5pt solid #bbb}
   .std h1{font-size:17pt;border-bottom:1pt solid #999;padding-bottom:1mm}
   img{max-width:100%}
 }

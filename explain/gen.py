@@ -141,8 +141,8 @@ def all_page(items):
     parts = []
     for n, d in enumerate(items):
         body = ''.join(section_html(k, d) for k, _, _ in SECTIONS)
-        parts.append('<section class="std%s"><h1><b>%s</b> — <span class="ar">%s</span><span class="en">%s</span></h1>%s</section>' % (
-            '' if n == 0 else ' brk', d['id'], d['ar_title'], d['en_title'], body))
+        parts.append('<section class="std"><h1 class="%s"><b>%s</b> — <span class="ar">%s</span><span class="en">%s</span></h1>%s<div class="printfoot"><span class="ar">من إعداد شبكة إتقان — المحاسب: السيد إبراهيم</span><span class="en">Prepared by Itqan Network — Accountant: Elsayed Ibrahim</span></div></section>' % (
+            '' if n == 0 else 'brk', d['id'], d['ar_title'], d['en_title'], body))
     return """<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>كل الشروح المفصلة — ملف واحد | إتقان SOCPA</title>
@@ -151,7 +151,6 @@ def all_page(items):
 <main>
  <p class="pdfhint"><span class="ar">ده ملف واحد فيه كل الشروح (%d موضوع). اضغط «تحميل PDF» واختار «حفظ كـ PDF» — كل موضوع يبدأ في صفحة جديدة على ورق A4.</span><span class="en">One file with every deep dive (%d topics). Press "Save as PDF" and choose "Save as PDF" — each topic starts on a new A4 page.</span></p>
  %s
-<div class="printfoot"><span class="ar">من إعداد شبكة إتقان — المحاسب: السيد إبراهيم</span><span class="en">Prepared by Itqan Network — Accountant: Elsayed Ibrahim</span></div>
 </main>
 <footer><div class="in"><span class="ar">إتقان SOCPA — مجاني دائمًا. زمالتك أقرب.</span><span class="en">Itqan SOCPA — free, always.</span></div></footer>
 <script>document.getElementById('pb').onclick=function(){window.print();};(function(){var K='socpa_explain_lang';function set(l){document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');var b=document.getElementById('lg');if(b)b.textContent=(l==='ar'?'English':'العربية');try{localStorage.setItem(K,l);}catch(e){}}document.getElementById('lg').onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar');};var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(e){}set(s);})();</script>

@@ -1,0 +1,250 @@
+{
+ "slug": "mgr-cvp",
+ "subj": "mgr",
+ "id": "CVP",
+ "ar_title": "تحليل التعادل والقرارات قصيرة الأجل",
+ "en_title": "Cost-volume-profit analysis and short-term decisions",
+ "ar_sub": "هامش المساهمة، نقطة التعادل، القرارات والتكلفة الملائمة",
+ "en_sub": "Contribution margin, break-even, and relevant costing for decisions",
+ "ar_full": "تحليل التعادل والتكلفة الملائمة واتخاذ القرار",
+ "en_full": "Break-even analysis, relevant costing and decision making",
+ "ar_desc": "شرح تحليل التعادل والقرارات لزمالة SOCPA: هامش المساهمة، التعادل بالوحدات والقيمة، هامش الأمان والرفع التشغيلي، ثم التكلفة الملائمة لقرارات الصنع أو الشراء والإغلاق والطلبات الخاصة، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كل قرار قصير الأجل يُحسم بسؤال واحد: ما الذي يتغيّر إذا اتخذت هذا القرار؟ التكاليف والمنافع التي لا تتغيّر ليست ملائمة، ولو كانت كبيرة. ومن هنا يأتي هامش المساهمة: السعر ناقص التكاليف المتغيرة، لأنه ما يتبقى لتغطية الثوابت أولًا ثم للربح."
+   },
+   {
+    "t": "p",
+    "x": "نقطة التعادل ليست هدفًا في ذاتها، بل حدًا أدنى. ما يهم هو ما بعدها: هامش الأمان (كم يمكن أن تنخفض المبيعات قبل الخسارة)، والرفع التشغيلي (كم يتضاعف الربح مع كل زيادة في المبيعات)، وهامش المساهمة لكل وحدة محدودة الموارد."
+   },
+   {
+    "t": "note",
+    "x": "التكلفة الغارقة (sunk cost) ليست ملائمة أبدًا — لا في القرار ولا في التحليل، ولو ذُكرت في السؤال كرقم كبير فهو فخ."
+   }
+  ],
+  "tree": [
+   {
+    "t": "سؤال القرار",
+    "c": [
+     {
+      "t": "كم أبيع للتعادل؟",
+      "c": [
+       {
+        "t": "التعادل بالوحدات = الثابتة ÷ هامش المساهمة للوحدة"
+       },
+       {
+        "t": "التعادل بالقيمة = الثابتة ÷ نسبة هامش المساهمة"
+       }
+      ]
+     },
+     {
+      "t": "كم أبيع لتحقيق ربح مستهدف؟",
+      "c": [
+       {
+        "t": "(الثابتة + الربح المستهدف) ÷ هامش المساهمة للوحدة"
+       }
+      ]
+     },
+     {
+      "t": "هل أقبل طلبًا خاصًا؟",
+      "c": [
+       {
+        "t": "نعم إذا كان السعر > التكلفة المتغيرة الملائمة، وهناك طاقة فائضة، ولا أثر على السوق"
+       }
+      ]
+     },
+     {
+      "t": "هل أصنع أم أشتري؟",
+      "c": [
+       {
+        "t": "قارن التكلفة المتغيرة المتجنبة + التكاليف الثابتة المتجنبة مقابل سعر الشراء"
+       }
+      ]
+     },
+     {
+      "t": "هل أوقف منتجًا؟",
+      "c": [
+       {
+        "t": "نعم إذا كانت منافعه المتجنبة أقل من تكاليفه المتجنبة — هامش المساهمة السالب أو الأقل من البديل"
+       }
+      ]
+     },
+     {
+      "t": "موارد محدودة",
+      "c": [
+       {
+        "t": "رتّب بهامش المساهمة لكل وحدة من المورد المحدود، لا بهامش الوحدة"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "افصل التكاليف: متغيرة، ثابتة، مختلطة (فُكّها بالطريقة الأعلى-الأدنى أو الانحدار).",
+     "احسب هامش المساهمة للوحدة ثم نسبته من السعر.",
+     "احسب التعادل بالوحدات والقيمة، ثم اشتق هامش الأمان = (المبيعات الفعلية − التعادل) ÷ المبيعات الفعلية.",
+     "احسب الرفع التشغيلي = هامش المساهمة ÷ الربح التشغيلي، وفسّره: كل 1% زيادة في المبيعات تعني زيادة بالرفع في الربح.",
+     "للقرار: احصر التكاليف الملائمة فقط (مستقبلية ومختلفة بين البدائل)، واستبعد الغارقة والثابتة المشتركة غير المتجنبة.",
+     "للقرار بالطاقة المحدودة: احسب هامش المساهمة لكل ساعة/كيلو من المورد المحدود.",
+     "قيّم الآثار النوعية: أثر القرار على عملاء آخرين، على السعر السوقي، وعلى الجودة — ثم قرّر."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — تعادل. سعر 100، متغير 60، ثابتة 240,000. هامش المساهمة 40 للوحدة، ونسبته 40%. التعادل = 240,000 ÷ 40 = 6,000 وحدة، أو 600,000 ريال. لتحقيق ربح مستهدف 80,000: (240,000 + 80,000) ÷ 40 = 8,000 وحدة."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — هامش أمان ورفع تشغيلي. المبيعات الفعلية 9,000 وحدة (900,000). هامش الأمان = (9,000 − 6,000) ÷ 9,000 = 33.3%. الربح = 9,000×40 − 240,000 = 120,000. الرفع = 360,000 ÷ 120,000 = 3. أي زيادة 10% في المبيعات ترفع الربح 30% إلى 156,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — طلب خاص. طاقة فائضة 2,000 وحدة. طلب 1,500 وحدة بسعر 70. التكلفة المتغيرة 60 + شحن خاص 4 = 64. المساهمة 6 للوحدة = 9,000 ربح إضافي. لكن لو الطلب يستهلك 3 ساعات للوحدة والمورد المحدود متاح 4,000 ساعة، والمنتج العادي يعطي 40 لكل 2 ساعة (20/ساعة) مقابل 2/ساعة للطلب الخاص — هنا يُرفض الطلب لأن الفرصة البديلة أعلى."
+   },
+   {
+    "t": "p",
+    "x": "مثال 4 — صنع أو شراء. تكلفة الصنع الداخلية: مواد 30، عمل 20، متغيرات 10، ثابتة موزعة 15 (منها 5 متجنبة فقط عند الشراء). سعر الشراء 70. التكلفة الملائمة للصنع = 30+20+10+5 = 65 < 70، فالصنع أفضل بـ5 للوحدة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "إدخال التكاليف الثابتة الموزعة في قرارات قصيرة الأجل.",
+     "احتساب التكلفة الغارقة ضمن المقارنة.",
+     "ترتيب المنتجات بهامش المساهمة للوحدة عند وجود مورد محدود بدل الهامش لكل وحدة من المورد.",
+     "قبول طلب خاص بسعر يغطي المتغير ولكنه يستهلك طاقة مطلوبة لمنتج أعلى ربحية.",
+     "الخلط بين هامش المساهمة والربح الإجمالي (الأخير يخصم التكاليف الثابتة في تكلفة المبيعات).",
+     "تفسير الرفع التشغيلي كأنه ميزة دائمًا — هو تضخيم للربح والخسارة معًا."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Every short-term decision reduces to one question: what changes if I take it? Costs and benefits that do not change are irrelevant, however large. Hence contribution margin: price less variable cost, the amount left to cover fixed costs and then generate profit."
+   },
+   {
+    "t": "p",
+    "x": "Break-even is a floor, not a target. What matters is beyond it: margin of safety (how far sales can fall before a loss), operating leverage (how fast profit grows with sales), and contribution per unit of the scarce resource."
+   },
+   {
+    "t": "note",
+    "x": "A sunk cost is never relevant. If the question mentions a large one, it is a trap."
+   }
+  ],
+  "tree": [
+   {
+    "t": "The decision question",
+    "c": [
+     {
+      "t": "Break-even volume",
+      "c": [
+       {
+        "t": "Fixed costs ÷ contribution per unit"
+       },
+       {
+        "t": "Fixed costs ÷ contribution margin ratio"
+       }
+      ]
+     },
+     {
+      "t": "Target profit",
+      "c": [
+       {
+        "t": "(Fixed costs + target profit) ÷ contribution per unit"
+       }
+      ]
+     },
+     {
+      "t": "Special order",
+      "c": [
+       {
+        "t": "Accept if price exceeds relevant variable cost, idle capacity exists, and the market is unaffected"
+       }
+      ]
+     },
+     {
+      "t": "Make or buy",
+      "c": [
+       {
+        "t": "Compare avoidable variable plus avoidable fixed cost with the purchase price"
+       }
+      ]
+     },
+     {
+      "t": "Discontinue a product",
+      "c": [
+       {
+        "t": "Discontinue where avoidable benefits are below avoidable costs"
+       }
+      ]
+     },
+     {
+      "t": "Scarce resource",
+      "c": [
+       {
+        "t": "Rank by contribution per unit of the scarce resource"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Split costs into variable, fixed and mixed, using high-low or regression for mixed costs.",
+     "Compute contribution per unit and the contribution margin ratio.",
+     "Compute break-even in units and in revenue, then margin of safety as (actual sales − break-even) ÷ actual sales.",
+     "Compute operating leverage as contribution ÷ operating profit, and interpret it: a 1% sales change moves profit by the leverage multiple.",
+     "For decisions, include only relevant costs: future and differing between alternatives; exclude sunk and unavoidable shared fixed costs.",
+     "Where a resource is scarce, rank by contribution per unit of that resource.",
+     "Weigh qualitative effects: impact on other customers, market price and quality, then decide."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — break-even. Price 100, variable 60, fixed 240,000. Contribution 40 per unit, ratio 40%. Break-even 6,000 units or 600,000 in revenue. For a target profit of 80,000, (240,000 + 80,000) ÷ 40 = 8,000 units."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — safety and leverage. Actual sales 9,000 units (900,000). Margin of safety (9,000 − 6,000) ÷ 9,000 = 33.3%. Profit 9,000×40 − 240,000 = 120,000. Leverage 360,000 ÷ 120,000 = 3, so a 10% sales rise lifts profit 30% to 156,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — special order. Idle capacity 2,000 units, an order for 1,500 at 70, relevant variable cost 60 plus 4 special delivery, giving 6 per unit and 9,000 extra profit. But if each unit takes three scarce hours while the normal product earns 20 per hour against 2 per hour for the order, the order is rejected because the opportunity cost is higher."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — make or buy. Internal cost: materials 30, labour 20, variable overhead 10, allocated fixed 15 of which only 5 is avoidable. Purchase price 70. Relevant make cost 65, so making is better by 5 per unit."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Including allocated fixed costs in short-term decisions.",
+     "Bringing sunk costs into the comparison.",
+     "Ranking products by contribution per unit where a scarce resource exists.",
+     "Accepting a special order that consumes capacity needed for a more profitable product.",
+     "Confusing contribution margin with gross profit.",
+     "Treating operating leverage as always good; it magnifies losses as well as profits."
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "slug": "zakat-vat",
+ "subj": "zakat",
+ "id": "VAT",
+ "ar_title": "ضريبة القيمة المضافة: النطاق والتحصيل والخصم",
+ "en_title": "Value added tax: scope, output tax and input tax recovery",
+ "ar_sub": "الخاضع والمعفى والصفر، ونسبة الاسترداد، والتوريد العكسي",
+ "en_sub": "Taxable, exempt and zero-rated supplies, recovery ratio, and reverse charge",
+ "ar_full": "ضريبة القيمة المضافة في المملكة (النظام واللائحة)",
+ "en_full": "Value added tax in Saudi Arabia (law and implementing regulations)",
+ "ar_desc": "شرح ضريبة القيمة المضافة لزمالة SOCPA: نطاق التطبيق ومكان التوريد، الفروق بين الخاضع بنسبة 15% والصفر والمعفى، استرداد ضريبة المدخلات ونسبة التخصيص، التوريد العكسي، والتسجيل والتقديم، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "القيمة المضافة ضريبة على الاستهلاك النهائي، تُحصّل على مراحل عبر سلسلة التوريد، لكن عبئها النهائي على المستهلك لا على المنشأة. المنشأة وسيط: تحصّل ضريبة المخرجات من عملائها، وتخصم ضريبة المدخلات التي دفعت، وتورّد الفرق للهيئة."
+   },
+   {
+    "t": "p",
+    "x": "ثلاث حالات لا يجوز الخلط بينها: خاضع بالنسبة الأساسية (١٥٪ في السعودية)، وخاضع بنسبة صفر (تُفرض بنسبة ٠٪ ويُسترد ما يتصل بها من ضريبة مدخلات بالكامل — مثل التصدير)، ومعفى (لا تُفرض ولا تُسترد ضريبة المدخلات المتصلة به). الفرق بين الصفر والإعفاء ليس شكليًا: الأول يحفظ لك حق الاسترداد، والثاني يخسره."
+   },
+   {
+    "t": "note",
+    "x": "مكان التوريد هو ما يحدد هل العملية خاضعة أصلًا: توريد سلع داخل المملكة، أو خدمات تُستهلك داخل المملكة. الخدمات المستوردة من غير مقيم تُعالج بالتوريد العكسي: المتلقي يحسب الضريبة ويخصمها في نفس الإقرار عادةً."
+   }
+  ],
+  "tree": [
+   {
+    "t": "نوع التوريد",
+    "c": [
+     {
+      "t": "خاضع ١٥٪",
+      "c": [
+       {
+        "t": "ضريبة مخرجات تُحصّل وتُورّد"
+       },
+       {
+        "t": "ضريبة مدخلات تُخصم بالكامل إن كان النشاط خاضعًا"
+       }
+      ]
+     },
+     {
+      "t": "صفر (Zero-rated)",
+      "c": [
+       {
+        "t": "ضريبة بنسبة ٠٪ — استرداد كامل للمدخلات"
+       },
+       {
+        "t": "أمثلة: التصدير، النقل الدولي، الأدوية والمستلزمات الطبية المؤهلة"
+       }
+      ]
+     },
+     {
+      "t": "معفى (Exempt)",
+      "c": [
+       {
+        "t": "لا ضريبة مخرجات ولا استرداد للمدخلات المتصلة"
+       },
+       {
+        "t": "أمثلة: الخدمات المالية، إيجار العقار السكني، التأمين على الحياة"
+       }
+      ]
+     },
+     {
+      "t": "أنشطة مختلطة",
+      "c": [
+       {
+        "t": "تخصيص مباشر ثم نسبة استرداد للمدخلات المشتركة"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد هل أنت مسجّل: إلزامي عند تجاوز الإيراد السنوي ٣٧٥,٠٠٠ ريال، واختياري من ١٨٧,٥٠٠ ريال.",
+     "صنّف كل توريد: خاضع، صفر، معفى — الصنف يحدد الاسترداد لا السعر فقط.",
+     "طبّق القاعدة الزمنية: الضريبة تستحق عند أقصى ما يلي: إصدار الفاتورة، التوريد، أو استلام المقابل (للدفعات المقدمة).",
+     "احسب ضريبة المخرجات على كل توريد خاضع، بما فيها المصروفات المحملة على العميل.",
+     "احسب ضريبة المدخلات القابلة للخصم: يجب أن يكون لديك فاتورة ضريبية صحيحة، والنشاط خاضع، والمصروف مرتبطًا بالنشاط.",
+     "للمدخلات المشتركة بين نشاط خاضع ومعفى: طبّق نسبة الاسترداد المعتمدة على أساس الإيراد (أو أي أساس معقول معتمد).",
+     "استبعد ما لا يُخصم: مصروفات غير مرتبطة بالنشاط، سيارات الركوب (مع استثناءات محددة)، وضريبة على توريدات معفاة.",
+     "أعد الإقرار في موعده: شهري إذا تجاوز الإيراد السنوي ٤٠ مليون ريال، وربع سنوي فيما دون ذلك.",
+     "في التوريد العكسي: احسب الضريبة المستحقة على الخدمة المستوردة، أدرجها مخرجات ومدخلات في الإقرار نفسه عند استيفاء شروط الخصم."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — تاجر جملة. مبيعات خاضعة 1,000,000 (ضريبة مخرجات 150,000)، مشتريات خاضعة 600,000 (ضريبة مدخلات 90,000)، ومصروفات تشغيلية خاضعة 100,000 (15,000). صافي المستحق = 150,000 − 90,000 − 15,000 = 45,000 ريال."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — نشاط مختلط. شركة تبيع سلعًا خاضعة بإيراد 800,000 وتقدم خدمات مالية معفاة بإيراد 200,000. المدخلات المشتركة 60,000 ضريبة. نسبة الاسترداد = 800,000 ÷ 1,000,000 = 80% → يُخصم 48,000 ويُحمّل 12,000 مصروفًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — تصدير. مبيعات تصدير 500,000 بنسبة صفر، ومدخلاتها 200,000 بضريبة 30,000 → تُسترد كاملة (ضريبة مستحقة سالبة أو رصيد يُرحّل)، بينما لو كانت الخدمة معفاة لضاعت الـ30,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 4 — توريد عكسي. استشارات من شركة أجنبية بقيمة 100,000. المتلقي يحسب 15,000 كمخرجات ويخصمها كمدخلات (لو النشاط خاضع بالكامل) → صافي أثر صفر، لكن الإقرار يعكس العملية."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "معاملة التوريد الصفري كإعفاء — الأول يسترد مدخلاته والثاني لا.",
+     "خصم ضريبة مدخلات بلا فاتورة ضريبية صحيحة أو لمصروف غير مرتبط بالنشاط.",
+     "احتساب الضريبة على الفاتورة فقط وتجاهل الدفعات المقدمة وتاريخ الاستحقاق.",
+     "نسيان التوريد العكسي على الخدمات المستوردة.",
+     "استخدام نسبة استرداد ثابتة دون مراجعة سنوية.",
+     "الخلط بين الإعفاء (لا ضريبة مخرجات) وعدم الخضوع (خارج النطاق من الأصل)."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "VAT is a tax on final consumption, collected in stages along the supply chain, but its final burden is on the consumer, not the business. The business is an intermediary: it charges output tax, deducts the input tax it paid, and remits the difference."
+   },
+   {
+    "t": "p",
+    "x": "Three categories must never be merged: standard-rated at 15% in Saudi Arabia, zero-rated where the rate is 0% but input tax is fully recoverable, and exempt where no output tax applies and related input tax is lost. The gap between zero-rated and exempt is not cosmetic: one preserves recovery, the other destroys it."
+   },
+   {
+    "t": "note",
+    "x": "Place of supply decides whether a transaction is in scope at all. Services imported from a non-resident are handled through the reverse charge: the recipient accounts for the tax and normally deducts it in the same return."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Type of supply",
+    "c": [
+     {
+      "t": "Standard-rated 15%",
+      "c": [
+       {
+        "t": "Output tax collected and remitted"
+       },
+       {
+        "t": "Input tax deducted in full where the activity is taxable"
+       }
+      ]
+     },
+     {
+      "t": "Zero-rated",
+      "c": [
+       {
+        "t": "0% rate, full input recovery"
+       },
+       {
+        "t": "Examples: exports, international transport, qualifying medicines and medical goods"
+       }
+      ]
+     },
+     {
+      "t": "Exempt",
+      "c": [
+       {
+        "t": "No output tax and no recovery of related input tax"
+       },
+       {
+        "t": "Examples: financial services, residential rent, life insurance"
+       }
+      ]
+     },
+     {
+      "t": "Mixed activity",
+      "c": [
+       {
+        "t": "Direct attribution first, then a recovery ratio for shared costs"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Determine registration: mandatory above annual turnover of SAR 375,000, optional from SAR 187,500.",
+     "Classify every supply as standard, zero-rated or exempt; the category drives recovery, not just the price.",
+     "Apply the time of supply rule: tax is due at the earliest of invoice, supply, or receipt of consideration, which covers advance payments.",
+     "Compute output tax on every taxable supply, including charges passed on to customers.",
+     "Compute deductible input tax: a valid tax invoice, a taxable activity, and a cost connected to the business are all required.",
+     "For costs shared between taxable and exempt activity, apply the recovery ratio on a revenue basis or another approved reasonable basis.",
+     "Exclude non-deductible items: costs unrelated to the business, passenger cars subject to the specific rules, and tax on exempt supplies.",
+     "File on time: monthly where annual turnover exceeds SAR 40 million, quarterly otherwise.",
+     "On reverse charge, compute the tax on the imported service and report it as both output and input in the same return where deduction conditions are met."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — wholesaler. Taxable sales 1,000,000 (output tax 150,000), taxable purchases 600,000 (input 90,000), taxable operating costs 100,000 (15,000). Net payable 45,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — mixed activity. Taxable goods of 800,000 and exempt financial services of 200,000, with shared input tax of 60,000. Recovery ratio 80%, so 48,000 is deducted and 12,000 expensed."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — exports. Zero-rated export sales of 500,000 with related input tax of 30,000 are fully recoverable, producing a repayment or carry-forward. Had the supply been exempt, the 30,000 would be lost."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — reverse charge. Consultancy from a foreign firm for 100,000. The recipient accounts for 15,000 as output and deducts the same as input where fully taxable, so the net effect is nil but the transaction is reported."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Treating zero-rated as exempt.",
+     "Deducting input tax without a valid tax invoice or for a cost unrelated to the business.",
+     "Applying tax only to invoices and ignoring advances and the time of supply.",
+     "Omitting the reverse charge on imported services.",
+     "Using a recovery ratio without annual review.",
+     "Confusing exemption with out-of-scope supplies."
+    ]
+   }
+  ]
+ }
+}

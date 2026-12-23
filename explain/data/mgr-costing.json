@@ -1,0 +1,202 @@
+{
+ "slug": "mgr-costing",
+ "subj": "mgr",
+ "id": "التكاليف",
+ "ar_title": "تكاليف الأوامر والمراحل والتكاليف على أساس الأنشطة",
+ "en_title": "Job, process and activity-based costing",
+ "ar_sub": "كيف تتحول التكاليف غير المباشرة إلى تكلفة وحدة، ومتى ينجح ABC",
+ "en_sub": "How overhead becomes unit cost, and when activity-based costing earns its keep",
+ "ar_full": "نظم التكاليف: الأوامر، المراحل، والأنشطة (ABC)",
+ "en_full": "Costing systems: job, process and activity-based costing",
+ "ar_desc": "شرح نظم التكاليف لزمالة SOCPA: أوامر الإنتاج والمراحل والخسائر الطبيعية وغير الطبيعية، معدلات التحميل، والتكاليف على أساس الأنشطة بمحرّكاتها، مع أمثلة محلولة بالأرقام وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "المشكلة المركزية في محاسبة التكاليف: كيف نوزّع التكاليف غير المباشرة على الوحدات توزيعًا لا يظلم منتجًا على حساب آخر؟ الأوامر (job costing) تناسب الإنتاج المتمايز كل أمر بمواصفاته، والمراحل (process costing) تناسب الإنتاج المتجانس المتصل، وABC تناسب البيئات التي تُستهلك فيها الأنشطة بغير ما يوحي به حجم الإنتاج."
+   },
+   {
+    "t": "p",
+    "x": "المبدأ الحاكم: التكلفة تُنسب حسب سبب استهلاكها (cause and effect)، لا حسب سهولة قياسها. معدل التحميل التقليدي على ساعات العمل المباشر يفترض أن كل المنتجات تستهلك الموارد بنفس النسبة — وهذا أول ما ينهار في الامتحان."
+   },
+   {
+    "t": "note",
+    "x": "في المراحل: الوحدات المكافئة (equivalent units) هي قلب الموضوع. الخسائر الطبيعية تُحمّل على الوحدات السليمة، وغير الطبيعية تُحمّل على الأرباح والخسائر — التمييز سؤال متكرر."
+   }
+  ],
+  "tree": [
+   {
+    "t": "أي نظام تكاليف؟",
+    "c": [
+     {
+      "t": "إنتاج متمايز/أوامر عملاء",
+      "c": [
+       {
+        "t": "تكلفة الأمر = مواد مباشرة + عمل مباشر + تحميل غير مباشر"
+       }
+      ]
+     },
+     {
+      "t": "إنتاج متجانس متصل",
+      "c": [
+       {
+        "t": "مرحلة واحدة: متوسط مرجّح أو FIFO"
+       },
+       {
+        "t": "عدة مراحل: حساب الوحدات المكافئة لكل مرحلة"
+       },
+       {
+        "t": "خسائر: طبيعية (تُحمّل) وغير طبيعية (تُستبعد)"
+       }
+      ]
+     },
+     {
+      "t": "تكاليف غير مباشرة متنوعة ومحرّكات متعددة",
+      "c": [
+       {
+        "t": "ABC: نشاط ← محرّك ← معدل ← تكلفة المنتج"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد وحدات التكلفة وموضوع التكلفة (أمر، مرحلة، منتج، عميل).",
+     "اجمع التكاليف المباشرة مباشرةً بلا تحميل.",
+     "للمراحل: احسب الوحدات المكافئة = الوحدات المكتملة + (وحدات تحت التشغيل × نسبة الإتمام)، لكل عنصر تكلفة على حدة.",
+     "احسب تكلفة الوحدة المكافئة = التكلفة ÷ الوحدات المكافئة، ثم قيّم الوحدات المكتملة وتحت التشغيل.",
+     "افصل الخسائر: الطبيعية تُوزّع على الوحدات السليمة (ترفع تكلفة الوحدة)، وغير الطبيعية تُثبت خسارة في الفترة.",
+     "في ABC: حدّد الأنشطة، اجمع تكاليف كل نشاط في مجمّع، اختر المحرّك المناسب، احسب معدل النشاط، ثم حمّل على المنتجات بحسب استهلاكها الفعلي.",
+     "قارن: هل يغيّر ABC ترتيب ربحية المنتجات؟ إن لم يغيّر شيئًا فقد لا يستحق تكلفته.",
+     "راجع: هل التحميل الناقص أو الزائد يُسوّى في تكلفة المبيعات أم يُوزّع؟ (سياسة ثابتة ومعلنة.)"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — أمر إنتاج. أمر بمواد مباشرة 40,000 وعمل مباشر 25,000، ومعدل تحميل 12 ريالًا لكل ساعة عمل مباشر، وساعات العمل المباشر 800 ساعة. التحميل = 800 × 12 = 9,600. تكلفة الأمر = 40,000 + 25,000 + 9,600 = 74,600."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — المراحل والوحدات المكافئة. بدأ في الشهر 10,000 وحدة، أُكمل 8,000، و2,000 تحت التشغيل بإتمام 50% للمواد و30% للتحويل. الوحدات المكافئة للمواد = 8,000 + 1,000 = 9,000، وللتحويل = 8,000 + 600 = 8,600. تكلفة المواد 180,000 → 20 للوحدة؛ التحويل 258,000 → 30 للوحدة. تكلفة الوحدة المكتملة 50 ريالًا، وتحت التشغيل 2,000 وحدة = 1,000×20 + 600×30 = 38,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — ABC. مصنع ينتج 10,000 وحدة من A (بسيطة) و1,000 من B (معقّدة). التحميل التقليدي على ساعات العمل: 400,000 على 20,000 ساعة = 20/ساعة. A تستهلك 18,000 ساعة → 360,000 (36 للوحدة)، وB تستهلك 2,000 ساعة → 40,000 (40 للوحدة). بـABC: أنشطة التجهيز 200,000 بمحرّك عدد مرات التجهيز (A 20 مرة، B 80 مرة) → B تتحمل 160,000 أي 160 للوحدة. الفرق يقلب ربحية B رأسًا على عقب."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "استخدام معدل تحميل واحد لكل المصنع مع منتجات مختلفة الاستهلاك.",
+     "احتساب الوحدات المكافئة بنسبة إتمام واحدة لكل عناصر التكلفة.",
+     "تحميل الخسارة غير الطبيعية على الوحدات السليمة بدل الأرباح والخسائر.",
+     "نسيان أن الخسارة الطبيعية ترفع تكلفة الوحدة السليمة.",
+     "في ABC: اختيار محرّك غير مرتبط فعليًا بالنشاط (مثل عدد الموظفين لتكلفة الصيانة).",
+     "إغفال تسوية التحميل الزائد/الناقص في نهاية الفترة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "The central problem of cost accounting: how to allocate overhead so that one product is not subsidised by another. Job costing suits distinct orders, process costing suits continuous homogeneous output, and ABC suits environments where activities, not volume, drive consumption."
+   },
+   {
+    "t": "p",
+    "x": "The governing principle is cause and effect: costs follow what consumes them, not what is easiest to measure. A single direct-labour-hour rate assumes every product consumes resources in the same proportion, and that assumption is exactly what fails in the exam."
+   },
+   {
+    "t": "note",
+    "x": "In process costing, equivalent units are the heart of the topic. Normal loss is absorbed by good units; abnormal loss goes to profit or loss. That distinction is a recurring exam question."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Which costing system?",
+    "c": [
+     {
+      "t": "Distinct jobs or customer orders",
+      "c": [
+       {
+        "t": "Job cost = direct material + direct labour + absorbed overhead"
+       }
+      ]
+     },
+     {
+      "t": "Continuous homogeneous output",
+      "c": [
+       {
+        "t": "Single process: weighted average or FIFO"
+       },
+       {
+        "t": "Multiple processes: equivalent units per process"
+       },
+       {
+        "t": "Losses: normal absorbed, abnormal written off"
+       }
+      ]
+     },
+     {
+      "t": "Diverse overhead with multiple drivers",
+      "c": [
+       {
+        "t": "ABC: activity, driver, rate, product cost"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Define the cost unit and cost object: job, process, product or customer.",
+     "Charge direct costs directly, with no absorption.",
+     "For processes, compute equivalent units as completed units plus work in progress times its degree of completion, separately for each cost element.",
+     "Divide cost by equivalent units, then value completed units and closing work in progress.",
+     "Separate losses: normal loss is spread over good units and raises unit cost; abnormal loss is expensed in the period.",
+     "In ABC: identify activities, pool their costs, choose a driver, compute the activity rate, then charge products by their actual consumption.",
+     "Compare: does ABC change the ranking of product profitability? If nothing changes, it may not be worth its cost.",
+     "Reconcile under- or over-absorption at period end under a consistent, disclosed policy."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — job costing. A job uses materials of 40,000 and direct labour of 25,000, with 800 direct labour hours absorbed at 12 per hour, giving 9,600. Total job cost 74,600."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — equivalent units. 10,000 units started, 8,000 completed, 2,000 in progress at 50% for materials and 30% for conversion. Equivalent units: materials 9,000, conversion 8,600. Materials cost 180,000 gives 20 per unit; conversion 258,000 gives 30 per unit. A completed unit costs 50, and closing work in progress is 1,000×20 + 600×30 = 38,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — ABC. A plant makes 10,000 units of simple A and 1,000 of complex B. Traditional absorption of 400,000 over 20,000 labour hours gives 20 per hour: A absorbs 360,000 (36 per unit), B absorbs 40,000 (40 per unit). Under ABC, set-up costs of 200,000 driven by set-ups (20 for A, 80 for B) charge B 160,000, or 160 per unit. The ranking of profitability reverses."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Using one plant-wide rate for products that consume resources differently.",
+     "Computing equivalent units with a single completion percentage for all cost elements.",
+     "Charging abnormal loss to good units instead of profit or loss.",
+     "Forgetting that normal loss increases the cost of good units.",
+     "In ABC, choosing a driver unrelated to the activity, such as headcount for maintenance cost.",
+     "Ignoring the under- or over-absorption adjustment at period end."
+    ]
+   }
+  ]
+ }
+}

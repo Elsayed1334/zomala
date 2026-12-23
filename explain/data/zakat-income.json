@@ -1,0 +1,210 @@
+{
+ "slug": "zakat-income",
+ "subj": "zakat",
+ "id": "ضريبة الدخل",
+ "ar_title": "ضريبة الدخل على الشركات: الوعاء والمصروفات والمعدلات",
+ "en_title": "Corporate income tax: the base, deductible expenses and rates",
+ "ar_sub": "ما يُخصم وما لا يُخصم، والمشاركة السعودية، وترحيل الخسائر",
+ "en_sub": "What is deductible, the Saudi share, and loss carry-forward",
+ "ar_full": "ضريبة الدخل على الشركات في المملكة (نظام ضريبة الدخل واللوائح)",
+ "en_full": "Corporate income tax in Saudi Arabia (Income Tax Law and regulations)",
+ "ar_desc": "شرح ضريبة الدخل لزمالة SOCPA: المكلفون، الوعاء الضريبي، شروط خصم المصروفات، الإهلاك الضريبي، ترحيل الخسائر، ومعدلات الضريبة والزكاة للشركات المختلطة، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "ضريبة الدخل في السعودية تُفرض على المكلف الذي يحقق دخلًا من مصدر داخل المملكة، والشخص الطبيعي السعودي يخضع للزكاة لا للضريبة، والشخص الاعتباري غير السعودي يخضع للضريبة. والشركات المملوكة لسعوديين وغير سعوديين تُحاسب على أساس التقسيم: نسبة الملكية السعودية للزكاة ونسبة غير السعودي للضريبة."
+   },
+   {
+    "t": "p",
+    "x": "الوعاء الضريبي ليس الربح المحاسبي: يُعدّل بإضافة ما لا يُخصم (مصروفات غير مرتبطة بالنشاط، غرامات، مخصصات معينة غير مقبولة) وخصم ما تأجّل (إهلاك ضريبي، خسائر مرحّلة). الفرق بين المحاسبي والضريبي هنا ليس «توقيتًا» فقط، بل سياسة تشريعية."
+   },
+   {
+    "t": "note",
+    "x": "مبدأ أساسي: المصروف يُخصم إذا كان مرتبطًا بالنشاط وضروريًا لتحقيقه، ومسجلًا بمستند صحيح. الغرامات والجزاءات لا تُخصم، والعمولات غير المبررة قد تُرفض."
+   }
+  ],
+  "tree": [
+   {
+    "t": "بناء الوعاء",
+    "c": [
+     {
+      "t": "الربح المحاسبي المعدّل",
+      "c": [
+       {
+        "t": "+ مصروفات غير مقبولة"
+       },
+       {
+        "t": "− إيرادات معفاة"
+       },
+       {
+        "t": "± فروق الإهلاك"
+       }
+      ]
+     },
+     {
+      "t": "− الخسائر المرحّلة (بحدود)"
+     },
+     {
+      "t": "= الوعاء الضريبي × المعدل = الضريبة"
+     }
+    ]
+   },
+   {
+    "t": "المعدلات",
+    "c": [
+     {
+      "t": "ضريبة الدخل على حصة غير السعودي: 20% (وقد ترتفع في أنشطة محددة)"
+     },
+     {
+      "t": "الزكاة على حصة السعودي: 2.5% من الوعاء الزكوي"
+     },
+     {
+      "t": "شركة مختلطة: تُقسّم النتيجة بنسبة الملكية"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد صفة المكلف: سعودي، غير سعودي، أم شركة مختلطة — الصفة تحدد الضريبة أم الزكاة.",
+     "ابدأ من الربح المحاسبي المعدل وفق المعايير، ثم أجرِ التعديلات الضريبية.",
+     "أضف المصروفات غير المقبولة: الغرامات، المصروفات الشخصية، ما لا يخدم النشاط.",
+     "استبعد الإيرادات غير الخاضعة أو المعفاة، وراعِ الدخل من مصادر خارج المملكة.",
+     "طبّق الإهلاك الضريبي وفق مجموعات الأصول والنسب المقررة، لا وفق العمر المحاسبي.",
+     "رحّل الخسائر الضريبية وفق الحدود النظامية، ولا تُخصم خسائر لا تخص النشاط.",
+     "قسّم النتيجة في الشركات المختلطة بين الزكاة والضريبة بنسبة الملكية.",
+     "أعد الإقرار في موعده، واحسب الغرامات عند التأخير أو التصحيح."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — تعديل الوعاء. ربح محاسبي 1,000,000. أضف: غرامة تأخير 30,000، مخصص غير مقبول 70,000. اخصم: إهلاك ضريبي 120,000 بدل محاسبي 100,000 (فرق 20,000 لصالح الخصم). الوعاء = 1,000,000 + 30,000 + 70,000 − 20,000 = 1,080,000. بمعدل 20% = 216,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — شركة مختلطة. رأس المال: شريك سعودي 60% وغير سعودي 40%. الربح المعدّل 2,000,000. حصة الزكاة = 1,200,000 كوعاء زكوي (مع تعديلاتها)، وحصة الضريبة = 800,000 × 20% = 160,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — ترحيل الخسائر. خسارة ضريبية 500,000 في سنة سابقة، وربح هذه السنة 300,000 → الوعاء صفر ويُرحّل 200,000. لو كان الربح 700,000 فالوعاء 200,000 والضريبة 40,000."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "خصم الغرامات والجزاءات.",
+     "استخدام الإهلاك المحاسبي بدل الضريبي في بناء الوعاء.",
+     "إغفال تقسيم النتيجة في الشركات المختلطة.",
+     "خصم مخصصات غير مقبولة نظامًا.",
+     "ترحيل خسائر بلا حدود أو من نشاط مختلف.",
+     "الخلط بين الزكاة والضريبة في تحديد الصفة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Income tax in Saudi Arabia applies to a taxpayer earning income from a source within the Kingdom. A Saudi natural person is subject to zakat rather than tax, while a non-Saudi legal person is subject to tax. Companies owned by Saudis and non-Saudis are split: the Saudi ownership share for zakat, the non-Saudi share for tax."
+   },
+   {
+    "t": "p",
+    "x": "The tax base is not accounting profit. Adjustments add non-deductible items and subtract deferred ones such as tax depreciation and carried-forward losses. The gap is not only timing; it reflects legislative policy."
+   },
+   {
+    "t": "note",
+    "x": "An expense is deductible where it is connected to the activity, necessary to earn the income, and supported by proper documentation. Fines and penalties are not deductible."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Building the base",
+    "c": [
+     {
+      "t": "Adjusted accounting profit",
+      "c": [
+       {
+        "t": "Add non-deductible expenses"
+       },
+       {
+        "t": "Subtract exempt income"
+       },
+       {
+        "t": "Adjust depreciation differences"
+       }
+      ]
+     },
+     {
+      "t": "Less carried-forward losses within the limits"
+     },
+     {
+      "t": "Base × rate = tax payable"
+     }
+    ]
+   },
+   {
+    "t": "Rates",
+    "c": [
+     {
+      "t": "Tax on the non-Saudi share: 20%, higher for certain activities"
+     },
+     {
+      "t": "Zakat on the Saudi share: 2.5% of the zakat base"
+     },
+     {
+      "t": "Mixed company: split the result by ownership"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Establish the taxpayer status: Saudi, non-Saudi or mixed, because status decides tax versus zakat.",
+     "Start from accounting profit and apply the statutory adjustments.",
+     "Add back non-deductible items such as fines, personal expenses and costs unrelated to the activity.",
+     "Exclude exempt income and account for foreign-source income.",
+     "Apply tax depreciation by asset class and statutory rate, not accounting life.",
+     "Carry forward tax losses within the statutory limits and only from the same activity.",
+     "For mixed companies, split the result between zakat and tax by ownership.",
+     "File on time and compute penalties for late filing or amendment."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — adjusting the base. Accounting profit 1,000,000. Add a late-payment fine of 30,000 and a disallowed provision of 70,000; deduct the 20,000 excess of tax depreciation (120,000) over accounting depreciation (100,000). Base 1,080,000, tax at 20% is 216,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — mixed company. Ownership 60% Saudi and 40% non-Saudi, adjusted profit 2,000,000. The Saudi share of 1,200,000 enters the zakat base, and the non-Saudi share of 800,000 is taxed at 20%, giving 160,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — losses. A prior-year tax loss of 500,000 against a profit of 300,000 leaves a nil base and 200,000 carried forward. With a profit of 700,000 the base is 200,000 and tax 40,000."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Deducting fines and penalties.",
+     "Using accounting rather than tax depreciation.",
+     "Ignoring the split in mixed companies.",
+     "Deducting provisions that are not allowed.",
+     "Carrying losses forward without limits or from a different activity.",
+     "Confusing zakat and tax status."
+    ]
+   }
+  ]
+ }
+}

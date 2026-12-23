@@ -1,0 +1,212 @@
+{
+ "slug": "zakat-wht",
+ "subj": "zakat",
+ "id": "WHT",
+ "ar_title": "ضريبة الاستقطاع والإجراءات الضريبية",
+ "en_title": "Withholding tax and tax procedures",
+ "ar_sub": "الدفعات الخاضعة والنسب، والإقرار والتقادم والغرامات",
+ "en_sub": "Payments in scope, the rates, and filing, limitation and penalties",
+ "ar_full": "ضريبة الاستقطاع والإجراءات الضريبية في المملكة",
+ "en_full": "Withholding tax and tax procedures in Saudi Arabia",
+ "ar_desc": "شرح ضريبة الاستقطاع لزمالة SOCPA: من يُلزم بالاستقطاع، الدفعات والنسب، التوريد العكسي، ثم الإقرار والتقادم والغرامات والاعتراض، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "ضريبة الاستقطاع ليست ضريبة إضافية على المكلف، بل آلية تحصيل مبكر لدخل غير مقيم من مصدر سعودي: يخصم الدافع نسبة من الدفعة ويورّدها للهيئة. المنطق: الدولة تحصّل من الدخل عند مصدره بدل مطاردة غير المقيم."
+   },
+   {
+    "t": "p",
+    "x": "وتختلف عن التوريد العكسي في القيمة المضافة: هناك المتلقي يحسب الضريبة ويخصمها في إقراره، وهنا الدافع يخصم من الدفعة ويورّدها. وقد يجتمعان في دفعة واحدة، وهذا من أكثر ما يُخطئ فيه الطالب."
+   },
+   {
+    "t": "note",
+    "x": "المعدلات تختلف بحسب نوع الدفعة (خدمات فنية/استشارية، إيجار، أرباح، فوائد، ودفعات أخرى) وتتراوح عادةً بين ٥٪ و٢٠٪. تُطبق على إجمالي الدفعة لا على الصافي."
+   }
+  ],
+  "tree": [
+   {
+    "t": "هل الدفعة خاضعة للاستقطاع؟",
+    "c": [
+     {
+      "t": "المستفيد غير مقيم",
+      "c": [
+       {
+        "t": "الدفعة من مصدر داخل المملكة",
+        "c": [
+         {
+          "t": "خدمات فنية/استشارية → نسبة أعلى"
+         },
+         {
+          "t": "إيجار أو دفعات أخرى → نسبة أقل"
+         },
+         {
+          "t": "تستحق عند الدفع أو الإسناد أيهما أسبق"
+         }
+        ]
+       },
+       {
+        "t": "دفعة من مصدر خارجي",
+        "c": [
+         {
+          "t": "لا استقطاع سعودي"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "المستفيد مقيم",
+      "c": [
+       {
+        "t": "لا استقطاع (يخضع لنظام آخر)"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد صفة المستفيد: مقيم أم غير مقيم — هذا أول ما يحدد التطبيق.",
+     "حدّد مصدر الدفعة: هل النشاط منجز داخل المملكة أم خارجها؟",
+     "صنّف الدفعة: خدمة فنية، استشارية، إيجار، فوائد، أرباح، أو غيرها.",
+     "طبّق النسبة المقررة على إجمالي الدفعة (لا على الصافي بعد أي خصم).",
+     "حدّد تاريخ الاستحقاق: الدفع أو الإسناد أيهما أسبق.",
+     "اخصم وورّد في الموعد الشهري المحدد، وأصدر شهادة استقطاع للمستفيد.",
+     "راعِ الاتفاقيات الضريبية الدولية: قد تخفض النسبة أو تعفي، بشرط استيفاء إجراءات الإثبات.",
+     "راقب التقادم والغرامات: تأخير التوريد، عدم تقديم الإقرار، وتصحيح الإقرار كلها لها غرامات محددة."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — خدمات استشارية. شركة سعودية دفعت 200,000 لشركة أجنبية مقابل استشارات إدارية. النسبة 15% (مثالًا) → استقطاع 30,000 وتورّد للهيئة، وتُدفع للشركة 170,000 مع شهادة استقطاع."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — إيجار. دفعت 120,000 إيجارًا لمؤجر غير مقيم مقابل معدات مستخدمة داخل المملكة. النسبة 5% → استقطاع 6,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — اجتماع الاستقطاع والتوريد العكسي. دفعة خدمات 100,000 لغير مقيم: تُستقطع 15,000 (استقطاع) وفي الوقت نفسه تُحسب 15,000 كضريبة قيمة مضافة بالتوريد العكسي تُخصم كمخرجات/مدخلات. الاثنان لا يُلغى أحدهما الآخر."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "احتساب الاستقطاع على صافي الدفعة بعد خصومات أخرى.",
+     "تجاهل الاستقطاع في الدفعات العينية أو المقاصة (دفع بمقابل خدمة لا نقدًا).",
+     "الخلط بين ضريبة الاستقطاع والتوريد العكسي للقيمة المضافة.",
+     "إغفال الاتفاقية الضريبية الدولية وتطبيق النسبة المحلية دائمًا.",
+     "الاستقطاع من مستفيد مقيم.",
+     "إهمال الغرامات والتقادم عند التصحيح المتأخر."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Withholding tax is not an extra tax on the payer; it is an early collection mechanism on a non-resident's income from a Saudi source. The logic is to collect where the income arises rather than pursue a non-resident."
+   },
+   {
+    "t": "p",
+    "x": "It differs from the VAT reverse charge: there the recipient accounts for and deducts the tax in its return; here the payer withholds from the payment and remits it. Both can apply to the same payment, which is a common exam trap."
+   },
+   {
+    "t": "note",
+    "x": "Rates vary with the type of payment, from roughly 5% to 20%, and apply to the gross payment, not the net."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Is the payment in scope?",
+    "c": [
+     {
+      "t": "Beneficiary is non-resident",
+      "c": [
+       {
+        "t": "Payment from a Saudi source",
+        "c": [
+         {
+          "t": "Technical or consultancy services: higher rate"
+         },
+         {
+          "t": "Rent or other payments: lower rate"
+         },
+         {
+          "t": "Due when paid or when booked, whichever is earlier"
+         }
+        ]
+       },
+       {
+        "t": "Payment from a foreign source",
+        "c": [
+         {
+          "t": "No Saudi withholding"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Beneficiary is resident",
+      "c": [
+       {
+        "t": "No withholding"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Establish the beneficiary's status: resident or non-resident, which decides application.",
+     "Determine the source: was the activity performed inside the Kingdom?",
+     "Classify the payment: technical, consultancy, rent, interest, dividends or other.",
+     "Apply the statutory rate to the gross amount, not to a net after other deductions.",
+     "Determine the due date as the earlier of payment or booking.",
+     "Withhold, remit by the monthly deadline and issue a withholding certificate.",
+     "Consider double tax treaties, which may reduce or exempt, subject to proof procedures.",
+     "Monitor limitation periods and penalties for late remittance, non-filing and amendment."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — consultancy. A Saudi company pays 200,000 to a foreign firm for management consultancy. At 15% the withholding is 30,000, remitted to the authority, with 170,000 paid and a certificate issued."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — rent. Rent of 120,000 paid to a non-resident lessor for equipment used in the Kingdom. At 5% the withholding is 6,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — both regimes. A services payment of 100,000 to a non-resident carries 15,000 of withholding and, separately, 15,000 of VAT under the reverse charge. Neither replaces the other."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Computing withholding on the net rather than the gross payment.",
+     "Ignoring withholding on payments in kind or by set-off.",
+     "Confusing withholding tax with the VAT reverse charge.",
+     "Ignoring treaty relief and always applying the domestic rate.",
+     "Withholding on a resident beneficiary.",
+     "Overlooking penalties and limitation periods on late correction."
+    ]
+   }
+  ]
+ }
+}

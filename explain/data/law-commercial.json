@@ -1,0 +1,220 @@
+{
+ "slug": "law-commercial",
+ "subj": "law",
+ "id": "النظام التجاري",
+ "ar_title": "النظام التجاري والأوراق التجارية والإفلاس",
+ "en_title": "Commercial law, negotiable instruments and insolvency",
+ "ar_sub": "التاجر والسجل التجاري، الشيك والكمبيالة، وإجراءات التصفية",
+ "en_sub": "The trader and commercial register, cheques and bills, and insolvency procedures",
+ "ar_full": "النظام التجاري والأوراق التجارية ونظام الإفلاس",
+ "en_full": "Commercial law, negotiable instruments and the bankruptcy law",
+ "ar_desc": "شرح الأنظمة التجارية لزمالة SOCPA: صفة التاجر والالتزامات المهنية، الأوراق التجارية (الشيك والكمبيالة) وخصائصها، وأنظمة الإفلاس (التسوية الوقائية، إعادة التنظيم، التصفية)، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "النظام التجاري ينظّم من يمارس التجارة كيفًا وواقعًا، لا من يسمي نفسه تاجرًا. ولذلك تُبنى الأحكام على «الاحتراف» و«الاعتياد»، وتترتب عليها التزامات: القيد في السجل التجاري، الدفاتر التجارية، والامتناع عن المنافسة غير المشروعة."
+   },
+   {
+    "t": "p",
+    "x": "والأوراق التجارية أدوات وفاء لا مجرد أوراق إثبات: الشيك أداة دفع (وفاء فوري)، والكمبيالة أداة ائتمان (وفاء مؤجل). وخصيصتها الحاكمة: التجريد — أي أن الحق فيها يستقل عن العلاقة الأصلية التي أنشأتها."
+   },
+   {
+    "t": "note",
+    "x": "نظام الإفلاس ليس عقوبة، بل إطار لحفظ القيمة: التسوية الوقائية (قبل التعثر)، إعادة التنظيم المالي (إعادة هيكلة)، والتصفية (تصفية الأصول وتوزيعها)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "أي موضوع؟",
+    "c": [
+     {
+      "t": "صفة التاجر",
+      "c": [
+       {
+        "t": "احتراف الأعمال التجارية"
+       },
+       {
+        "t": "التزامات: سجل، دفاتر، قوائم"
+       }
+      ]
+     },
+     {
+      "t": "الأوراق التجارية",
+      "c": [
+       {
+        "t": "الشيك: أداة وفاء، يُدفع عند الاطلاع"
+       },
+       {
+        "t": "الكمبيالة: أداة ائتمان، لها أجل"
+       },
+       {
+        "t": "خصائص: التجريد، التداول بالتظهير، الضمانات"
+       }
+      ]
+     },
+     {
+      "t": "الإفلاس",
+      "c": [
+       {
+        "t": "تسوية وقائية (تفاوض قبل التعثر)"
+       },
+       {
+        "t": "إعادة تنظيم مالي"
+       },
+       {
+        "t": "تصفية وتوزيع"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد صفة التاجر: احتراف العمل التجاري مع الاستقلال والنية.",
+     "راجع الالتزامات: القيد في السجل التجاري، مسك الدفاتر، إعداد القوائم، والامتثال.",
+     "في الأوراق التجارية: تحقق من الشكل (بيانات إلزامية)، ومن الأهلية، ومن صحة التوقيع.",
+     "تتبّع التداول: التظهير الناقل للملكية، والتظهير التوكيلي، والضمان الاحتياطي.",
+     "حدّد المسؤولية: الساحب، المسحوب عليه، المظهرون — والدفوع المقبولة ضد الحامل حسن النية.",
+     "في التعثر: قيّم الخيار بين التسوية الوقائية وإعادة التنظيم والتصفية بحسب جدوى النشاط.",
+     "راعِ ترتيب الدائنين وأولوية الديون المحفوظة أو المضمونة في التصفية.",
+     "وثّق الآثار المحاسبية: الاعتراف بالالتزامات والديون المشكوك فيها عند التعثر."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — صفة التاجر. شخص يبيع عبر متجر إلكتروني بصفة مستمرة لتحقيق ربح → تاجر، ويلتزم بالقيد في السجل التجاري، بينما بيع سيارة شخصية مرة واحدة لا يجعل صاحبه تاجرًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — شيك بلا رصيد. شيك محرر بلا رصيد كافٍ: لا يُوقف تنفيذه بالخصم، ويُعطي الحامل حق الرجوع على الساحب والمظهرين، وتُطبق الجزاءات النظامية على الساحب."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — تعثر شركة. شركة لا تستطيع الوفاء بالتزاماتها لكن نشاطها قابل للاستمرار: إعادة التنظيم المالي أولى من التصفية، لأن التصفية قد تعطي دائنيها أقل من الاستمرار."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "اعتبار الصفة التجارية قائمة بمجرد الإعلان أو الاسم.",
+     "الخلط بين الشيك (أداة وفاء) والكمبيالة (أداة ائتمان).",
+     "إهمال الشروط الشكلية للأوراق التجارية.",
+     "افتراض أن الدفع بالشيك يُعد وفاءً بمجرد التسليم (الوفاء يتحقق بالتحصيل عادةً).",
+     "الخلط بين التسوية الوقائية والتصفية.",
+     "إغفال ترتيب الدائنين وأولوية الديون المضمونة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Commercial law regulates who practises commerce in substance, not who calls themselves a trader. The tests are professionalism and habit, and they bring obligations: commercial registration, books and records, and abstention from unfair competition."
+   },
+   {
+    "t": "p",
+    "x": "Negotiable instruments are instruments of payment, not merely evidence: a cheque is a means of payment, a bill of exchange is a means of credit. Their governing feature is abstraction, where the right on the instrument stands apart from the underlying transaction."
+   },
+   {
+    "t": "note",
+    "x": "Insolvency law is not a punishment but a framework for preserving value: preventive settlement before distress, financial reorganisation, and liquidation."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Which topic?",
+    "c": [
+     {
+      "t": "Trader status",
+      "c": [
+       {
+        "t": "Professional conduct of commercial acts"
+       },
+       {
+        "t": "Obligations: registration, books, statements"
+       }
+      ]
+     },
+     {
+      "t": "Negotiable instruments",
+      "c": [
+       {
+        "t": "Cheque: payment instrument, payable on demand"
+       },
+       {
+        "t": "Bill of exchange: credit instrument with a term"
+       },
+       {
+        "t": "Features: abstraction, transfer by endorsement, guarantees"
+       }
+      ]
+     },
+     {
+      "t": "Insolvency",
+      "c": [
+       {
+        "t": "Preventive settlement"
+       },
+       {
+        "t": "Financial reorganisation"
+       },
+       {
+        "t": "Liquidation and distribution"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Determine trader status: professional, independent and intentional commercial activity.",
+     "Review the obligations: registration, books, financial statements and compliance.",
+     "For instruments, check form (mandatory particulars), capacity and valid signature.",
+     "Trace transfer: endorsement passing title, endorsement for collection, and endorsement as guarantee.",
+     "Identify liability: drawer, drawee and endorsers, and the defences available against a holder in due course.",
+     "On distress, weigh preventive settlement, reorganisation and liquidation on the viability of the business.",
+     "Observe the ranking of creditors and the priority of secured claims in liquidation.",
+     "Document accounting consequences: recognition of liabilities and doubtful debts on distress."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — trader status. Someone regularly selling through an online store to make profit is a trader and must register, while a one-off private car sale does not make the seller a trader."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — bounced cheque. A cheque drawn without sufficient funds does not stop enforcement; the holder has recourse against the drawer and endorsers, and statutory penalties apply to the drawer."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — distressed company. A company unable to meet obligations but with a viable business is better reorganised than liquidated, since liquidation may return less to creditors than continued operation."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Treating trader status as created by a name or an announcement.",
+     "Confusing a cheque with a bill of exchange.",
+     "Ignoring the formal requirements of negotiable instruments.",
+     "Assuming delivery of a cheque is settlement; collection is normally required.",
+     "Confusing preventive settlement with liquidation.",
+     "Overlooking creditor ranking and secured priority."
+    ]
+   }
+  ]
+ }
+}

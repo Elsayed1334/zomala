@@ -1,0 +1,220 @@
+{
+ "slug": "zakat-individuals",
+ "subj": "zakat",
+ "id": "الزكاة",
+ "ar_title": "زكاة الأفراد والأسهم وعروض التجارة",
+ "en_title": "Zakat for individuals, shares and trading assets",
+ "ar_sub": "الحول والنصاب، والأصول الزكوية، وزكاة الأسهم والعقار",
+ "en_sub": "The lunar year, the threshold, zakatable assets, and shares and property",
+ "ar_full": "زكاة الأفراد والأسهم وعروض التجارة",
+ "en_full": "Zakat on individuals, shares and trading assets",
+ "ar_desc": "شرح زكاة الأفراد لزمالة SOCPA: شروط الوجوب، النصاب والحول، الأموال الزكوية، خصم الالتزامات، وزكاة الأسهم والعقار المعد للتجارة، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الزكاة حق مالي في أموال مخصوصة بشروط مخصوصة: ملك تام، ونماء، وبلوغ النصاب، وحولان الحول (في غير الزروع والثمار والمعادن). وهي في الأساس عبادة، لكن حسابها يخضع لقواعد قابلة للتطبيق المحاسبي — ولهذا تُختبر في الزمالة."
+   },
+   {
+    "t": "p",
+    "x": "الأهم عمليًا: ما يدخل الوعاء الزكوي وما لا يدخل. النقد والذهب والفضة وعروض التجارة تدخل، والأصول الثابتة المستخدمة في النشاط لا تدخل (سيارة المصنع، آلاته)، والمال المعد للاستعمال الشخصي لا يدخل. والالتزامات قصيرة الأجل تُخصم عادةً، والطويلة الأجل تُخصم أقساطها المستحقة."
+   },
+   {
+    "t": "note",
+    "x": "النصاب: ما يعادل ٨٥ جرامًا من الذهب أو ٥٩٥ جرامًا من الفضة، والمعدل ٢.٥٪ (ربع العشر) بعد الحول."
+   }
+  ],
+  "tree": [
+   {
+    "t": "هل المال زكوي؟",
+    "c": [
+     {
+      "t": "نعم",
+      "c": [
+       {
+        "t": "نقد وأرصدة بنكية"
+       },
+       {
+        "t": "ذهب وفضة"
+       },
+       {
+        "t": "عروض تجارة بقيمتها السوقية"
+       },
+       {
+        "t": "أسهم (بحسب نية التملك)"
+       }
+      ]
+     },
+     {
+      "t": "لا",
+      "c": [
+       {
+        "t": "أصول ثابتة مستخدمة في النشاط"
+       },
+       {
+        "t": "مال معد للاستعمال الشخصي"
+       },
+       {
+        "t": "عقار للسكن أو الاستخدام"
+       }
+      ]
+     },
+     {
+      "t": "الوعاء",
+      "c": [
+       {
+        "t": "(الأصول الزكوية − الالتزامات قصيرة الأجل) × 2.5%"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد تاريخ الحول (يوم وجوب الزكاة) وثبّت الأرصدة عنده.",
+     "احسب النقد والأرصدة البنكية (بما فيها الحسابات الجارية والاستثمارية).",
+     "قيّم عروض التجارة بسعرها السوقي في تاريخ الحول لا بتكلفتها.",
+     "أضف الأسهم: أسهم التجارة بقيمتها السوقية، وأسهم الاستثمار بنسبة الأصول الزكوية للشركة.",
+     "أضف الذهب والفضة (بما فيها الذهب المعد للتجارة، وذهب الزينة على الخلاف).",
+     "اخصم الالتزامات قصيرة الأجل المستحقة، والأقساط المستحقة من الطويلة.",
+     "تحقق من بلوغ النصاب بعد الخصم، ثم طبّق ٢.٥٪.",
+     "أفصح عن الأساس المستخدم لكل بند (سوقي/دفترى) وعن تاريخ التقييم."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — فرد. نقد 200,000، أسهم تجارية 100,000، ذهب للادخار 30,000 (قيمته السوقية)، التزامات قصيرة الأجل 60,000. الوعاء = 200,000 + 100,000 + 30,000 − 60,000 = 270,000. الزكاة = 6,750 ريالًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — أسهم استثمار. شخص يملك أسهمًا بقيمة سوقية 500,000 في شركة تُقدّر أصولها الزكوية بنسبة 40% من قيمتها. الوعاء الزكوي للأسهم = 500,000 × 40% = 200,000، والزكاة 5,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — عقار. شخص يملك عقارًا للسكن (لا زكاة على قيمته)، وآخر معروضًا للبيع (زكاة على قيمته السوقية)، ومزرعة مؤجرة (زكاة على إيرادها لا على أصلها)."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تقييم عروض التجارة بالتكلفة بدل القيمة السوقية.",
+     "إدخال الأصول الثابتة المستخدمة في النشاط في الوعاء.",
+     "خصم كل الالتزامات طويلة الأجل بدل الأقساط المستحقة.",
+     "الخلط بين أسهم التجارة وأسهم الاستثمار في طريقة التقييم.",
+     "نسيان أن الحول شرط في غير الزروع والثمار.",
+     "إغفال تاريخ التقييم وأساسه في الإفصاح."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Zakat is a financial right over specific wealth under specific conditions: complete ownership, growth, reaching the threshold, and the passing of a lunar year except for crops, fruits and minerals. It is fundamentally an act of worship, yet its computation follows rules that translate into accounting treatment, which is why it is examined."
+   },
+   {
+    "t": "p",
+    "x": "Practically, what matters is what enters the zakat base. Cash, gold, silver and trading assets do; fixed assets used in the business do not, and personal-use property does not. Short-term liabilities are usually deducted, while long-term debt is deducted only to the extent of instalments due."
+   },
+   {
+    "t": "note",
+    "x": "The threshold equals 85 grams of gold or 595 grams of silver, and the rate is 2.5% after the lunar year."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Is the asset zakatable?",
+    "c": [
+     {
+      "t": "Yes",
+      "c": [
+       {
+        "t": "Cash and bank balances"
+       },
+       {
+        "t": "Gold and silver"
+       },
+       {
+        "t": "Trading assets at market value"
+       },
+       {
+        "t": "Shares depending on holding intention"
+       }
+      ]
+     },
+     {
+      "t": "No",
+      "c": [
+       {
+        "t": "Fixed assets used in the business"
+       },
+       {
+        "t": "Personal-use property"
+       },
+       {
+        "t": "Property held for residence or use"
+       }
+      ]
+     },
+     {
+      "t": "The base",
+      "c": [
+       {
+        "t": "(Zakatable assets − short-term liabilities) × 2.5%"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Fix the zakat year-end and the balances at that date.",
+     "Compute cash and bank balances, including current and investment accounts.",
+     "Value trading assets at market price at the year-end, not at cost.",
+     "Add shares: trading shares at market value, investment shares at the company's zakatable asset ratio.",
+     "Add gold and silver, including gold held for trade.",
+     "Deduct short-term liabilities due and the instalments due from long-term debt.",
+     "Confirm the threshold is reached after deductions, then apply 2.5%.",
+     "Disclose the basis used for each item and the valuation date."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — an individual. Cash 200,000, trading shares 100,000, gold held as savings 30,000 at market value, short-term liabilities 60,000. Base 270,000, zakat 6,750."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — investment shares. Shares with market value 500,000 in a company whose zakatable assets are 40% of value. Zakatable base 200,000 and zakat 5,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — property. A residence is not zakatable on value, a property held for sale is zakatable at market value, and a rented farm is zakatable on its income rather than its capital."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Valuing trading assets at cost instead of market value.",
+     "Including fixed assets used in the business.",
+     "Deducting all long-term debt rather than instalments due.",
+     "Confusing trading shares with investment shares.",
+     "Forgetting that the lunar year does not apply to crops and fruits.",
+     "Omitting the valuation date and basis from disclosure."
+    ]
+   }
+  ]
+ }
+}

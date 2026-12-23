@@ -1,0 +1,254 @@
+{
+ "slug": "bus-econ",
+ "subj": "bus",
+ "id": "الاقتصاد",
+ "ar_title": "الاقتصاد وحوكمة الشركات: ما يحتاجه المحاسب",
+ "en_title": "Economics and corporate governance for the accountant",
+ "ar_sub": "العرض والطلب، السياسة النقدية والمالية، ومبادئ الحوكمة",
+ "en_sub": "Supply and demand, monetary and fiscal policy, and governance principles",
+ "ar_full": "بيئة الأعمال: الاقتصاد وحوكمة الشركات",
+ "en_full": "Business environment: economics and corporate governance",
+ "ar_desc": "شرح بيئة الأعمال لزمالة SOCPA: الطلب والعرض والمرونة، هياكل السوق، التضخم والسياسة النقدية والمالية، ثم مبادئ حوكمة الشركات ومجالس الإدارة والرقابة، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "المحاسب لا يضع السياسة الاقتصادية، لكنه يعيش نتائجها: التضخم يرفع التكاليف ويغيّر أسعار الخصم، وأسعار الفائدة تحدد تكلفة التمويل، والسياسة المالية تغيّر الطلب على منتجه. وفهم هذه الروابط يفسّر أرقامًا تبدو غير منطقية في القوائم."
+   },
+   {
+    "t": "p",
+    "x": "وحوكمة الشركات هي نظام توزيع السلطة والمساءلة: من يقرر، ومن يراقب، وكيف يُحمى صاحب رأس المال من تعارض المصالح. جوهرها ليس الشكليات، بل الفصل بين الإدارة والرقابة، والشفافية، والمساءلة."
+   },
+   {
+    "t": "note",
+    "x": "مفاهيم تُختبر كثيرًا: المرونة السعرية (هل يزيد الإيراد عند خفض السعر؟)، التكلفة الحدية، والفرق بين السياسة المالية (الإنفاق والضرائب) والسياسة النقدية (الفائدة وعرض النقود)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "الاقتصاد",
+    "c": [
+     {
+      "t": "الطلب والعرض",
+      "c": [
+       {
+        "t": "توازن السوق"
+       },
+       {
+        "t": "المرونة وأثرها على الإيراد"
+       }
+      ]
+     },
+     {
+      "t": "هياكل السوق",
+      "c": [
+       {
+        "t": "منافسة كاملة"
+       },
+       {
+        "t": "احتكار"
+       },
+       {
+        "t": "منافسة احتكارية"
+       }
+      ]
+     },
+     {
+      "t": "السياسات",
+      "c": [
+       {
+        "t": "مالية: إنفاق وضرائب"
+       },
+       {
+        "t": "نقدية: فائدة وعرض نقود"
+       },
+       {
+        "t": "التضخم وأثره المحاسبي"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "الحوكمة",
+    "c": [
+     {
+      "t": "مجلس الإدارة: المسؤولية والاستقلال"
+     },
+     {
+      "t": "لجان: المراجعة، الترشيحات، المكافآت"
+     },
+     {
+      "t": "المراجع الخارجي والداخلي"
+     },
+     {
+      "t": "الإفصاح والشفافية"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "افهم السوق: من يحدد السعر؟ وما درجة المنافسة؟",
+     "قيّم مرونة الطلب قبل أي قرار سعري: هل خفض السعر يزيد الإيراد أم يخفضه؟",
+     "اربط التكلفة الحدية بقرار الإنتاج: أنتج ما دامت الإيرادات الحدية تغطي التكاليف الحدية.",
+     "افهم أثر السياسة النقدية: رفع الفائدة يرفع تكلفة التمويل ويخفض القيمة الحالية للتدفقات.",
+     "افهم أثر التضخم: إعادة تقييم المخزون والأصول، وأثر ذلك على الربح والضريبة.",
+     "في الحوكمة: تحقق من استقلال الأعضاء، ومن وجود لجنة مراجعة فاعلة، ومن الإفصاح الكافي.",
+     "قيّم تعارض المصالح: معاملات الأطراف ذات العلاقة، ومكافآت الإدارة، وقروض المسؤولين.",
+     "اربط كل ذلك بالإفصاح في القوائم: هل يعكس المخاطر التي يتعرض لها النشاط؟"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — مرونة الطلب. منتج سعره 100 وكميته 1,000 (إيراد 100,000). خفض السعر 10% زاد الكمية 15% (1,150 × 90 = 103,500) → الإيراد زاد، لأن الطلب مرن. لو زادت الكمية 5% فقط (1,050 × 90 = 94,500) → الإيراد نقص، فالطلب غير مرن."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — أثر الفائدة. مشروع تدفقاته 500,000 سنويًا لخمس سنوات. بخصم 8% القيمة الحالية ≈ 1,996,000، وبخصم 12% ≈ 1,802,000. ارتفاع الفائدة 4 نقاط خفض القيمة ~10% — قرار الاستثمار قد يتغيّر."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — حوكمة. شركة مجلسها من خمسة أعضاء، ثلاثة منهم من الإدارة التنفيذية ولا توجد لجنة مراجعة. ضعف الاستقلال يرفع خطر تحريف القوائم، ويستوجب من المراجع تقييمًا أعلى لمخاطر الإدارة والتقديرات."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الخلط بين السياسة المالية والنقدية.",
+     "افتراض أن خفض السعر يزيد الإيراد دائمًا (إغفال المرونة).",
+     "إغفال أثر التضخم على المقارنة بين سنوات مالية مختلفة.",
+     "الخلط بين الحوكمة والامتثال الشكلي.",
+     "تجاهل تعارض المصالح في معاملات الأطراف ذات العلاقة.",
+     "اعتبار استقلال مجلس الإدارة تفصيلًا شكليًا بلا أثر على مخاطر المراجعة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "The accountant does not set economic policy, but lives its consequences: inflation raises costs and changes discount rates, interest rates set financing cost, and fiscal policy shifts demand. Understanding these links explains numbers that otherwise look odd in the statements."
+   },
+   {
+    "t": "p",
+    "x": "Corporate governance is the system that allocates power and accountability: who decides, who monitors, and how capital providers are protected from conflicts of interest. Its substance is the separation of management from oversight, transparency and accountability."
+   },
+   {
+    "t": "note",
+    "x": "Frequently examined: price elasticity (does revenue rise when price falls?), marginal cost, and the distinction between fiscal policy (spending and taxes) and monetary policy (interest and money supply)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Economics",
+    "c": [
+     {
+      "t": "Supply and demand",
+      "c": [
+       {
+        "t": "Market equilibrium"
+       },
+       {
+        "t": "Elasticity and its effect on revenue"
+       }
+      ]
+     },
+     {
+      "t": "Market structures",
+      "c": [
+       {
+        "t": "Perfect competition"
+       },
+       {
+        "t": "Monopoly"
+       },
+       {
+        "t": "Monopolistic competition"
+       }
+      ]
+     },
+     {
+      "t": "Policy",
+      "c": [
+       {
+        "t": "Fiscal: spending and taxes"
+       },
+       {
+        "t": "Monetary: interest and money supply"
+       },
+       {
+        "t": "Inflation and accounting effects"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Governance",
+    "c": [
+     {
+      "t": "Board: responsibility and independence"
+     },
+     {
+      "t": "Committees: audit, nomination, remuneration"
+     },
+     {
+      "t": "External and internal audit"
+     },
+     {
+      "t": "Disclosure and transparency"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Understand the market: who sets the price, and how competitive is it?",
+     "Assess elasticity before any pricing decision: does a price cut raise or lower revenue?",
+     "Link marginal cost to output: produce while marginal revenue covers marginal cost.",
+     "Understand monetary policy: higher rates raise financing cost and lower the present value of cash flows.",
+     "Understand inflation: restate inventory and assets, and see the effect on profit and tax.",
+     "In governance, check member independence, an effective audit committee, and adequate disclosure.",
+     "Assess conflicts of interest: related party transactions, executive pay and loans to officers.",
+     "Tie it back to disclosure: do the statements reflect the risks the business actually runs?"
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — elasticity. A product priced at 100 selling 1,000 units yields 100,000. A 10% price cut raises volume 15% to 1,150 units at 90, giving 103,500, so demand is elastic. Had volume risen only 5%, revenue would fall to 94,500 and demand is inelastic."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — interest effect. A project with cash flows of 500,000 for five years is worth about 1,996,000 at 8% and 1,802,000 at 12%. A four-point rise cuts value by roughly 10% and may reverse the investment decision."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — governance. A five-member board with three executives and no audit committee weakens independence, raises the risk of material misstatement, and requires a higher assessment of management and estimate risk by the auditor."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Confusing fiscal and monetary policy.",
+     "Assuming a price cut always raises revenue, ignoring elasticity.",
+     "Ignoring inflation when comparing periods.",
+     "Treating governance as form-filling compliance.",
+     "Overlooking related party conflicts.",
+     "Treating board independence as cosmetic rather than affecting audit risk."
+    ]
+   }
+  ]
+ }
+}

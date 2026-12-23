@@ -1,0 +1,208 @@
+{
+ "slug": "law-labor",
+ "subj": "law",
+ "id": "نظام العمل",
+ "ar_title": "نظام العمل: العقد والمكافأة ونهاية الخدمة",
+ "en_title": "Labour law: the contract, remuneration and end-of-service",
+ "ar_sub": "فترة التجربة، ساعات العمل، الإجازة، ومكافأة نهاية الخدمة",
+ "en_sub": "Probation, working hours, leave, and the end-of-service award",
+ "ar_full": "نظام العمل السعودي (العقد، الحقوق، ونهاية الخدمة)",
+ "en_full": "Saudi labour law (contract, entitlements and end of service)",
+ "ar_desc": "شرح نظام العمل لزمالة SOCPA: أنواع العقود، فترة التجربة، الأجر وساعات العمل، الإجازات، إنهاء العقد والمكافأة، والمخالفات، بأمثلة حسابية وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "نظام العمل يوازن بين سلطة صاحب العمل في الإدارة وحماية العامل. لذلك كثير من أحكامه آمرة: لا يصح الاتفاق على أقل منها، وما يخالفها باطل ولو رضي العامل. هذا المبدأ هو مفتاح أسئلة كثيرة: هل الشرط صحيح؟ الجواب يبدأ من «هل النظام يسمح به؟»."
+   },
+   {
+    "t": "p",
+    "x": "والعقد ليس ورقة واحدة: قد يكون محدد المدة أو غير محدد، مكتوبًا أو شفهيًا، والكتابة وسيلة إثبات لا شرط انعقاد. وفترة التجربة محددة النظام بها، ولا تُكرر مع نفس صاحب العمل."
+   },
+   {
+    "t": "note",
+    "x": "مكافأة نهاية الخدمة تُحسب على الأجر الأخير: نصف شهر لكل سنة في السنوات الخمس الأولى، وشهر لكل سنة بعدها — مع أثر الاستقالة (استحقاق جزئي بحسب مدة الخدمة)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "إنهاء العلاقة",
+    "c": [
+     {
+      "t": "بإرادة صاحب العمل لسبب مشروع",
+      "c": [
+       {
+        "t": "مكافأة كاملة إذا لم يكن التأديب سببًا نظاميًا"
+       }
+      ]
+     },
+     {
+      "t": "باستقالة العامل",
+      "c": [
+       {
+        "t": "أقل من سنتين: لا مكافأة"
+       },
+       {
+        "t": "٢–٥ سنوات: ثلث المكافأة"
+       },
+       {
+        "t": "٥–١٠: ثلثان"
+       },
+       {
+        "t": "أكثر من ١٠: كاملة"
+       }
+      ]
+     },
+     {
+      "t": "بانتهاء المدة في عقد محدد",
+      "c": [
+       {
+        "t": "مكافأة كاملة"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد نوع العقد ومدة التجربة (لا تتجاوز الحد النظامي، ولا تُكرر).",
+     "تحقق من عناصر الأجر: الأساسي والبدلات المستمرة تدخل في حساب المكافأة عادةً.",
+     "احسب ساعات العمل الإضافية وفق النظام (بأجر إضافي محدد).",
+     "طبّق الإجازات: السنوية، المرضية، والوضع والأمومة بحسب النظام.",
+     "عند الإنهاء: تحقق من السبب والمشروعية وإجراءات التحقيق والتأديب.",
+     "احسب مكافأة نهاية الخدمة على الأجر الأخير ووفق مدة الخدمة وسبب الإنهاء.",
+     "أضف المستحقات الأخرى: رصيد الإجازات، بدل الإشعار، والتعويض إن وُجد.",
+     "وثّق: العقد، السجلات، وإشعار الإنهاء — الإثبات في المنازعات العمالية على المكتوب."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — مكافأة. عامل خدم 8 سنوات بأجر أخير 6,000. الخمس الأولى: 5 × 3,000 = 15,000. الثلاث التالية: 3 × 6,000 = 18,000. الإجمالي 33,000. لو استقال بعد 8 سنوات: يستحق ثلثي المكافأة = 22,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — استقالة مبكرة. خدمة سنة و٨ أشهر (أقل من سنتين): لا مكافأة نهاية خدمة عند الاستقالة، مع استحقاق رصيد الإجازات."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — إنهاء تعسفي. إنهاء بلا سبب مشروع بعد 6 سنوات: مكافأة كاملة + تعويض عن الضرر، وقد يشمل أجر مدة الإشعار."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "احتساب المكافأة على الأجر الأساسي فقط مع وجود بدلات مستمرة.",
+     "إغفال أثر الاستقالة على نسبة المكافأة.",
+     "تجاوز مدة التجربة النظامية أو تكرارها.",
+     "افتراض أن أي اتفاق يخالف النظام صحيح لأن العامل وقّع.",
+     "نسيان رصيد الإجازات وبدل الإشعار في المستحقات.",
+     "إهمال الإجراءات الشكلية في الإنهاء التأديبي."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Labour law balances the employer's right to manage with the worker's protection. Many of its rules are mandatory: an agreement for less is void even if the worker accepts it. That principle answers many exam questions, which start with whether the law permits the term."
+   },
+   {
+    "t": "p",
+    "x": "A contract is not a single form: it may be fixed or indefinite, written or oral, and writing is evidence rather than a condition of formation. Probation is limited by statute and cannot be repeated with the same employer."
+   },
+   {
+    "t": "note",
+    "x": "The end-of-service award is computed on the last wage: half a month per year for the first five years and one month per year thereafter, with resignation reducing entitlement by length of service."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Termination",
+    "c": [
+     {
+      "t": "By the employer for a lawful reason",
+      "c": [
+       {
+        "t": "Full award where the cause is not a statutory disciplinary ground"
+       }
+      ]
+     },
+     {
+      "t": "Resignation",
+      "c": [
+       {
+        "t": "Under two years: no award"
+       },
+       {
+        "t": "Two to five years: one third"
+       },
+       {
+        "t": "Five to ten: two thirds"
+       },
+       {
+        "t": "Over ten: full award"
+       }
+      ]
+     },
+     {
+      "t": "Expiry of a fixed-term contract",
+      "c": [
+       {
+        "t": "Full award"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Determine the contract type and the probation period, which may not exceed the statutory limit or be repeated.",
+     "Identify wage components; basic wage and continuous allowances usually enter the award calculation.",
+     "Compute overtime under the statutory premium.",
+     "Apply leave entitlements: annual, sick, maternity and related leave.",
+     "On termination, verify the reason, lawfulness and disciplinary procedure.",
+     "Compute the award on the last wage, by service length and termination cause.",
+     "Add other entitlements: accrued leave, notice pay and compensation where due.",
+     "Document the contract, records and notice, since labour disputes turn on written evidence."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — award. Eight years of service at a final wage of 6,000. First five years: 5 × 3,000 = 15,000; next three: 3 × 6,000 = 18,000; total 33,000. On resignation after eight years the entitlement is two thirds, or 22,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — early resignation. One year and eight months of service, under two years, gives no end-of-service award on resignation, though accrued leave is still payable."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — unfair dismissal. Termination without a lawful cause after six years gives the full award plus compensation for harm, and possibly notice pay."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Computing the award on basic wage only where continuous allowances exist.",
+     "Ignoring the resignation reduction.",
+     "Exceeding or repeating the statutory probation period.",
+     "Assuming any agreed term is valid because the worker signed.",
+     "Forgetting accrued leave and notice pay.",
+     "Skipping procedural steps in disciplinary termination."
+    ]
+   }
+  ]
+ }
+}

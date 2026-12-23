@@ -1,0 +1,226 @@
+{
+ "slug": "fin-ppe",
+ "subj": "fin",
+ "id": "IAS 16 / 38 / 40",
+ "ar_title": "الأصول الثابتة وغير الملموسة والعقارية: الاعتراف والقياس والإهلاك",
+ "en_title": "Property, plant, equipment, intangibles and investment property",
+ "ar_sub": "نموذج التكلفة مقابل إعادة التقييم، مكونات التكلفة، والإهلاك بالأجزاء",
+ "en_sub": "Cost versus revaluation model, cost components, and component depreciation",
+ "ar_full": "الأصول الثابتة وغير الملموسة والعقارية (IAS 16 وIAS 38 وIAS 40)",
+ "en_full": "Property, plant and equipment, intangibles and investment property (IAS 16, IAS 38, IAS 40)",
+ "ar_desc": "شرح IAS 16 و38 و40 لزمالة SOCPA: شروط الاعتراف، مكونات التكلفة، نموذج التكلفة وإعادة التقييم، الإهلاك بالأجزاء والعمر الإنتاجي، والأصول غير الملموسة المولّدة داخليًا، والعقارية بنموذجَي القيمة العادلة والتكلفة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "ثلاثة معايير تبدو منفصلة، لكن السؤال واحد: متى يصبح البند أصلًا، وبأي قيمة يبقى في الميزانية، وكيف يُستهلك؟ IAS 16 للملموس، IAS 38 لغير الملموس، IAS 40 للعقاري المُحتفظ به للإيجار أو الزيادة الرأسمالية. والفارق الحقيقي بينها في خيار القياس: إعادة التقييم مسموحة للملموس والعقاري، وممنوعة تمامًا لغير الملموس (عدا استثناء ضيق)."
+   },
+   {
+    "t": "p",
+    "x": "قاعدة الاعتراف لا تتغيّر: منافع اقتصادية مستقبلية محتملة، وتكلفة تُقاس بموثوقية. وبعد الاعتراف، تُقسّم المنفعة على العمر: إهلاك للملموس، إطفاء لغير الملموس، ولا إهلاك للأرض عادة ولا للشهرة."
+   },
+   {
+    "t": "note",
+    "x": "مصطلحان يُخطئ فيهما كثيرون: «القيمة العادلة» في IAS 40 تُقاس وفق IFRS 13 ولا تُستهلك؛ و«إعادة التقييم» في IAS 16 ليست بيعًا ولا تُثبت ربحًا في الأرباح والخسائر بل في الدخل الشامل."
+   }
+  ],
+  "tree": [
+   {
+    "t": "هل البند أصل؟",
+    "c": [
+     {
+      "t": "منافع محتملة + تكلفة موثوقة",
+      "c": [
+       {
+        "t": "ملموس (IAS 16)",
+        "c": [
+         {
+          "t": "نموذج التكلفة"
+         },
+         {
+          "t": "نموذج إعادة التقييم (لفئة كاملة)"
+         }
+        ]
+       },
+       {
+        "t": "غير ملموس (IAS 38)",
+        "c": [
+         {
+          "t": "مُشترى أو مكتسب في اندماج: يُعترف"
+         },
+         {
+          "t": "مولّد داخليًا: مرحلة البحث مصروف، مرحلة التطوير تُرسمل بشروط"
+         },
+         {
+          "t": "شهرة مولّدة داخليًا: لا تُعترف أبدًا"
+         }
+        ]
+       },
+       {
+        "t": "عقاري (IAS 40)",
+        "c": [
+         {
+          "t": "نموذج القيمة العادلة (تغيّر في الأرباح والخسائر)"
+         },
+         {
+          "t": "نموذج التكلفة (إهلاك)"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "افصل الأرض عن المبنى: الأرض لا تُستهلك، المبنى يُستهلك.",
+     "فكّك التكلفة إلى مكونات ذات أعمار مختلفة (سقف، مصاعد، تكييف) وأهلِك كل مكوّن على عمره — إهلاك الأجزاء إلزامي.",
+     "أدخل في التكلفة: سعر الشراء بعد الخصم، الرسوم غير القابلة للاسترداد، تكاليف التجهيز والنقل والتركيب، وتقدير تفكيك وإزالة الأصل.",
+     "استبعد: تكاليف الافتتاح، تدريب الموظفين، الخسائر الأولية، والإهلاك غير المستخدم بعد (تُرسمل فقط إذا كانت ضرورية لإحضار الأصل للحالة الجاهزة).",
+     "حدّد العمر الإنتاجي والقيمة المتبقية ومعدل الإهلاك — تُراجع سنويًا، وأي تغيير يُطبّق مستقبليًا كتغيّر تقدير.",
+     "في إعادة التقييم: تُعاد الفئة بالكامل، والزيادة تُثبت في الدخل الشامل وتُجمّع في فائض إعادة تقييم؛ والنقص يُخصم من الفائض أولًا ثم من الأرباح والخسائر.",
+     "في غير الملموس المولّد داخليًا: افصل البحث (مصروف) عن التطوير (يُرسمل إذا: جدوى فنية، نية إكمال، قدرة على الاستخدام/البيع، منافع مستقبلية، موارد كافية، تكلفة قابلة للقياس).",
+     "في العقاري: اختر النموذج مرة واحدة لكل فئة؛ ونموذج القيمة العادلة لا يُستهلك، وتغيّر القيمة العادلة يذهب للأرباح والخسائر.",
+     "عند التحويل من عقاري إلى أصل مستخدم: تُستخدم القيمة العادلة في تاريخ التحويل كتكلفة تقديرية (deemed cost)."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — تكلفة بند. آلة سعرها 500,000، خصم تجاري 20,000، نقل وتركيب 30,000، تدريب مشغلين 15,000، تكلفة تفكيك مستقبلية مقدّرة 25,000. التكلفة المرسملة = 500,000 − 20,000 + 30,000 + 25,000 = 535,000. التدريب 15,000 مصروف. الإهلاك على 10 سنوات بطريقة القسط الثابت = 53,500 سنويًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — إعادة تقييم. مبنى تكلفته 1,000,000 ومجمع إهلاكه 200,000 (القيمة الدفترية 800,000)، وقيمته العادلة 950,000. الزيادة 150,000 تُثبت في الدخل الشامل. لو كانت القيمة العادلة 700,000: النقص 100,000 يُخصم من فائض إعادة التقييم القائم أولًا، والباقي يُحمّل على الأرباح والخسائر."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — تطوير داخلي. مشروع برمجي أنفق 300,000 بحثًا و500,000 تطويرًا بعد استيفاء الشروط. البحث مصروف بالكامل، والتطوير يُرسمل 500,000 ويُطفأ على 5 سنوات = 100,000 سنويًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "رسملة تدريب الموظفين أو تكاليف الافتتاح ضمن تكلفة الأصل.",
+     "إعادة تقييم بند واحد فقط بدل الفئة كاملة.",
+     "إثبات الزيادة في إعادة التقييم ضمن الأرباح والخسائر.",
+     "إطفاء غير الملموس المولّد داخليًا بما في ذلك مرحلة البحث.",
+     "إهلاك الأرض أو إهلاك العقاري بنموذج القيمة العادلة.",
+     "نسيان مراجعة العمر الإنتاجي والقيمة المتبقية سنويًا، وتطبيق التغيير بأثر رجعي بدل المستقبلي."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Three standards, one question: when does an item become an asset, at what amount does it stay on the balance sheet, and how is that amount consumed? IAS 16 covers tangible assets, IAS 38 intangibles, IAS 40 property held to earn rentals or for capital appreciation. The real difference is the measurement option: revaluation is permitted for PPE and investment property and prohibited for intangibles, with very narrow exceptions."
+   },
+   {
+    "t": "p",
+    "x": "Recognition does not change: probable future economic benefits and a reliably measurable cost. Afterwards the benefit is spread over the life: depreciation for tangible assets, amortisation for intangibles, and no depreciation for land or goodwill."
+   },
+   {
+    "t": "note",
+    "x": "Two terms that trip candidates: fair value under IAS 40 is measured under IFRS 13 and is not depreciated; a revaluation surplus under IAS 16 is not a sale and goes to other comprehensive income, not profit or loss."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Is it an asset?",
+    "c": [
+     {
+      "t": "Probable benefits + measurable cost",
+      "c": [
+       {
+        "t": "Tangible (IAS 16)",
+        "c": [
+         {
+          "t": "Cost model"
+         },
+         {
+          "t": "Revaluation model, applied to a whole class"
+         }
+        ]
+       },
+       {
+        "t": "Intangible (IAS 38)",
+        "c": [
+         {
+          "t": "Purchased or acquired in a business combination: recognised"
+         },
+         {
+          "t": "Internally generated: research expensed, development capitalised if criteria met"
+         },
+         {
+          "t": "Internally generated goodwill: never recognised"
+         }
+        ]
+       },
+       {
+        "t": "Investment property (IAS 40)",
+        "c": [
+         {
+          "t": "Fair value model, changes in profit or loss"
+         },
+         {
+          "t": "Cost model with depreciation"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Separate land from buildings: land is not depreciated, the building is.",
+     "Split the cost into components with different lives and depreciate each over its own life; component depreciation is mandatory.",
+     "Include in cost: purchase price net of discounts, non-refundable duties, preparation, delivery and installation, and the estimate of dismantling and removal.",
+     "Exclude: opening costs, staff training, initial operating losses, and depreciation of idle periods.",
+     "Set the useful life, residual value and depreciation method; review annually and treat changes prospectively as a change in estimate.",
+     "On revaluation: revalue the entire class, recognise increases in other comprehensive income within a revaluation surplus, and charge decreases first against the surplus then to profit or loss.",
+     "For internal intangibles: separate research (expensed) from development (capitalised only with technical feasibility, intention, ability to use or sell, future benefits, adequate resources and measurable cost).",
+     "For investment property: choose the model once per class; the fair value model does not depreciate and changes go to profit or loss.",
+     "On transfer from investment property to owner-occupied, use fair value at the date of transfer as deemed cost."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — cost of an item. Machine price 500,000, trade discount 20,000, delivery and installation 30,000, operator training 15,000, estimated dismantling 25,000. Capitalised cost = 535,000. Training is expensed. Straight-line over ten years gives 53,500 a year."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — revaluation. A building costs 1,000,000 with accumulated depreciation 200,000, so carrying amount 800,000, and fair value 950,000. The 150,000 increase goes to other comprehensive income. Had fair value been 700,000, the 100,000 decrease would first reduce any existing revaluation surplus, with the remainder in profit or loss."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — internal development. A software project spends 300,000 on research and 500,000 on development after the criteria are met. Research is expensed; 500,000 is capitalised and amortised over five years at 100,000 a year."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Capitalising staff training or opening costs into the asset.",
+     "Revaluing a single item instead of the whole class.",
+     "Recognising a revaluation increase in profit or loss.",
+     "Amortising an internally generated intangible including the research phase.",
+     "Depreciating land, or depreciating investment property under the fair value model.",
+     "Forgetting the annual review of life and residual value, and applying changes retrospectively."
+    ]
+   }
+  ]
+ }
+}

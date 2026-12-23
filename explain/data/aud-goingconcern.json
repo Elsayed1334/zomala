@@ -1,0 +1,256 @@
+{
+ "slug": "aud-goingconcern",
+ "subj": "aud",
+ "id": "ISA 570 / 540",
+ "ar_title": "الاستمرارية والتقديرات المحاسبية: أخطر حكمين في المراجعة",
+ "en_title": "Going concern and accounting estimates: the auditor's two hardest judgements",
+ "ar_sub": "مؤشرات التعثر، مسؤولية الإدارة مقابل المراجع، وتحدي افتراضات التقديرات",
+ "en_sub": "Indicators of doubt, management versus auditor responsibility, and challenging estimate assumptions",
+ "ar_full": "الاستمرارية والتقديرات المحاسبية (ISA 570 وISA 540 المعدل)",
+ "en_full": "Going concern and accounting estimates (ISA 570 and revised ISA 540)",
+ "ar_desc": "شرح ISA 570 وISA 540 لزمالة SOCPA: تقييم قدرة المنشأة على الاستمرار، مؤشرات الشك، أثرها على الرأي، وتقييم التقديرات المحاسبية عالية عدم التأكد بأسلوب قائم على المخاطر، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "هاتان المنطقتان هما حيث تتحول المراجعة من فحص إلى حكم. الاستمرارية (ISA 570) تسأل: هل تستطيع المنشأة أن تستمر ١٢ شهرًا على الأقل من تاريخ القوائم؟ والتقديرات (ISA 540) تسأل: هل الأرقام التي بُنيت على افتراضات الإدارة معقولة ومبرّرة؟ في الحالتين، المسؤولية الأولى على الإدارة، ودور المراجع تقييم وتحدٍّ لا استبدال."
+   },
+   {
+    "t": "p",
+    "x": "الاستمرارية ليست اختبار تعثّر مؤكد، بل تقييم احتمال. لا توجد «قائمة مؤشرات إلزامية» تُحفظ، بل منطق: مؤشرات مالية، تشغيلية، وأخرى. ووجود المؤشر لا يعني شكًا؛ ووجود الشك لا يعني تحفظًا في الرأي — بل إفصاحًا كافيًا أو تعديلًا إذا كان الشك جوهريًا."
+   },
+   {
+    "t": "note",
+    "x": "ISA 540 (المعدل) يفرض «تحديًا» (challenge) لافتراضات الإدارة، لا مجرد فهمها، ويصنّف التقديرات حسب درجة عدم التأكد وارتباطها بالغش، مع تركيز خاص على التقديرات ذات الأثر الجوهري."
+   }
+  ],
+  "tree": [
+   {
+    "t": "تقييم الاستمرارية",
+    "c": [
+     {
+      "t": "مؤشرات مالية",
+      "c": [
+       {
+        "t": "صافي التزامات متداولة سالب"
+       },
+       {
+        "t": "قروض مستحقة بلا تجديد"
+       },
+       {
+        "t": "خسائر متكررة / تدفق نقدي تشغيلي سالب"
+       }
+      ]
+     },
+     {
+      "t": "مؤشرات تشغيلية",
+      "c": [
+       {
+        "t": "فقدان عميل رئيسي أو مورد"
+       },
+       {
+        "t": "نقص كوادر إدارية"
+       },
+       {
+        "t": "اعتماد على مشروع واحد"
+       }
+      ]
+     },
+     {
+      "t": "مؤشرات أخرى",
+      "c": [
+       {
+        "t": "عدم الالتزام بالمتطلبات الرأسمالية"
+       },
+       {
+        "t": "قضايا قانونية قد تُفضي إلى تعثر"
+       }
+      ]
+     },
+     {
+      "t": "النتيجة",
+      "c": [
+       {
+        "t": "لا شك جوهري: رأي غير معدل"
+       },
+       {
+        "t": "شك جوهري مع إفصاح كافٍ: رأي غير معدل + فقرة «شك جوهري متعلق بالاستمرارية»"
+       },
+       {
+        "t": "شك جوهري بلا إفصاح كافٍ: رأي تحفظي"
+       },
+       {
+        "t": "إفصاح غير كافٍ أو غير مناسب مع أساس سليم: رأي عكسي/تحفظي حسب الانتشار"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "افهم تقييم الإدارة: هل أعدّت تقييمًا للاستمرارية؟ ولأي فترة؟ (١٢ شهرًا حد أدنى.)",
+     "راجع الافتراضات: هل تستند إلى ميزانية معتمدة وبيانات تاريخية؟ هل هي متسقة مع خطط التمويل؟",
+     "نفّذ إجراءات إضافية: مصادقات بنكية، مراجعة عقود القروض والمواثيق (covenants)، مناقشة العملاء والموردين، وقراءة محاضر مجلس الإدارة.",
+     "قيّم خطط الإدارة للتخفيف: هل هي واقعية وقابلة للتنفيذ دون شروط مستحيلة؟",
+     "قيّم كفاية الإفصاح: هل يشرح عدم التأكد الجوهري بوضوح ومكانه في القوائم؟",
+     "للتقديرات: اجمع فهمًا لكيفية إعداد التقدير وبياناته وافتراضاته، ثم قيّم معقوليته مقابل معارفك وبيانات السوق.",
+     "طوّر توقعك المستقل (independent expectation) وقارنه بتقدير الإدارة، وحدّد الفرق وقيم ما إذا كان مقبولًا.",
+     "راجع الأثر الرجعي: كيف كان التقدير السابق؟ وهل هناك تحيّز متسق في الاتجاه (bias)؟",
+     "وثّق الاستنتاج: لماذا التقدير معقول أو غير معقول، وما الإجراء التالي (تعديل مطلوب، أو أثر على الرأي)."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — استمرارية. شركة لديها قروض قصيرة الأجل 5,000,000 مستحقة خلال ٦ أشهر، ونقد 400,000، وتدفق تشغيلي سالب 1,200,000. الإدارة تقول إنها ستُجدّد القروض. المراجع يطلب خطاب نية من البنك؛ لا يوجد. النتيجة: شك جوهري، وإذا لم يُفصح في القوائم فالتقرير تحفظي."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — تقدير المخصص. مخصص ضمانات 2% من المبيعات (1,000,000). بيانات تاريخية ٤ سنوات: 2.1%، 2.4%، 1.9%، 2.2%، ومتوسط 2.15%. توقع المراجع المستقل 21,500 مقابل 20,000. الفرق 1,500 مقبول ضمن الأهمية النسبية، ويُوثّق."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — تحيّز. تقديرات الإدارة للمخصصات انخفضت في السنة التي تحتاج فيها الشركة لتحقيق أرباح لتلبية مواثيق القروض، رغم تزايد المبيعات الآجلة. المراجع يوثّق مؤشر تحيّز محتمل ويوسّع الاختبار."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "إصدار رأي تحفظي لمجرد وجود شك جوهري — التحفظ لازم فقط عند نقص الإفصاح.",
+     "إضافة فقرة الاستمرارية في تقرير فيه رأي عكسي (الفقرة لا تُضاف مع الرأي العكسي/الامتناع).",
+     "الاعتماد على خطاب نية الإدارة وحده كدليل كافٍ للاستمرارية.",
+     "قبول تقدير الإدارة لمجرد أنه «اتجاه ثابت» دون تطوير توقع مستقل.",
+     "إغفال أثر التحيّز التراكمي في التقديرات على القوائم ككل.",
+     "الخلط بين التقدير المحاسبي والسياسة المحاسبية في الإجابة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "These two areas are where auditing shifts from inspection to judgement. Going concern asks whether the entity can continue for at least twelve months from the reporting date. Estimates ask whether the numbers built on management assumptions are reasonable and supported. In both, responsibility rests first with management; the auditor evaluates and challenges rather than substitutes."
+   },
+   {
+    "t": "p",
+    "x": "Going concern is an assessment of probability, not a test of certain failure. There is no mandatory list of indicators to memorise, only a logic: financial, operating and other. An indicator is not doubt, and doubt is not a modified opinion — adequate disclosure may be enough."
+   },
+   {
+    "t": "note",
+    "x": "Revised ISA 540 requires challenging management's assumptions, not merely understanding them, and scales procedures with estimation uncertainty and susceptibility to bias."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Going concern assessment",
+    "c": [
+     {
+      "t": "Financial indicators",
+      "c": [
+       {
+        "t": "Net current liabilities"
+       },
+       {
+        "t": "Loans due without refinancing"
+       },
+       {
+        "t": "Recurring losses or negative operating cash flow"
+       }
+      ]
+     },
+     {
+      "t": "Operating indicators",
+      "c": [
+       {
+        "t": "Loss of a key customer or supplier"
+       },
+       {
+        "t": "Departure of key management"
+       },
+       {
+        "t": "Dependence on a single project"
+       }
+      ]
+     },
+     {
+      "t": "Other indicators",
+      "c": [
+       {
+        "t": "Breach of capital requirements"
+       },
+       {
+        "t": "Litigation that could force failure"
+       }
+      ]
+     },
+     {
+      "t": "Outcome",
+      "c": [
+       {
+        "t": "No material uncertainty: unmodified opinion"
+       },
+       {
+        "t": "Material uncertainty with adequate disclosure: unmodified plus a material uncertainty section"
+       },
+       {
+        "t": "Material uncertainty without adequate disclosure: qualified opinion"
+       },
+       {
+        "t": "Inadequate disclosure with a sound basis: qualified or adverse as appropriate"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Understand management's assessment: was one prepared, and for what period, at least twelve months?",
+     "Review the assumptions: do they rest on an approved budget and historical data, and are they consistent with financing plans?",
+     "Perform additional procedures: bank confirmations, review of loan agreements and covenants, discussion with customers and suppliers, reading board minutes.",
+     "Assess mitigation plans for realism and feasibility without impossible conditions.",
+     "Assess disclosure adequacy: does it explain the material uncertainty clearly and in the right place?",
+     "For estimates: understand how the estimate is made, its data and assumptions, then evaluate reasonableness against your knowledge and market data.",
+     "Develop an independent expectation, compare it with management's estimate and evaluate whether the difference is acceptable.",
+     "Review the back-test: how did last year's estimate perform, and is there a consistent direction of bias?",
+     "Document the conclusion: why the estimate is reasonable or not, and the consequence for the accounts or the opinion."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — going concern. Short-term loans of 5,000,000 due in six months, cash of 400,000, negative operating cash flow of 1,200,000. Management says the loans will be rolled over but provides no bank support letter. Result: material uncertainty, and a qualified opinion if disclosure is missing."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — warranty provision. Management provides 2% of sales, 20,000 on sales of 1,000,000. Four years of history show 2.1%, 2.4%, 1.9% and 2.2%, averaging 2.15%. The auditor's independent expectation is 21,500. A difference of 1,500 is within materiality and is documented as acceptable."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — bias. Provisions fall in the year the entity needs profit to meet loan covenants, while credit sales rise. The auditor documents a possible bias indicator and expands testing."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Issuing a qualified opinion simply because material uncertainty exists — qualification follows inadequate disclosure.",
+     "Adding a material uncertainty section to a report that is already adverse or a disclaimer.",
+     "Relying on a management letter of support alone as sufficient evidence.",
+     "Accepting an estimate because it is consistent with history, without an independent expectation.",
+     "Ignoring cumulative bias across estimates in the financial statements as a whole.",
+     "Confusing an accounting estimate with an accounting policy."
+    ]
+   }
+  ]
+ }
+}

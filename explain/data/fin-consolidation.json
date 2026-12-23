@@ -1,0 +1,216 @@
+{
+ "slug": "fin-consolidation",
+ "subj": "fin",
+ "id": "IFRS 3 / IFRS 10",
+ "ar_title": "الاندماج والقوائم المالية المجمعة: السيطرة والشهرة",
+ "en_title": "Business combinations and consolidated statements: control and goodwill",
+ "ar_sub": "طريقة الاستحواذ خطوة بخطوة، والشهرة، والحقوق غير المسيطرة",
+ "en_sub": "The acquisition method step by step, goodwill, and non-controlling interests",
+ "ar_full": "اندماج الأعمال والقوائم المجمعة (IFRS 3 وIFRS 10)",
+ "en_full": "Business combinations and consolidated financial statements (IFRS 3 and IFRS 10)",
+ "ar_desc": "شرح IFRS 3 وIFRS 10 لزمالة SOCPA: تعريف السيطرة، طريقة الاستحواذ، قياس المقابل والتحويلات، الشهرة أو الربح من صفقة مناسبة، الحقوق غير المسيطرة، والمعاملات بين الشركات، بأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "القوائم المجمعة ليست جمعًا حسابيًا، بل عرض للمجموعة كأنها منشأة واحدة. ولهذا تُلغى كل المعاملات الداخلية والأرصدة المتبادلة، وتظهر الشهرة والملكية غير المسيطرة. الأساس هو السيطرة وفق IFRS 10: قوة على المنشأة، تعرّض لمتغيرات العوائد، وقدرة على استخدام القوة للتأثير في العوائد."
+   },
+   {
+    "t": "p",
+    "x": "والاندماج وفق IFRS 3 يُحاسب بطريقة الاستحواذ: حدّد المستحوذ، حدّد تاريخ الاستحواذ، اعترف وقِس الأصول المكتسبة والالتزامات المفترضة بالقيمة العادلة، ثم قِس الشهرة (أو الربح من صفقة مناسبة). لا يوجد «اندماج بالمصالح المشتركة» في IFRS 3."
+   },
+   {
+    "t": "note",
+    "x": "الشهرة = المقابل المحوّل + الحقوق غير المسيطرة + القيمة العادلة لأي حصة سابقة − صافي القيمة العادلة للأصول والالتزامات القابلة للتحديد. وإذا خرج الرقم سالبًا فهذا ربح من صفقة مناسبة يُثبت في الأرباح والخسائر بعد مراجعة القياس."
+   }
+  ],
+  "tree": [
+   {
+    "t": "هل توجد سيطرة؟",
+    "c": [
+     {
+      "t": "نعم (أكثر من 50% عادة، أو سيطرة فعلية/تعاقدية)",
+      "c": [
+       {
+        "t": "تجميع كامل",
+        "c": [
+         {
+          "t": "إلغاء الاستثمار مقابل حقوق الملكية"
+         },
+         {
+          "t": "إثبات الشهرة (لا تُطفأ — تُختبر للهبوط سنويًا)"
+         },
+         {
+          "t": "إثبات الحقوق غير المسيطرة"
+         },
+         {
+          "t": "إلغاء المعاملات والأرباح الداخلية"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "لا",
+      "c": [
+       {
+        "t": "تأثير كبير (20%–50%): طريقة حقوق الملكية"
+       },
+       {
+        "t": "أقل من ذلك: أداة مالية وفق IFRS 9"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد المستحوذ: الطرف الذي يحصل على السيطرة — وليس بالضرورة الأكبر أو الذي يدفع نقدًا.",
+     "حدّد تاريخ الاستحواذ: التاريخ الذي تنتقل فيه السيطرة فعليًا.",
+     "قِس المقابل: نقد، أصول، أسهم، والتزامات محتملة، بالإضافة إلى المقابل المشروط بقيمته العادلة في تاريخ الاستحواذ.",
+     "اعترف الأصول والالتزامات القابلة للتحديد بقيمتها العادلة، بما فيها الأصول غير الملموسة التي لم تكن معترفًا بها (اسم تجاري، علاقات عملاء، تقنية).",
+     "استثنِ البنود التي لا يجوز الاعتراف بها: الشهرة المولّدة داخليًا، الالتزامات الطارئة غير القابلة للقياس بموثوقية، وتكاليف المعاملة (تُحمّل كمصروف).",
+     "قِس الحقوق غير المسيطرة: إما بنسبتها من صافي الأصول القابلة للتحديد، أو بالقيمة العادلة الكاملة (اختيار لكل صفقة على حدة).",
+     "احسب الشهرة واعترف بها أصلًا لا يُطفأ ويُختبر للهبوط سنويًا في وحدة توليد نقدي.",
+     "بعد الاستحواذ: أجّل الفروق الناتجة عن ترجمة عملات أجنبية، والغِ كل الأرباح الداخلية، واعرض الحقوق غير المسيطرة داخل حقوق الملكية بشكل منفصل."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — شهرة. استحوذت (أ) على 80% من (ب) مقابل 900,000. القيمة العادلة لصافي أصول (ب) القابلة للتحديد 1,000,000. الحقوق غير المسيطرة بنسبة 20% من صافي الأصول = 200,000. الشهرة = 900,000 + 200,000 − 1,000,000 = 100,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — نفس الصفقة مع قياس الحقوق غير المسيطرة بالقيمة العادلة. القيمة العادلة للحقوق غير المسيطرة 230,000. الشهرة = 900,000 + 230,000 − 1,000,000 = 130,000. الفرق 30,000 يمثل شهرة نصيب الأقلية."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — ربح من صفقة مناسبة. مقابل 700,000 وصافي أصول عادلة 800,000 (بحقوق غير مسيطرة 20% = 160,000). الشهرة = 700,000 + 160,000 − 800,000 = 60,000 — لكن بعد إعادة تقييم دقيقة تبيّن أن صافي الأصول 950,000، فيصبح الرقم −90,000، أي ربح من صفقة مناسبة يُثبت في الأرباح والخسائر."
+   },
+   {
+    "t": "p",
+    "x": "مثال 4 — معاملة داخلية. باعت (أ) لـ(ب) مخزونًا بتكلفة 100,000 مقابل 130,000، وما زال في مخزون (ب) نهاية السنة. يُلغى ربح 30,000 من المخزون والقوائم المجمعة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "إطفاء الشهرة — لا تُطفأ أبدًا بعد IFRS 3، بل تُختبر للهبوط.",
+     "رسملة تكاليف الاستحواذ (رسوم استشارية وقانونية) ضمن الشهرة — تُحمّل كمصروف.",
+     "الخلط بين طريقة حقوق الملكية والتجميع الكامل.",
+     "تجاهل إلغاء الأرباح الداخلية في المخزون والأصول الثابتة.",
+     "احتساب الحقوق غير المسيطرة دائمًا بنسبة الأصول فقط — يجوز القيمة العادلة الكاملة.",
+     "نسيان أن اختبار الهبوط للشهرة يتم على مستوى وحدة توليد النقد لا على مستوى الشركة ككل."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Consolidated statements are not an arithmetic sum; they present the group as a single entity. Intercompany transactions and balances are eliminated, and goodwill and non-controlling interests appear. The foundation is control under IFRS 10: power over the investee, exposure to variable returns, and the ability to use that power to affect returns."
+   },
+   {
+    "t": "p",
+    "x": "A business combination under IFRS 3 uses the acquisition method: identify the acquirer, the acquisition date, recognise and measure the identifiable assets acquired and liabilities assumed at fair value, then measure goodwill, or a bargain purchase gain. There is no pooling of interests under IFRS 3."
+   },
+   {
+    "t": "note",
+    "x": "Goodwill = consideration transferred + non-controlling interests + fair value of any previously held interest − net fair value of identifiable assets and liabilities. A negative result is a bargain purchase gain, recognised in profit or loss after reassessing the measurement."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Is there control?",
+    "c": [
+     {
+      "t": "Yes (usually above 50%, or de facto or contractual control)",
+      "c": [
+       {
+        "t": "Full consolidation",
+        "c": [
+         {
+          "t": "Eliminate the investment against equity"
+         },
+         {
+          "t": "Recognise goodwill, never amortised but tested annually for impairment"
+         },
+         {
+          "t": "Recognise non-controlling interests"
+         },
+         {
+          "t": "Eliminate intercompany transactions and unrealised profits"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "No",
+      "c": [
+       {
+        "t": "Significant influence (20–50%): equity method"
+       },
+       {
+        "t": "Below that: a financial instrument under IFRS 9"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Identify the acquirer: the party obtaining control, not necessarily the larger or the cash payer.",
+     "Identify the acquisition date: when control actually passes.",
+     "Measure consideration: cash, assets, shares, liabilities, and contingent consideration at fair value at the acquisition date.",
+     "Recognise identifiable assets and liabilities at fair value, including intangibles not previously recognised such as brands, customer relationships and technology.",
+     "Exclude what may not be recognised: internally generated goodwill, contingent liabilities that cannot be measured reliably, and acquisition costs which are expensed.",
+     "Measure non-controlling interests either at their proportionate share of net identifiable assets or at full fair value, elected per transaction.",
+     "Compute goodwill, recognise it as an asset that is not amortised, and test it annually for impairment at the cash-generating unit level.",
+     "After acquisition: translate foreign operations, eliminate unrealised intercompany profits, and present non-controlling interests within equity separately."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — goodwill. A acquires 80% of B for 900,000. Fair value of B's net identifiable assets is 1,000,000. NCI at 20% of net assets is 200,000. Goodwill = 900,000 + 200,000 − 1,000,000 = 100,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — same deal with NCI at fair value. NCI fair value 230,000. Goodwill = 900,000 + 230,000 − 1,000,000 = 130,000; the extra 30,000 is the NCI share of goodwill."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — bargain purchase. Consideration 700,000, net fair value of assets 800,000, NCI 20% at 160,000, giving 60,000 of goodwill. Careful remeasurement shows net assets of 950,000, producing a negative 90,000, which is a gain on a bargain purchase recognised in profit or loss."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — intercompany sale. A sells inventory to B at 130,000, cost 100,000, and it remains in B's closing inventory. The 30,000 unrealised profit is eliminated from inventory and from the group result."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Amortising goodwill — it is never amortised, only tested for impairment.",
+     "Capitalising acquisition costs into goodwill instead of expensing them.",
+     "Confusing the equity method with full consolidation.",
+     "Ignoring elimination of unrealised profits in inventory and fixed assets.",
+     "Always measuring NCI at the proportionate share of net assets; full fair value is permitted.",
+     "Testing goodwill at entity level rather than at the cash-generating unit level."
+    ]
+   }
+  ]
+ }
+}

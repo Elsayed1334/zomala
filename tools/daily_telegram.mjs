@@ -77,6 +77,16 @@ function fmt(tag, q, link) {
 }
 
 async function main() {
+  // Scheduled (cron) sender runs must not post before 08:00 Riyadh. GitHub often delays the
+  // 05:00 UTC cron by many hours, and such a late run would otherwise post the NEXT day's
+  // question at ~1 AM (seen 2026-12-12 and 2026-12-15). The 15-min poll path is the reliable
+  // 08:00 sender; a manual workflow_dispatch always posts immediately.
+  const RMIN0 = (process.env.RIYADH_MIN_OVERRIDE ? +process.env.RIYADH_MIN_OVERRIDE : riyadhMinutes());
+  const EVENT = (process.env.EVENT_NAME || '').trim();
+  if (!POLL_ONLY && EVENT === 'schedule' && RMIN0 < 8 * 60) {
+    console.log('scheduled sender: riyadh minutes', RMIN0, '< 480 - skipping, the poll path posts at 08:00');
+    return;
+  }
   let st = { offset: 0, subs: [] };
   if (existsSync(STATE)) st = JSON.parse(readFileSync(STATE, 'utf8'));
 

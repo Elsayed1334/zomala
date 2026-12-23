@@ -115,7 +115,11 @@
     +btn('zasy','🔄 '+pick('زامن دلوقتي','Sync now'),'background:#b8860b;color:#fff')
     +btn('zaout',pick('تسجيل الخروج','Sign out'),'background:transparent;color:inherit;border:1px solid #999');
   }else{
-   b='<p style="margin:2px 0 8px;font-weight:700;font-size:16px">'+pick('حساب واحد لكل شبكة إتقان','One account for the whole Itqan network')+'</p><p style="margin:4px 0 10px">'+pick('سجّل بإيميلك أو Google علشان تحفظ نقاطك وتقدمك وتفتحه من أي جهاز.','Register with your email or Google to keep your points and progress on any device.')+'</p>'
+   b='<p style="margin:2px 0 8px;font-weight:700;font-size:16px">'+pick('حساب واحد لكل شبكة إتقان','One account for the whole Itqan network')+'</p>'
+    +'<label style="font-size:13.5px;opacity:.8">'+pick('الاسم (يظهر للمنافسين)','Name (visible to others)')+'</label>'
+    +inp('zaname','text',pick('اسمك','Your name'),'name')
+    +btn('zasvname',pick('حفظ الاسم','Save name'),'background:#eef3f7;color:#0b3b5b')
+    +'<p style="margin:4px 0 10px">'+pick('سجّل بإيميلك أو Google علشان تحفظ نقاطك وتقدمك وتفتحه من أي جهاز.','Register with your email or Google to keep your points and progress on any device.')+'</p>'
     +inp('zae','email','Email','email')+inp('zap','password',pick('كلمة السر (6+ حروف)','Password (6+ chars)'),'current-password')
     +btn('zars','📝 '+pick('إنشاء حساب','Register'),'background:#b8860b;color:#fff')
     +btn('zali','🔑 '+pick('تسجيل دخول','Sign in'),'background:#0b3b5b;color:#fff')
@@ -124,7 +128,7 @@
     +btn('zafp',pick('نسيت كلمة السر؟','Forgot password?'),'background:transparent;color:inherit;font-weight:400;font-size:13.5px');
   }
   b+='<p id="zam" style="opacity:.8;font-size:13.5px;min-height:1em">'+(msg||'')+'</p>';
-  var card=modal('<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b style="font-size:17px">👤 '+pick('الحساب','Account')+'</b><button id="zax" style="background:none;border:0;font-size:20px;cursor:pointer;color:inherit">✕</button></div>'+b);
+  var card=modal('<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b style="font-size:17px">👤 '+pick('حسابي','My account')+'</b><button id="zax" style="background:none;border:0;font-size:20px;cursor:pointer;color:inherit">✕</button></div>'+b);
   var m=function(t){var e=card.querySelector('#zam');if(e)e.textContent=t};
   var wrap=function(sel,fn){var e=card.querySelector(sel);if(e)e.onclick=function(){e.disabled=true;Promise.resolve().then(fn).catch(function(x){m(emsg(x.message))}).then(function(){e.disabled=false})}};
   var x=card.querySelector('#zax');x.onclick=close;

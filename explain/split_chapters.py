@@ -63,32 +63,35 @@ def split(subj):
             subj, i+1, i+1, chapter_titles(c)[0][:80])
         for i, c in enumerate(cards))
     # فهرس الصفحة الأم كان روابط داخلية #tN — نستبدله بفهرس الفصول الجديدة
-    m_toc = re.search(r'<div class="card" style="margin-bottom:14px"><b><span class="ar">فهرس', head)
+    head = re.sub(r'<div class="card" style="margin-bottom:14px"><b><span class="ar">فهرس', '<div class="card noprint" style="margin-bottom:14px"><b><span class="ar">فهرس', head, count=1)
+    head = re.sub(r'<div class="card" style="margin-bottom:14px">(?!<b><span class="ar">فهرس)', '<div class="card noprint" style="margin-bottom:14px">', head, count=1)
+    m_toc = re.search(r'<div class="card noprint" style="margin-bottom:14px"><b><span class="ar">فهرس', head)
     if m_toc:
         toc_end = match_div_end(head, m_toc.start())
-        head = head[:m_toc.start()] + '<div class="card" style="margin-bottom:14px"><b>فصول المادة (كل فصل في صفحة):</b>' + toc_links + '</div>' + head[toc_end:]
+        head = head[:m_toc.start()] + '<div class="card noprint" style="margin-bottom:14px"><b>فصول المادة (كل فصل في صفحة):</b>' + toc_links + '</div>' + head[toc_end:]
     head = head.replace('href="pdfs/', 'href="../pdfs/').replace('src="pdfs/', 'src="../pdfs/')
 
     made = []
     for i, c in enumerate(cards):
         num = i + 1
         title, title_en = chapter_titles(c)
-        nav = ('<div class="card" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">'
+        nav = ('<div class="card noprint" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">'
                '<a class="chip" href="../explain-%s.html">← شرح %s</a>' % (subj, SUBJ.get(subj, subj)))
         if num > 1:
             nav += '<a class="chip" href="ch%02d.html">← الفصل السابق</a>' % (num-1)
         if num < len(cards):
             nav += '<a class="chip" href="ch%02d.html">الفصل التالي →</a>' % (num+1)
-        nav += ('<button class="btn" onclick="window.print()" style="margin-inline-start:auto">🖨️ تحميل PDF</button>'
-                '<span class="muted" style="font-size:13px">الفصل %d من %d</span></div>' % (num, len(cards)))
+        nav += ('<a class="btn" href="../../pdfs/%s/ch%02d.pdf" download style="margin-inline-start:auto">⬇️ تحميل PDF</a>' % (subj, num))
+        nav += '<span class="muted" style="font-size:13px">الفصل %d من %d</span></div>' % (num, len(cards))
         credit = ('<div class="printfoot" style="margin-top:18px;padding-top:10px;border-top:1px solid rgba(128,128,128,.35);'
                   'font-size:13px;opacity:.85"><span class="ar">%s</span><span class="en">%s</span></div>' % (CREDIT_AR, CREDIT_EN))
         card = c.rstrip()
+        card = card.replace('<div class="card" id="t', '<div class="card chaptercard" id="t', 1)
         assert card.endswith('</div>')
         card = card[:-6] + credit + '</div>'
         page = head + nav + card + suffix
         page = re.sub(r'<title[^>]*>.*?</title>', '<title>%s — %s | إتقان SOCPA</title>' % (html.escape(title[:90]), SUBJ.get(subj, subj)), page, count=1, flags=re.S)
-        page = page.replace('</head>', '<style>@media print{.card{box-shadow:none;border:none}nav,header,.chip,.btn{display:none!important}.printfoot{display:block!important}}</style></head>', 1)
+        page = page.replace('</head>', '<style>@media print{.card:not(.chaptercard){display:none!important}.chaptercard{box-shadow:none;border:none;margin:0}.noprint,nav,header,footer,#zcd,main>h1,main>p,.chip,.btn{display:none!important}.printfoot{display:block!important}}</style></head>', 1)
         fn = os.path.join(outdir, 'ch%02d.html' % num)
         open(fn, 'w', encoding='utf-8').write(page)
         made.append({'n': num, 'title': title, 'file': '%s/ch%02d.html' % (subj, num)})

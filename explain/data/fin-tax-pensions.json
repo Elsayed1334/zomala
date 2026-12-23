@@ -1,0 +1,206 @@
+{
+ "slug": "fin-tax-pensions",
+ "subj": "fin",
+ "id": "IAS 12 / IAS 19",
+ "ar_title": "الضرائب المؤجلة ومزايا الموظفين",
+ "en_title": "Deferred tax and employee benefits",
+ "ar_sub": "الفروق المؤقتة، والأصول والالتزامات الضريبية المؤجلة، والتزامات التقاعد",
+ "en_sub": "Temporary differences, deferred tax assets and liabilities, and retirement obligations",
+ "ar_full": "ضرائب الدخل ومزايا الموظفين (IAS 12 وIAS 19)",
+ "en_full": "Income taxes and employee benefits (IAS 12 and IAS 19)",
+ "ar_desc": "شرح IAS 12 وIAS 19 لزمالة SOCPA: الأساس الضريبي مقابل الدفتري، الفروق المؤقتة الخاضعة والقابلة للخصم، الاعتراف بالأصل الضريبي المؤجل بشروط، وبرامج المزايا المحددة وقياسها اكتواريًا، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الضرائب المؤجلة ليست ضريبة إضافية، بل أثر توقيت: الفرق بين كيف تُقاس القوائم المالية وكيف تُقاس للضريبة. حين تُثبت إيرادًا محاسبيًا قبل استحقاقه ضريبيًا، تنشأ التزام ضريبي مؤجل — لأنك ستدفع لاحقًا. وحين تُثبت مصروفًا محاسبيًا قبل خصمه ضريبيًا، تنشأ أصل ضريبي مؤجل — لأنك ستخصم لاحقًا."
+   },
+   {
+    "t": "p",
+    "x": "وIAS 19 يعالج ما هو أغرب على غير المتخصص: التزامات التقاعد. الالتزام ليس ما تدّخره، بل القيمة الحالية لالتزاماتك الاكتوارية ناقص قيمة أصول الصندوق العادلة. والفروق الاكتوارية لا تُحمّل على الأرباح والخسائر، بل على الدخل الشامل."
+   },
+   {
+    "t": "note",
+    "x": "مصطلحات: الفرق المؤقت = الفرق بين القيمة الدفترية والأساس الضريبي. الالتزام الضريبي المؤجل ينشأ من فرق خاضع (ضريبة مستقبلية تُدفع)، والأصل من فرق قابل للخصم (ضريبة مستقبلية تُوفّر)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "فرق مؤقت؟",
+    "c": [
+     {
+      "t": "القيمة الدفترية > الأساس الضريبي",
+      "c": [
+       {
+        "t": "التزام ضريبي مؤجل (إهلاك مسرّع، إيراد مقبوض مقدمًا)"
+       }
+      ]
+     },
+     {
+      "t": "القيمة الدفترية < الأساس الضريبي",
+      "c": [
+       {
+        "t": "أصل ضريبي مؤجل (مخصصات غير مخصومة بعد، خسائر مرحّلة)"
+       }
+      ]
+     },
+     {
+      "t": "استثناءات",
+      "c": [
+       {
+        "t": "الشهرة (لا يُعترف بها ضريبيًا عادةً)"
+       },
+       {
+        "t": "الاعتراف الأولي لأصل/التزام غير ناتج عن اندماج ولا يؤثر محاسبيًا ولا ضريبيًا"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد الأساس الضريبي لكل بند: ما سيُخصم أو يُفرض عليه ضريبة مستقبلًا.",
+     "احسب الفروق المؤقتة: دفترية − ضريبي، وصنّفها خاضعة أو قابلة للخصم.",
+     "اضرب في معدل الضريبة المتوقع عند العكس (المعدل المُسنّ قانونيًا أو المُعلن).",
+     "اعترف الالتزام الضريبي المؤجل دائمًا (إلا الاستثناءات)، والأصل الضريبي المؤجل فقط إذا كان مرجحًا تحقيق أرباح خاضعة مستقبلية كافية.",
+     "راجع الأصل المؤجل سنويًا؛ خسائر سابقة تُقلّل من احتمال تحقيقه.",
+     "الضريبة المؤجلة المتعلقة ببنود في الدخل الشامل تُثبت في الدخل الشامل، والمتعلقة بحقوق الملكية تُثبت فيها.",
+     "للمزايا المحددة: احسب صافي الالتزام = القيمة الحالية للالتزام الاكتواري − القيمة العادلة لأصول البرنامج.",
+     "الخدمة الحالية والتكلفة التمويلية (صافي الفائدة) تُحمّل على الأرباح والخسائر، وإعادة القياس (فروق اكتوارية) على الدخل الشامل، وتُعرض لا تُعاد تدويرها.",
+     "أفصح عن المطابقة: الرصيد الافتتاحي، تكلفة الخدمة، صافي الفائدة، إعادة القياس، مساهمات صاحب العمل، والرصيد الختامي."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — إهلاك مسرّع. أصل تكلفته 1,000,000، إهلاك محاسبي 100,000 سنويًا (10 سنوات)، وإهلاك ضريبي 250,000 سنويًا (4 سنوات). بعد السنة الأولى: الدفترية 900,000 والأساس الضريبي 750,000 → فرق خاضع 150,000. بمعدل 20% = التزام ضريبي مؤجل 30,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — مخصص غير مخصوم. مخصص ضمانات 200,000 غير مخصوم ضريبيًا حتى الدفع، ومعدل الضريبة 20% → أصل ضريبي مؤجل 40,000، بشرط توقع أرباح كافية."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — خسائر مرحّلة. خسائر ضريبية 500,000 تُرحّل. بمعدل 20% = أصل محتمل 100,000. لو كان من غير المرجح تحقيق أرباح خاضعة خلال فترة الترحيل، لا يُعترف به (أو يُعترف بجزء منه فقط)."
+   },
+   {
+    "t": "p",
+    "x": "مثال 4 — مزايا التقاعد. القيمة الحالية للالتزام الاكتواري 2,000,000، والقيمة العادلة لأصول البرنامج 1,700,000 → صافي الالتزام 300,000. تكلفة الخدمة الحالية 150,000، صافي الفائدة 20,000 (تُحمّل على الأرباح والخسائر)، وفروق إعادة القياس 60,000 تُثبت في الدخل الشامل."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "اعتبار الضريبة المؤجلة التزامًا حاليًا مستحقًا الدفع — هي توقيت لا تحصيل.",
+     "استخدام المعدل الحالي بدل المعدل المتوقع عند العكس.",
+     "الاعتراف بالأصل الضريبي المؤجل بلا تقييم لاحتمال تحقيقه.",
+     "تحميل فروق إعادة قياس مزايا التقاعد على الأرباح والخسائر.",
+     "إغفال أن الضريبة المؤجلة تتبع مكان البند الأصلي (دخل شامل/حقوق ملكية).",
+     "عدم إجراء مطابقة حركة صافي التزام المزايا المحددة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Deferred tax is not an extra tax; it is a timing effect between how the accounts are measured and how they are measured for tax. Revenue recognised before it is taxable creates a deferred tax liability, because cash tax comes later. An expense recognised before it is deductible creates a deferred tax asset, because the deduction comes later."
+   },
+   {
+    "t": "p",
+    "x": "IAS 19 covers what non-specialists find strangest: retirement obligations. The liability is not what you have saved, but the present value of the actuarial obligation less the fair value of plan assets. Actuarial differences go to other comprehensive income, not profit or loss."
+   },
+   {
+    "t": "note",
+    "x": "A temporary difference is carrying amount less tax base. A taxable difference gives a deferred tax liability; a deductible difference gives a deferred tax asset."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Temporary difference?",
+    "c": [
+     {
+      "t": "Carrying amount above tax base",
+      "c": [
+       {
+        "t": "Deferred tax liability: accelerated depreciation, revenue received in advance"
+       }
+      ]
+     },
+     {
+      "t": "Carrying amount below tax base",
+      "c": [
+       {
+        "t": "Deferred tax asset: provisions not yet deductible, tax losses carried forward"
+       }
+      ]
+     },
+     {
+      "t": "Exclusions",
+      "c": [
+       {
+        "t": "Goodwill in most cases"
+       },
+       {
+        "t": "Initial recognition not in a business combination and affecting neither accounting nor taxable profit"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Determine the tax base of each item: what will be deducted or taxed in future.",
+     "Compute temporary differences as carrying amount less tax base, and classify them.",
+     "Apply the rate expected to apply on reversal, being the rate enacted or substantively enacted.",
+     "Recognise deferred tax liabilities in full except for the exclusions, and deferred tax assets only where sufficient future taxable profit is probable.",
+     "Review the deferred tax asset annually; past losses reduce the probability of recovery.",
+     "Deferred tax on items in other comprehensive income is recognised there, and on equity items in equity.",
+     "For defined benefit plans, compute the net liability as the present value of the obligation less the fair value of plan assets.",
+     "Current service cost and net interest go to profit or loss; remeasurements go to other comprehensive income and are not recycled.",
+     "Disclose the reconciliation of the net liability: opening balance, service cost, net interest, remeasurements, employer contributions, closing balance."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — accelerated depreciation. An asset costs 1,000,000 with accounting depreciation of 100,000 a year over ten years and tax depreciation of 250,000 over four. After year one the carrying amount is 900,000 against a tax base of 750,000, a taxable difference of 150,000 and a deferred tax liability of 30,000 at 20%."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — non-deductible provision. A warranty provision of 200,000 is deductible only when paid, giving a deferred tax asset of 40,000 at 20%, provided taxable profits are expected."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — tax losses. Losses of 500,000 carried forward give a potential asset of 100,000 at 20%. If future taxable profits are not probable within the carry-forward period, no asset, or only a partial one, is recognised."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — retirement benefits. Present value of the obligation 2,000,000 against plan assets of 1,700,000 gives a net liability of 300,000. Current service cost 150,000 and net interest 20,000 go to profit or loss, while remeasurements of 60,000 go to other comprehensive income."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Treating deferred tax as a currently payable liability; it is a timing item.",
+     "Using the current rate instead of the rate expected on reversal.",
+     "Recognising a deferred tax asset without assessing recoverability.",
+     "Charging actuarial remeasurements to profit or loss.",
+     "Ignoring that deferred tax follows the item's location, whether OCI or equity.",
+     "Omitting the reconciliation of the net defined benefit liability."
+    ]
+   }
+  ]
+ }
+}

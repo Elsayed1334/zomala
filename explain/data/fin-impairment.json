@@ -1,0 +1,234 @@
+{
+ "slug": "fin-impairment",
+ "subj": "fin",
+ "id": "IAS 36 / IAS 2",
+ "ar_title": "هبوط الأصول وتقييم المخزون: أقل القيمتين",
+ "en_title": "Impairment of assets and inventory measurement: the lower of the two",
+ "ar_sub": "وحدات توليد النقد، القيمة الاستخدامية، وعكس الهبوط",
+ "en_sub": "Cash-generating units, value in use, and reversal of impairment",
+ "ar_full": "هبوط الأصول وتقييم المخزون (IAS 36 وIAS 2)",
+ "en_full": "Impairment of assets and inventory measurement (IAS 36 and IAS 2)",
+ "ar_desc": "شرح IAS 36 وIAS 2 لزمالة SOCPA: مؤشرات الهبوط، القيمة الاستخدامية مقابل القيمة العادلة ناقص تكاليف البيع، وحدود عكس الهبوط، وتقييم المخزون بالأقل بين التكلفة والقيمة القابلة للتحقق، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "كلا المعيارين يطرح نفس السؤال بصيغتين: هل القيمة الدفترية أكبر مما سيُسترد من الأصل؟ في IAS 36 يُقارن الأصل (أو وحدة توليد النقد) بالقيمة القابلة للاسترداد، وفي IAS 2 يُقارن المخزون بصافي القيمة القابلة للتحقق. القاعدة: لا تحمل أصلًا بأكثر مما سيعطيك."
+   },
+   {
+    "t": "p",
+    "x": "القيمة القابلة للاسترداد = الأكبر بين القيمة العادلة ناقص تكاليف البيع، والقيمة الاستخدامية. لاحظ «الأكبر»: الأصل لا يُشطب لمجرد أن بيعه الآن خاسر إذا كان استخدامه مربحًا. والقيمة الاستخدامية تُحسب بخصم التدفقات النقدية المستقبلية المتوقعة من الأصل في استخدامه الحالي."
+   },
+   {
+    "t": "note",
+    "x": "الهبوط يُثبت في الأرباح والخسائر، ويُوزّع أولًا على الشهرة ثم على باقي أصول الوحدة بالتناسب. وعكس الهبوط مسموح للأصول غير الشهرة فقط، وبحد ما لو لم يكن الهبوط قد حدث."
+   }
+  ],
+  "tree": [
+   {
+    "t": "مؤشر هبوط؟",
+    "c": [
+     {
+      "t": "مؤشرات خارجية",
+      "c": [
+       {
+        "t": "انخفاض سوقي حاد"
+       },
+       {
+        "t": "تغيّر تقني أو قانوني معاكس"
+       },
+       {
+        "t": "ارتفاع أسعار الفائدة"
+       }
+      ]
+     },
+     {
+      "t": "مؤشرات داخلية",
+      "c": [
+       {
+        "t": "تلف مادي"
+       },
+       {
+        "t": "خطة إعادة هيكلة أو إيقاف"
+       },
+       {
+        "t": "أداء تشغيلي أسوأ من المتوقع"
+       }
+      ]
+     },
+     {
+      "t": "القيمة القابلة للاسترداد",
+      "c": [
+       {
+        "t": "القيمة العادلة ناقص تكاليف البيع"
+       },
+       {
+        "t": "القيمة الاستخدامية (خصم التدفقات بمعدل ما قبل الضريبة)"
+       },
+       {
+        "t": "الأكبر بينهما ← الخسارة = الدفترية − القابلة للاسترداد"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "افحص المؤشرات في كل تاريخ تقرير (الشهرة والأصول غير الملموسة بعمر غير محدد تُختبر سنويًا ولو بلا مؤشر).",
+     "إن وُجد مؤشر: احسب القيمة القابلة للاسترداد = الأكبر بين القيمة العادلة ناقص تكاليف البيع والقيمة الاستخدامية.",
+     "للقيمة الاستخدامية: قدّر التدفقات النقدية المتوقعة (٥ سنوات عادةً، ثم معدل نمو ثابت معقول)، وخصمها بمعدل يعكس مخاطر الأصل قبل الضريبة.",
+     "للمخزون: قارن التكلفة بصافي القيمة القابلة للتحقق (سعر البيع المتوقع ناقص تكاليف الإتمام والبيع)، وطبّق الأقل بندًا بندًا.",
+     "أثبت خسارة الهبوط في الأرباح والخسائر؛ وفي وحدة توليد نقد وزّعها: الشهرة أولًا ثم الأصول بالتناسب.",
+     "أعد تقييم العمر الإنتاجي ومعدل الإهلاك بعد الهبوط (الإهلاك المستقبلي على القيمة الجديدة).",
+     "في كل تاريخ لاحق: افحص مؤشرات العكس؛ عكس الهبوط بحد ما لو لم يكن الهبوط قد حدث، ولا يُعكس هبوط الشهرة أبدًا.",
+     "أفصح: مبلغ الهبوط، الأصول المتأثرة، سبب الهبوط، وطريقة قياس القيمة القابلة للاسترداد."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — هبوط أصل. آلة قيمتها الدفترية 500,000، قيمتها العادلة ناقص تكاليف البيع 380,000، والقيمة الاستخدامية 420,000. القيمة القابلة للاسترداد 420,000 (الأكبر). خسارة الهبوط = 80,000."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — وحدة توليد نقد. وحدة تضم شهرة 100,000 وأصولًا أخرى 900,000 (إجمالي 1,000,000)، والقيمة القابلة للاسترداد 850,000. الخسارة 150,000: تُخصم من الشهرة بالكامل 100,000، والباقي 50,000 يُوزّع على الأصول الأخرى بالتناسب (5.6% تقريبًا لكل أصل)."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — مخزون. صنف تكلفته 120 للوحدة، سعر البيع المتوقع 150، تكاليف الإتمام 20، تكاليف البيع 10 → صافي القيمة القابلة للتحقق 120. لا هبوط. لو كان سعر البيع 140 → صافي 110، فيُخفض إلى 110 بخسارة 10 للوحدة."
+   },
+   {
+    "t": "p",
+    "x": "مثال 4 — عكس الهبوط. بعد سنتين ارتفعت القيمة القابلة للاسترداد. يُعكس الهبوط بحد أقصى القيمة الدفترية التي كانت ستكون لو لم يُثبت الهبوط أصلًا (صافي الإهلاك المحتسب)."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "استخدام الأصغر بدل الأكبر بين القيمة العادلة ناقص التكاليف والقيمة الاستخدامية.",
+     "خصم التدفقات بمعدل بعد الضريبة مع تدفقات قبل الضريبة (أو العكس).",
+     "عكس هبوط الشهرة.",
+     "توزيع خسارة الهبوط على كل الأصول بالتساوي بدل الشهرة أولًا.",
+     "تقييم المخزون كمجموع بدل بندًا بندًا.",
+     "نسيان إعادة حساب الإهلاك بعد الهبوط."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Both standards ask one question in two forms: is the carrying amount more than will be recovered? IAS 36 compares an asset or cash-generating unit with its recoverable amount; IAS 2 compares inventory with net realisable value. The rule: never carry an asset above what it will give back."
+   },
+   {
+    "t": "p",
+    "x": "Recoverable amount is the higher of fair value less costs of disposal and value in use. Higher, not lower: an asset is not written down merely because selling it now would lose money if using it is profitable. Value in use discounts the expected future cash flows from current use."
+   },
+   {
+    "t": "note",
+    "x": "Impairment goes to profit or loss and is allocated to goodwill first, then to the unit's other assets pro rata. Reversal is permitted for non-goodwill assets, capped at what the carrying amount would have been."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Impairment indicator?",
+    "c": [
+     {
+      "t": "External",
+      "c": [
+       {
+        "t": "Sharp market decline"
+       },
+       {
+        "t": "Adverse technological or legal change"
+       },
+       {
+        "t": "Rising interest rates"
+       }
+      ]
+     },
+     {
+      "t": "Internal",
+      "c": [
+       {
+        "t": "Physical damage"
+       },
+       {
+        "t": "Restructuring or discontinuation plan"
+       },
+       {
+        "t": "Operating performance below plan"
+       }
+      ]
+     },
+     {
+      "t": "Recoverable amount",
+      "c": [
+       {
+        "t": "Fair value less costs of disposal"
+       },
+       {
+        "t": "Value in use, discounted at a pre-tax rate"
+       },
+       {
+        "t": "Higher of the two; loss equals carrying amount less recoverable amount"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Assess indicators at each reporting date; goodwill and indefinite-life intangibles are tested annually regardless.",
+     "Where an indicator exists, compute recoverable amount as the higher of fair value less costs of disposal and value in use.",
+     "For value in use, estimate cash flows (usually five years then a steady growth rate) and discount at a pre-tax rate reflecting the asset's risks.",
+     "For inventory, compare cost with net realisable value, item by item, and carry the lower.",
+     "Recognise the impairment loss in profit or loss; in a cash-generating unit allocate it to goodwill first, then pro rata to other assets.",
+     "Reassess useful life and depreciation after impairment, so future depreciation runs on the new carrying amount.",
+     "At each later date, look for reversal indicators; reverse only up to the amount that would have been carried had no impairment occurred, and never reverse goodwill.",
+     "Disclose the loss, the assets affected, the reason and the basis of measurement."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — asset impairment. Carrying amount 500,000, fair value less costs of disposal 380,000, value in use 420,000. Recoverable amount 420,000, so the loss is 80,000."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — cash-generating unit. Goodwill 100,000 plus other assets 900,000, total 1,000,000, recoverable amount 850,000. The 150,000 loss is charged 100,000 to goodwill and 50,000 pro rata to the other assets."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — inventory. Unit cost 120, expected selling price 150, completion costs 20, selling costs 10, so net realisable value is 120 and no write-down is needed. At a selling price of 140, net realisable value falls to 110 and the write-down is 10 per unit."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — reversal. Two years later recoverable amount rises. The reversal is capped at the carrying amount that would have resulted had the impairment never been recognised."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Using the lower of the two amounts instead of the higher.",
+     "Discounting pre-tax cash flows at a post-tax rate, or the reverse.",
+     "Reversing goodwill impairment.",
+     "Allocating the loss equally instead of goodwill first.",
+     "Measuring inventory as a pool rather than item by item.",
+     "Forgetting to recalculate depreciation after the impairment."
+    ]
+   }
+  ]
+ }
+}

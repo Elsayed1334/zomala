@@ -1,0 +1,236 @@
+{
+ "slug": "mgr-budget",
+ "subj": "mgr",
+ "id": "الموازنات",
+ "ar_title": "الموازنات ومراكز المسؤولية وأسعار التحويل",
+ "en_title": "Budgets, responsibility centres and transfer pricing",
+ "ar_sub": "الموازنة المرنة، الانحرافات، وتقييم مراكز الاستثمار",
+ "en_sub": "Flexible budgets, variances, and measuring investment centres",
+ "ar_full": "الموازنات ومراكز المسؤولية وأسعار التحويل",
+ "en_full": "Budgeting, responsibility centres and transfer pricing",
+ "ar_desc": "شرح الموازنات ومراكز المسؤولية لزمالة SOCPA: الموازنة الثابتة والمرنة، انحرافات الموازنة، مراكز التكلفة والإيراد والربح والاستثمار، العائد على الاستثمار والدخل المتبقي، وأسعار التحويل، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الموازنة ليست توقعًا فقط، بل أداة مسؤولية: كل رقم له مالك. والفرق بين الموازنة الثابتة والمرنة هو الفكرة التي يُختبر بها الطالب: الثابتة تُقارن بالأداء عند مستوى نشاط مخطط، والمرنة تُعاد صياغتها عند النشاط الفعلي — وبها فقط يصبح الانحراف ذا معنى."
+   },
+   {
+    "t": "p",
+    "x": "مراكز المسؤولية تتدرّج: مركز تكلفة يُقاس بالتكلفة، مركز إيراد بالإيراد، مركز ربح بالربح، ومركز استثمار بالعائد على رأس المال المستثمر. وكلما صعدت درجة، صار القرار أقرب إلى الاستثمار، وصار الخطر أكبر: مدير مركز ربح قد يرفض استثمارًا مربحًا لأنه يخفض العائد الحالي."
+   },
+   {
+    "t": "note",
+    "x": "الدخل المتبقي (RI) = ربح تشغيلي − (رأس المال المستثمر × معدل العائد المطلوب). وهو يعالج عيب ROI: تشجيع الاستثمارات التي تزيد الثروة ولو خفضت النسبة."
+   }
+  ],
+  "tree": [
+   {
+    "t": "نوع المركز",
+    "c": [
+     {
+      "t": "مركز تكلفة",
+      "c": [
+       {
+        "t": "انحرافات التكلفة فقط"
+       },
+       {
+        "t": "معيار: التكلفة المعيارية"
+       }
+      ]
+     },
+     {
+      "t": "مركز ربح",
+      "c": [
+       {
+        "t": "هامش المساهمة والربح التشغيلي"
+       }
+      ]
+     },
+     {
+      "t": "مركز استثمار",
+      "c": [
+       {
+        "t": "ROI = الربح التشغيلي ÷ رأس المال المستثمر"
+       },
+       {
+        "t": "RI = الربح − (رأس المال × المعدل المطلوب)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "تسعير التحويل",
+    "c": [
+     {
+      "t": "سعر السوق (إن وُجد سوق تنافسي)"
+     },
+     {
+      "t": "التكلفة + هامش"
+     },
+     {
+      "t": "التكلفة المتغيرة + التكلفة الفرصية"
+     },
+     {
+      "t": "تفاوضي"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "أعد صياغة الموازنة على النشاط الفعلي (المرنة): التكاليف المتغيرة تتغيّر مع الوحدات، والثابتة تبقى.",
+     "افصل الانحراف إلى سعري وكمي، وتأكد من المسؤول عن كل منهما (المشتريات مقابل الإنتاج).",
+     "للتكاليف غير المباشرة: احسب الانحراف الكلي ثم فكّه إلى انحراف إنفاق وانحراف طاقة/كفاءة.",
+     "قيّم مركز التكلفة بالتكلفة المعيارية للوحدات المنتجة فعليًا لا للوحدات المخططة.",
+     "لمركز الاستثمار: احسب ROI ثم RI ثم فكّر أي منهما يحقق توافق المصلحة مع الشركة.",
+     "لتسعير التحويل: ابدأ بسعر السوق إن وُجد؛ وإلا فالتكلفة المتغيرة + التكلفة الفرصية للطاقة المحدودة.",
+     "قيّم أثر السعر على قرار البيع الداخلي مقابل البيع الخارجي (الطاقة الفائضة تغيّر الحل تمامًا).",
+     "راجع مؤشرات الأداء: هل تُكافئ السلوك الصحيح؟ مؤشر يقيس الإيراد وحده يشجع على البيع بأي سعر."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — موازنة مرنة. موازنة ثابتة: 10,000 وحدة، متغير 6 للوحدة (60,000)، ثابت 40,000. الفعلي: 12,000 وحدة، متغير 74,000، ثابت 41,000. الموازنة المرنة: متغير 72,000 وثابت 40,000 = 112,000. الانحراف الكلي = 115,000 − 112,000 = 3,000 غير مؤاتٍ (منه 2,000 متغير و1,000 ثابت)."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — ROI وRI. ربح تشغيلي 300,000، رأس مال مستثمر 2,000,000 → ROI 15%. معدل العائد المطلوب 12% → RI = 300,000 − 240,000 = 60,000. فرصة استثمار جديدة: 500,000 بربح 70,000 (14%). ROI يصبح 370,000 ÷ 2,500,000 = 14.8% (انخفاض)، لكن RI يصبح 370,000 − 300,000 = 70,000 (ارتفاع) — فيقبلها المدير لو قُيّم بـRI."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — سعر تحويل. القسم (أ) ينتج بتكلفة متغيرة 40 ويبيع خارجيًا بـ70، وطاقته كاملة. القسم (ب) يطلب 10,000 وحدة داخليًا. التكلفة الفرصية = 30 (الهامش المفقود). الحد الأدنى لسعر التحويل = 40 + 30 = 70. لو كانت هناك طاقة فائضة، التكلفة الفرصية صفر والسعر الأدنى 40."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "مقارنة الفعلي بالموازنة الثابتة عند مستوى نشاط مختلف — يقود لانحراف مضلل.",
+     "تحميل انحراف السعر على مدير الإنتاج بدل المشتريات.",
+     "الحكم على مركز استثمار بـROI فقط مع وجود بدائل أفضل بـRI.",
+     "تسعير التحويل بالتكلفة المتغيرة وحدها عند فقد بيع خارجي (إهمال التكلفة الفرصية).",
+     "الخلط بين انحراف الإنفاق وانحراف الكفاءة في التكاليف غير المباشرة.",
+     "افتراض أن سعر السوق مناسب دائمًا حتى عند غياب سوق تنافسي."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "A budget is not only a forecast; it is an instrument of accountability, where every number has an owner. The fixed versus flexible distinction is what the exam tests: a fixed budget compares performance at the planned activity level, while a flexible budget is restated at actual activity, and only then does a variance mean anything."
+   },
+   {
+    "t": "p",
+    "x": "Responsibility centres escalate from cost, to revenue, to profit, to investment. The higher the level, the closer the decision sits to capital allocation and the greater the behavioural risk: a profit centre manager may reject a profitable investment because it dilutes the current ratio."
+   },
+   {
+    "t": "note",
+    "x": "Residual income equals operating profit less capital employed times the required rate. It fixes the ROI flaw by rewarding investments that add wealth even when they lower the percentage."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Centre type",
+    "c": [
+     {
+      "t": "Cost centre",
+      "c": [
+       {
+        "t": "Cost variances only"
+       },
+       {
+        "t": "Standard cost as the benchmark"
+       }
+      ]
+     },
+     {
+      "t": "Profit centre",
+      "c": [
+       {
+        "t": "Contribution and operating profit"
+       }
+      ]
+     },
+     {
+      "t": "Investment centre",
+      "c": [
+       {
+        "t": "ROI = operating profit ÷ capital employed"
+       },
+       {
+        "t": "RI = profit − capital employed × required rate"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Transfer pricing",
+    "c": [
+     {
+      "t": "Market price where a competitive market exists"
+     },
+     {
+      "t": "Cost plus a margin"
+     },
+     {
+      "t": "Variable cost plus opportunity cost"
+     },
+     {
+      "t": "Negotiated"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Restate the budget at actual activity: variable costs flex with units, fixed costs do not.",
+     "Split each variance into price and quantity, and attribute responsibility correctly between purchasing and production.",
+     "For overheads, compute the total variance then split it into spending and efficiency or capacity variances.",
+     "Assess a cost centre against the standard cost of units actually produced, not planned units.",
+     "For an investment centre, compute ROI and RI, and judge which drives goal congruence.",
+     "For transfer pricing, start from market price where available; otherwise variable cost plus opportunity cost of scarce capacity.",
+     "Evaluate the internal versus external sale decision; spare capacity changes the answer entirely.",
+     "Review performance measures for the behaviour they reward; a revenue-only measure invites selling at any price."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — flexible budget. Fixed budget: 10,000 units, variable 6 per unit (60,000), fixed 40,000. Actual: 12,000 units, variable 74,000, fixed 41,000. The flexible budget is 72,000 plus 40,000, or 112,000, so the total variance is 3,000 adverse, of which 2,000 variable and 1,000 fixed."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — ROI and RI. Operating profit 300,000 on capital employed of 2,000,000 gives ROI of 15%. With a required return of 12%, RI is 60,000. A new investment of 500,000 earning 70,000 (14%) lowers ROI to 14.8% but raises RI to 70,000, so an RI-assessed manager accepts it."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — transfer price. Division A produces at variable cost 40 and sells externally at 70 with full capacity. Division B wants 10,000 units internally. The opportunity cost is 30, so the minimum transfer price is 70. With spare capacity the opportunity cost is nil and the floor is 40."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Comparing actuals with a fixed budget at a different activity level.",
+     "Charging a price variance to the production manager instead of purchasing.",
+     "Judging an investment centre on ROI alone where RI would give a better decision.",
+     "Transferring at variable cost alone when external sales are lost.",
+     "Confusing spending and efficiency variances for overheads.",
+     "Assuming market price is appropriate where no competitive market exists."
+    ]
+   }
+  ]
+ }
+}

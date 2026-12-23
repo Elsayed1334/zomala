@@ -1,0 +1,216 @@
+{
+ "slug": "aud-risk",
+ "subj": "aud",
+ "id": "ISA 315 / 330",
+ "ar_title": "تقييم المخاطر والاستجابة لها: من فهم المنشأة إلى إجراءات المراجعة",
+ "en_title": "Risk assessment and responses: from understanding the entity to audit procedures",
+ "ar_sub": "مخاطر جوهرية، تأكيدات، ومصفوفة تربط كل خطر بإجراء",
+ "en_sub": "Significant risks, assertions, and the matrix that ties each risk to a procedure",
+ "ar_full": "تقييم مخاطر التحريف الجوهري والاستجابة لها (ISA 315 وISA 330)",
+ "en_full": "Identifying and assessing risks of material misstatement and responding to them (ISA 315 and ISA 330)",
+ "ar_desc": "شرح ISA 315 وISA 330 لزمالة SOCPA: فهم المنشأة وبيئتها والرقابة الداخلية، مخاطر على مستوى القوائم وعلى مستوى التأكيدات، المخاطر الجوهرية، ثم الاستجابة بإجراءات إلزامية وإجراءات إضافية مرتبطة بالتأكيدات، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "المراجعة الحديثة مبنية على المخاطر: لا تفحص كل شيء، بل افحص ما يمكن أن يخطئ. لهذا يبدأ كل شيء بـISA 315 — فهم المنشأة وبيئتها ونظام رقابتها الداخلية — لتنتهي بمخاطر محددة قابلة للاختبار، ثم ISA 330 يترجم كل خطر إلى إجراء ملموس. بدون هذه السلسلة تصبح المراجعة قائمة إجراءات بلا مبرر."
+   },
+   {
+    "t": "p",
+    "x": "الخطر يُقاس بخطوتين: هل يمكن أن يحدث تحريف (احتمالية)؟ وإذا حدث، ما حجمه (أثر)؟ الخطر الجوهري هو ما يقترب من الحد الأعلى للاحتمالية والأثر معًا. والمراجع لا يقيّم الخطر ليكتب تقريرًا، بل ليقرر: كم دليلًا أحتاج، وأين أبحث، ومتى أبحث."
+   },
+   {
+    "t": "note",
+    "x": "ISA 315 (المعدل) شدّد على فهم نظام الرقابة الداخلية بخمسة مكونات: بيئة الرقابة، عملية تقييم المخاطر، نظام المعلومات والاتصال، الأنشطة الرقابية، والمتابعة. ولم يعد يكفي «فهم ضعيف» للرقابة."
+   }
+  ],
+  "tree": [
+   {
+    "t": "تقييم الخطر",
+    "c": [
+     {
+      "t": "على مستوى القوائم المالية",
+      "c": [
+       {
+        "t": "خطر عام يمس كل الحسابات (مثل ضعف الإدارة العليا أو ضغط تحقيق الأرباح)"
+       }
+      ]
+     },
+     {
+      "t": "على مستوى التأكيدات",
+      "c": [
+       {
+        "t": "تأكيدات المعاملات والأحداث: الحدوث، الاكتمال، الدقة، القطع، التصنيف"
+       },
+       {
+        "t": "تأكيدات الأرصدة: الوجود، الحقوق والالتزامات، الاكتمال، التقييم والتخصيص"
+       },
+       {
+        "t": "تأكيدات العرض والإفصاح: الحدوث والحقوق، الاكتمال، التصنيف والفهم، الدقة والتقييم"
+       }
+      ]
+     },
+     {
+      "t": "مخاطر جوهرية إلزاميًا",
+      "c": [
+       {
+        "t": "الاعتراف بالإيراد (افتراض تحريف — قابل للدحض)"
+       },
+       {
+        "t": "المعاملات مع أطراف ذات علاقة غير معتادة"
+       },
+       {
+        "t": "التقديرات المحاسبية عالية عدم التأكد"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "اجمع الفهم: إجراءات تحليلية مبدئية، استفسارات الإدارة، ملاحظة العمليات، مراجعة مستندات — لا تعتمد على استفسار واحد.",
+     "افهم الصناعة واللوائح: هل هناك تنظيم يفرض عقوبات أو قيودًا؟ هل الطلب موسمي؟ هل التمويل يعتمد على تحقيق أرقام معينة؟",
+     "افهم نظام المعلومات: كيف تُبدأ المعاملة وتُسجل وتُعالج وتُبلّغ؟ أين نقاط الضعف في تدفق المعلومات؟",
+     "قيّم الأنشطة الرقابية: هل توجد رقابة تصميمية على كل تأكيد جوهري؟ ومن ينفذها؟ وهل هناك فصل مهام؟",
+     "حدّد المخاطر: صياغتها يجب أن تكون محددة (حساب + تأكيد + سبب) لا عامة مثل «خطر في المخزون».",
+     "صنّف: خطر جوهري؟ خطر يستلزم مراجعة رقابية؟ خطر يتطلب إجراءات جوهرية فقط؟",
+     "صمّم الاستجابة (ISA 330): إجراءات إلزامية دائمًا (إجراءات تقييم الخطر، الاستفسارات عن التقاضي، والإجراءات التحليلية عند الإقفال)، ثم إجراءات إضافية لكل تأكيد: اختبارات تفصيلية أو إجراءات تحليلية جوهرية.",
+     "للمخاطر الجوهرية: إجراءات جوهرية إلزامية بغض النظر عن فعالية الرقابة، ومراجعة بشرية إضافية (توقعات، سيناريوهات، آراء خبراء).",
+     "وثّق الربط: مصفوفة (خطر ← تأكيد ← إجراء ← دليل متوقع ← نتيجة). المراجع الذي لا يستطيع إثبات هذا الربط لا يستطيع الدفاع عن رأيه."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — الاعتراف بالإيراد. شركة برمجيات تبيع تراخيص مع دعم لثلاث سنوات. الخطر: تقسيم الإيراد وتوقيت الاعتراف (IFRS 15). التأكيدات: الحدوث والدقة والقطع. الإجراءات: عينة من العقود لفحص التزامات الأداء، اختبار تحليلي لنسبة الإيراد المؤجل إلى المبيعات عبر السنوات، ومصادقات لثلاثة عملاء كبار، وفحص إشعارات الدائن بعد نهاية السنة (cut-off)."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — مخزون بطيء الحركة. الخطر: تقييم المخزون (IAS 2 — الأقل بين التكلفة والقيمة القابلة للتحقق). الإجراء: تقرير أعمار المخزون، مقارنة التكلفة بسعر البيع بعد نهاية السنة، وفحص حركة الأصناف بعد التاريخ، ومناقشة الافتراضات مع الإدارة."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — خطر الغش في المبيعات. افتراض التحريف في الاعتراف بالإيراد يعني أن على المراجع أن يقيّم ما إذا كانت هناك مخاطر غش مرتبطة به (إيراد مبالغ فيه قبل نهاية الفترة). الإجراء: فحص قيود اليومية غير المعتادة قرب نهاية السنة، وتحليل الإيراد شهريًا مقابل التدفق النقدي، ومقابلة مردودات المبيعات بعد التاريخ."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاكتفاء بوصف الخطر دون ربطه بتأكيد محدد — سؤال الامتحان يطلب التأكيد والإجراء معًا.",
+     "الاعتماد على الاستفسارات فقط لفهم الرقابة الداخلية، بلا ملاحظة أو فحص مستندات.",
+     "افتراض أن الرقابة الفعالة تُلغي الإجراءات الجوهرية — لا تُلغيها أبدًا، تُقلّلها فقط.",
+     "نسيان أن اختبار الضوابط لا يُغني عن اختبار الأرصدة في المخاطر الجوهرية.",
+     "اعتبار «الاعتراف بالإيراد» خطرًا فقط عند وجود مؤشر — ISA 240 يجعله افتراضًا قابلًا للدحض، ودحضه يحتاج مبررًا موثقًا.",
+     "الخلط بين المخاطر على مستوى القوائم (عامة) والمخاطر على مستوى التأكيد (محددة) في الإجابة."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Modern auditing is risk based: you do not test everything, you test what can be wrong. ISA 315 starts with understanding the entity, its environment and its system of internal control, ending in specific testable risks; ISA 330 turns each risk into a concrete procedure. Without that chain the audit is a checklist without a reason."
+   },
+   {
+    "t": "p",
+    "x": "Risk has two dimensions: could a misstatement occur (likelihood), and how large would it be (magnitude)? A significant risk sits near the top of both. The auditor does not assess risk to write a report, but to decide how much evidence, where, and when."
+   },
+   {
+    "t": "note",
+    "x": "Revised ISA 315 requires understanding all five components of internal control: control environment, risk assessment process, information system and communication, control activities, and monitoring. A shallow understanding is no longer enough."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Risk assessment",
+    "c": [
+     {
+      "t": "Financial statement level",
+      "c": [
+       {
+        "t": "Pervasive risk affecting many accounts, such as weak tone at the top or pressure to hit earnings"
+       }
+      ]
+     },
+     {
+      "t": "Assertion level",
+      "c": [
+       {
+        "t": "Classes of transactions: occurrence, completeness, accuracy, cut-off, classification"
+       },
+       {
+        "t": "Account balances: existence, rights and obligations, completeness, valuation and allocation"
+       },
+       {
+        "t": "Presentation and disclosure: occurrence and rights, completeness, classification and understandability, accuracy and valuation"
+       }
+      ]
+     },
+     {
+      "t": "Risks always treated as significant",
+      "c": [
+       {
+        "t": "Revenue recognition — a rebuttable presumption"
+       },
+       {
+        "t": "Non-routine related party transactions"
+       },
+       {
+        "t": "Accounting estimates with high estimation uncertainty"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Gather understanding: preliminary analytical procedures, management enquiry, observation of operations, inspection of documents. Enquiry alone is never enough.",
+     "Understand the industry and regulation: penalties, licensing, seasonality, financing covenants that depend on reported numbers.",
+     "Understand the information system: how transactions are initiated, recorded, processed and reported, and where the flow breaks.",
+     "Assess control activities: is there a designed control for each significant assertion, who performs it, and is there segregation of duties?",
+     "State risks precisely: account plus assertion plus reason, not a vague category such as inventory risk.",
+     "Classify each risk: significant, requiring control testing, or substantive-only.",
+     "Design responses under ISA 330: mandatory procedures (risk assessment procedures, enquiry about litigation, closing analytical procedures) plus further procedures per assertion — tests of detail or substantive analytics.",
+     "For significant risks: substantive procedures are mandatory regardless of controls, with additional senior review and challenge of assumptions.",
+     "Document the matrix: risk to assertion to procedure to expected evidence to conclusion. An auditor who cannot show that chain cannot defend the opinion."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — revenue recognition. A software company sells licences with three years of support. Risk: allocation and timing under IFRS 15. Assertions: occurrence, accuracy, cut-off. Procedures: sample contracts for performance obligations, analytics on the ratio of deferred revenue to sales over time, confirmations from three large customers, and inspection of post year-end credit notes."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — slow-moving inventory. Risk: valuation at the lower of cost and net realisable value. Procedures: ageing report, comparison of cost to post year-end selling prices, post year-end movement analysis, and challenge of management assumptions."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — fraud risk in sales. The revenue presumption means the auditor assesses whether fraud risk exists, typically revenue recorded before period end. Procedures: test unusual journal entries near year end, analyse monthly revenue against cash receipts, and inspect post year-end returns."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Describing a risk without linking it to an assertion — exam answers need both.",
+     "Relying on enquiry alone to understand internal control, with no observation or inspection.",
+     "Assuming effective controls remove substantive procedures — they reduce, never replace them.",
+     "Forgetting that control testing does not substitute for substantive testing of significant risks.",
+     "Treating revenue recognition as risky only when a red flag exists — it is a rebuttable presumption and rebuttal must be documented.",
+     "Confusing financial statement level risks with assertion level risks in the answer."
+    ]
+   }
+  ]
+ }
+}

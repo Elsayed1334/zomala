@@ -1,0 +1,232 @@
+{
+ "slug": "fin-leases",
+ "subj": "fin",
+ "id": "IFRS 16",
+ "ar_title": "عقود الإيجار: أصل حق الاستخدام والالتزام الإيجاري",
+ "en_title": "Leases: the right-of-use asset and the lease liability",
+ "ar_sub": "نموذج واحد للمستأجر، الاستثناءات، إعادة القياس، والبيع وإعادة الاستئجار",
+ "en_sub": "A single lessee model, the exemptions, remeasurement, and sale and leaseback",
+ "ar_full": "عقود الإيجار وفق IFRS 16 (المستأجر — المؤجر — البيع وإعادة الاستئجار)",
+ "en_full": "Leases under IFRS 16 (lessee, lessor, sale and leaseback)",
+ "ar_desc": "شرح IFRS 16 لزمالة SOCPA: تعريف العقد الإيجاري وحق السيطرة، قياس الالتزام وأصل حق الاستخدام، استثناءات قصيرة الأجل والأصل منخفض القيمة، إعادة القياس، التمييز عن عقد الخدمة، والبيع وإعادة الاستئجار بأمثلة محلولة.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "قبل 2019 كان المستأجر يخفي أغلب عقود الإيجار خارج قائمته (إيجار تشغيلي)، فكانت الشركات المثقلة بالإيجار تبدو أقل مديونية مما هي. IFRS 16 أغلق الباب: كل عقد إيجار يُثبت في الميزانية كأصل (حق استخدام) والتزام (القيمة الحالية للدفوعات). المستأجر لم يعد يسأل «تشغيلي أم تمويلي؟»، بل سؤال واحد: هل العقد إيجار أم عقد خدمة؟"
+   },
+   {
+    "t": "p",
+    "x": "العقد إيجار إذا منح حق السيطرة على استخدام أصل محدد لمدة مقابل مقابل مالي. والسيطرة تعني ثلاثة معًا: الحق في الحصول على المنافع من الاستخدام، والحق في توجيه الاستخدام، والحق في تغيير من يوجّه وكيف. غياب أي عنصر ينقل العقد إلى خدمة تُحمّل كمصروف."
+   },
+   {
+    "t": "note",
+    "x": "المؤجر لم يتغيّر كثيرًا: يبقى التصنيف تمويلي/تشغيلي وفق مخاطر ومنافع الملكية. لكن المستأجر تغيّر كليًا: نموذج واحد بلا تصنيف."
+   }
+  ],
+  "tree": [
+   {
+    "t": "هل العقد يحتوي إيجارًا؟",
+    "c": [
+     {
+      "t": "أصل محدد + حق الاستخدام + مقابل",
+      "c": [
+       {
+        "t": "نعم — عقد إيجار",
+        "c": [
+         {
+          "t": "استثناءات اختيارية: مدة ≤ 12 شهرًا بلا خيار شراء / أصل منخفض القيمة",
+          "c": [
+           {
+            "t": "مصروف بالقسط الثابت"
+           }
+          ]
+         },
+         {
+          "t": "غير مستثنى",
+          "c": [
+           {
+            "t": "الالتزام = القيمة الحالية للدفوعات بمعدل الإيجار الضمني أو معدل الاقتراض الإضافي"
+           },
+           {
+            "t": "الأصل = الالتزام + دفعات مقدمة + تكاليف أولية مباشرة + تكاليف الترميم − حوافز"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "لا — عقد خدمة",
+        "c": [
+         {
+          "t": "مصروف عند استلام الخدمة"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد الأصول: هل الأصل محدد صراحة أو ضمنيًا؟ طاقة استيعابية أو جزء مادي محدد يكفي.",
+     "حدّد مدة الإيجار: من تاريخ الإتاحة إلى نهاية غير القابلة للإلغاء، مع فترة التجديد أو الإنهاء إذا كان من المؤكد اقتصاديًا ممارستها.",
+     "اجمع الدفوعات: ثابتة، ومتغيّرة على مؤشر، ومبالغ مضمونة متبقية القيمة، وسعر خيار الشراء المتوقع ممارسته، وغرامات الإنهاء.",
+     "اختر معدل الخصم: معدل الإيجار الضمني إن أمكن تحديده، وإلا معدل الاقتراض الإضافي (IBR) — وهو الأكثر استخدامًا في الامتحان.",
+     "قِس الأصل: الالتزام + دفعات مقدمة + تكاليف مباشرة أولية + تقدير تكاليف الترميم − الحوافز المستلمة.",
+     "لاحقًا: استهلك الأصل على مدة الإيجار (أو العمر الإنتاجي إن كان هناك نقل ملكية)، واحتسب الفائدة على الالتزام بالمعدل نفسه، وسدد الدفعات.",
+     "أعد القياس عند: تغيّر مدة الإيجار، تغيّر تقييم خيار الشراء، تغيّر مبالغ مضمونة متبقية القيمة، أو تغيّر مؤشر تُبنى عليه الدفعات.",
+     "للمؤجر التمويلي: أخرج الأصل وأثبت صافي استثمار = القيمة الحالية للدفوعات + القيمة المتبقية غير المضمونة، وأثبت الإيراد التمويلي."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "الدفعات المتغيّرة غير المبنية على مؤشر (مثل نسبة من المبيعات) لا تدخل في الالتزام — تُحمّل كمصروف عند حدوثها."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — إيجار بسيط. عقد 4 سنوات، دفعة سنوية 100,000 في نهاية كل سنة، معدل الاقتراض الإضافي 8%. القيمة الحالية = 100,000 × معامل القيمة الحالية لدفعات منتظمة 4 سنوات بـ8% (3.3121) = 331,210. الالتزام 331,210 والأصل 331,210 (بلا تكاليف أخرى). السنة الأولى: إهلاك 82,803، فائدة 26,497، دفعة 100,000 → رصيد الالتزام 257,707. لاحظ أن المصروف السنوي (إهلاك + فائدة ≈ 109,300) أعلى من الدفعة في البداية وأقل في النهاية — نمط «أمامي التحميل»."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — استثناء قصير الأجل. عقد 10 أشهر بلا خيار شراء، دفعة شهرية 5,000. يجوز اختيار الاستثناء: مصروف 5,000 شهريًا بدل إثبات أصل والتزام. القرار يُتخذ لكل فئة أصول متشابهة، لا لكل عقد منفرد."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — إعادة قياس. في مثال 1، بعد سنتين قررت المنشأة ممارسة خيار التجديد لسنتين إضافيتين بدفعة 110,000 سنويًا. يُعاد قياس الالتزام بالقيمة الحالية للدفعات المتبقية (سنتان أصليتان + سنتان جديدتان) بالمعدل الأصلي، ويُسوّى الفرق في أصل حق الاستخدام دون أثره في الأرباح والخسائر."
+   },
+   {
+    "t": "p",
+    "x": "مثال 4 — البيع وإعادة الاستئجار. بيع أصل بقيمة دفترية 800,000 مقابل 1,000,000 ثم استئجاره لمدة 5 سنوات. إذا كان البيع معاملة حقيقية (تتوافق مع IFRS 15)، يُثبت ربح بمقدار الحق المحتفظ به فقط: نسبة حق الاستخدام المحتفظ به من القيمة العادلة. البيع غير الحقيقي لا يُثبت ربحًا، بل يُعامل كتمويل."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "احتساب الإهلاك على العمر الإنتاجي دائمًا — القاعدة مدة الإيجار، إلا عند نقل الملكية أو وجود خيار شراء مؤكد.",
+     "إدخال الدفعات المتغيّرة غير المؤشرة في الالتزام.",
+     "استخدام معدل الاقتراض الإضافي للمنشأة بدلًا من المعدل الخاص بالعقد عند وجود ضمانات مختلفة.",
+     "إغفال تكاليف الترميم في قياس الأصل — تُضاف ويُقابلها مخصص.",
+     "معاملة البيع وإعادة الاستئجار كبيع كامل مع ربح كامل — الربح يُثبت بحدود الحق المحتفظ به.",
+     "الخلط بين استثناء الأصل منخفض القيمة (يُقاس بالقيمة المطلقة لا نسبيًا لحجم المنشأة) واستثناء قصير الأجل."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Before 2019 lessees kept most leases off balance sheet, so lease-heavy companies looked less leveraged than they were. IFRS 16 closed that: every lease is recognised as a right-of-use asset and a lease liability measured at the present value of payments. The lessee no longer asks operating or finance; it asks one question: is this a lease or a service contract?"
+   },
+   {
+    "t": "p",
+    "x": "A contract is a lease if it conveys the right to control the use of an identified asset for a period in exchange for consideration. Control needs all three: the right to obtain substantially all the economic benefits, the right to direct the use, and the right to change who directs and how. Missing any element makes it a service."
+   },
+   {
+    "t": "note",
+    "x": "Lessor accounting is largely unchanged: finance versus operating still turns on risks and rewards of ownership. Lessee accounting changed completely: one model, no classification."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Does the contract contain a lease?",
+    "c": [
+     {
+      "t": "Identified asset + right to control + consideration",
+      "c": [
+       {
+        "t": "Yes — a lease",
+        "c": [
+         {
+          "t": "Optional exemptions: 12 months or less without a purchase option, or a low-value asset",
+          "c": [
+           {
+            "t": "Expense on a straight-line basis"
+           }
+          ]
+         },
+         {
+          "t": "Not exempt",
+          "c": [
+           {
+            "t": "Liability = present value of payments at the implicit rate or the incremental borrowing rate"
+           },
+           {
+            "t": "Asset = liability + prepayments + initial direct costs + restoration costs − incentives"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "No — a service contract",
+        "c": [
+         {
+          "t": "Expense as the service is received"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Identify the asset: explicitly or implicitly specified, including a capacity portion of a larger asset.",
+     "Determine the lease term: from the commencement date through the non-cancellable period, plus extension or termination options the lessee is reasonably certain to exercise.",
+     "Build the payment schedule: fixed payments, index-linked variable payments, residual value guarantees, the purchase option price expected to be paid, and termination penalties.",
+     "Choose the discount rate: the interest rate implicit in the lease if determinable, otherwise the incremental borrowing rate.",
+     "Measure the asset: liability plus prepayments, initial direct costs, restoration estimate, less incentives received.",
+     "Subsequently: depreciate over the lease term (or useful life where ownership transfers), accrue interest on the liability at the same rate, and reduce it by payments.",
+     "Remeasure on a change in lease term, a change in the purchase option assessment, a change in residual value guarantees, or a change in the index the payments depend on.",
+     "For a finance lessor: derecognise the asset, recognise the net investment (present value of payments plus unguaranteed residual), and recognise finance income."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "Variable payments not linked to an index (for example a share of sales) stay outside the liability and are expensed when incurred."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — a simple lease. Four years, 100,000 payable annually in arrears, incremental borrowing rate 8%. Present value = 100,000 × 3.3121 = 331,210. The liability and the right-of-use asset are both 331,210. Year one: depreciation 82,803, interest 26,497, payment 100,000, closing liability 257,707. Total annual charge (depreciation plus interest, about 109,300) exceeds the cash payment early and falls later — front-loaded."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — short-term exemption. A 10-month contract with no purchase option at 5,000 monthly. The exemption may be elected and 5,000 is expensed monthly. The election is made by class of underlying asset, not contract by contract."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — remeasurement. In example 1, after two years the entity exercises a two-year extension at 110,000 a year. The liability is remeasured at the original discount rate on the remaining payments and the difference adjusts the right-of-use asset with no profit or loss effect."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — sale and leaseback. An asset with carrying amount 800,000 is sold for 1,000,000 and leased back for five years. If the transfer qualifies under IFRS 15, profit is recognised only to the extent of the rights transferred; the retained right of use is not a sale gain. A transfer that is not a sale is accounted for as financing."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Depreciating over useful life by default — the lease term governs unless ownership transfers or a purchase option is reasonably certain.",
+     "Including non-index-linked variable payments in the liability.",
+     "Using a single entity-wide borrowing rate where the lease's security and term differ.",
+     "Omitting restoration costs from the asset with a matching provision.",
+     "Treating sale and leaseback as a full sale with a full gain — only the transferred portion qualifies.",
+     "Confusing the low-value exemption (absolute, not relative to the entity) with the short-term exemption."
+    ]
+   }
+  ]
+ }
+}

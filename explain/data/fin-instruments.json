@@ -1,0 +1,262 @@
+{
+ "slug": "fin-instruments",
+ "subj": "fin",
+ "id": "IFRS 9",
+ "ar_title": "الأدوات المالية: التصنيف والقياس والخسائر الائتمانية المتوقعة",
+ "en_title": "Financial instruments: classification, measurement and expected credit losses",
+ "ar_sub": "SPPI ونموذج العمل، التكلفة المطفأة والقيمة العادلة، وثلاث مراحل للخسائر المتوقعة",
+ "en_sub": "SPPI and business model, amortised cost versus fair value, and the three ECL stages",
+ "ar_full": "الأدوات المالية وفق IFRS 9 (تصنيف وقياس — خسائر ائتمانية — تحوّط)",
+ "en_full": "Financial instruments under IFRS 9 (classification and measurement, impairment, hedging)",
+ "ar_desc": "شرح IFRS 9 لزمالة SOCPA: اختبار SPPI، نماذج العمل الثلاثة، التكلفة المطفأة بمعدل الفائدة الفعلي، إعادة التصنيف، الخسائر الائتمانية المتوقعة بمراحلها الثلاث، ومحاسبة التحوّط بأمثلة محلولة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الأداة المالية أي عقد ينشأ عنه أصل مالي لطرف والتزام مالي أو أداة ملكية للطرف الآخر. السؤال الامتحاني الأساسي دائمًا: بأي قيمة أُثبت هذا الأصل المالي بعد الاعتراف الأولي؟ وIFRS 9 يجيب بقرارين متتابعين، لا باختيار حر: أولًا هل التدفقات النقدية التعاقدية مجرد أصل + فائدة (SPPI)؟ ثانيًا ما نموذج العمل الذي يُدار به الأصل؟ من اجتماع الشرطين تخرج التكلفة المطفأة، ومن انتفاء أي منهما تخرج القيمة العادلة."
+   },
+   {
+    "t": "p",
+    "x": "الفكرة التي يجب أن تستقر في الذهن: التكلفة المطفأة ليست «قيمة تاريخية»، بل قيمة تُبنى بمعدل الفائدة الفعلي (EIR) الذي يوزّع التكلفة والرسوم على عمر الأداة. والقيمة العادلة ليست «سعر السوق للحظة»، بل مخرج تقييم وفق IFRS 13. أما الخسائر الائتمانية المتوقعة فهي تحوّل جوهري: لم نعد ننتظر وقوع حدث التعثر، بل نُثبت خسارة متوقعة من اليوم الأول، وتزيد بثلاث مراحل."
+   },
+   {
+    "t": "note",
+    "x": "مصطلحات لا تختصر: SPPI = Solely Payments of Principal and Interest. EIR = Effective Interest Rate. ECL = Expected Credit Loss. SPPI يفشل مع الأدوات التي تحمل مخاطر ملكية أو سلعية أو عملات، أو التي فيها رافعة (leverage)."
+   }
+  ],
+  "tree": [
+   {
+    "t": "أصل مالي عند الاعتراف الأولي",
+    "c": [
+     {
+      "t": "هل التدفقات SPPI؟",
+      "c": [
+       {
+        "t": "نعم",
+        "c": [
+         {
+          "t": "نموذج العمل: تحصيل تعاقدي",
+          "c": [
+           {
+            "t": "التكلفة المطفأة (بعد اختبار خيار القيمة العادلة)"
+           }
+          ]
+         },
+         {
+          "t": "نموذج العمل: تحصيل وبيع",
+          "c": [
+           {
+            "t": "القيمة العادلة عبر الدخل الشامل (FVOCI) — دين"
+           }
+          ]
+         },
+         {
+          "t": "نموذج العمل: تداول/بيع",
+          "c": [
+           {
+            "t": "القيمة العادلة عبر الأرباح والخسائر (FVTPL)"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "لا",
+        "c": [
+         {
+          "t": "FVTPL إلزامًا — ما لم يكن استثمارًا في أداة ملكية غير متداولة فيُختار FVOCI بلا إعادة تدوير"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "الخسائر الائتمانية المتوقعة (للأصول بالتكلفة المطفأة وFVOCI دين)",
+      "c": [
+       {
+        "t": "المرحلة 1: لا زيادة كبيرة في المخاطر — 12 شهرًا ECL"
+       },
+       {
+        "t": "المرحلة 2: زيادة كبيرة لكن بلا دليل موضوعي — عمر الأداة ECL، والفائدة على الإجمالي"
+       },
+       {
+        "t": "المرحلة 3: متعثر — عمر الأداة ECL، والفائدة على الصافي"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "صنّف الأداة: أصل مالي، التزام مالي، أم أداة ملكية؟ (الأداة الملكية تُقاس FVTPL أو FVOCI اختياريًا، ولا تُقاس بالتكلفة المطفأة أبدًا.)",
+     "اختبر SPPI: هل التدفقات أصل وفائدة فقط؟ أي ميزة مشاركة في الأرباح أو ارتباط بأسعار سلع/أسهم = فشل الاختبار.",
+     "حدّد نموذج العمل الفعلي لا المُعلن: كيف تُدار المجموعة وكيف تُقاس الأداء وتُدفع المكافآت؟ بيع متكرر ولو نادر لأسباب جوهرية قد يعني «تحصيل وبيع».",
+     "قِس عند الاعتراف الأولي بالقيمة العادلة مضافًا تكاليف المعاملة (تُستهلك في التكلفة المطفأة، ولا تُضاف في FVTPL).",
+     "احسب EIR: المعدل الذي يخصم التدفقات التعاقدية المتوقعة إلى صافي القيمة الدفترية الأولية — يشمل الرسوم وتكاليف المعاملة والأقساط.",
+     "أثبت الإيراد بالفائدة = صافي القيمة الدفترية × EIR، ثم اطرح أي ECL، ثم أعد التقييم عند كل تاريخ تقرير.",
+     "راجع الخسائر الائتمانية المتوقعة بثلاث مراحل: انتقال من 1 إلى 2 عند زيادة كبيرة في مخاطر التعثر (مقارنة بمخاطر تاريخ الاستحقاق)، و3 عند دليل موضوعي على التعثر.",
+     "في التحوّط: وثّق العلاقة الاقتصادية والاستراتيجية، وحدّد نسبة التحوّط، وقِس عدم الفعالية وأثبتها في الأرباح والخسائر."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "إعادة التصنيف: مسموحة فقط عند تغيّر نموذج العمل، وتُطبّق من تاريخ التغيّر بأثر مستقبلي — ولا يوجد إعادة تصنيف للأدوات الملكية المختارة FVOCI."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — سند بالتكلفة المطفأة. شركة اشترت سندًا بقيمة اسمية 1,000,000 ريال، سعر شراء 950,000 ريال، عمولة 20,000 ريال، فائدة كوبون 5% سنويًا تُدفع في نهاية السنة، ويُسترد الاسمي بعد 3 سنوات. التكلفة الأولية = 970,000. EIR يُحل من: 970,000 = 50,000/1.06 + 50,000/1.06² + 1,050,000/1.06³ تقريبًا (EIR ≈ 6%). السنة الأولى: إيراد فائدة 970,000×6% = 58,200؛ نقد مستلم 50,000؛ القيمة الدفترية 978,200. لاحظ أن فرق الشراء (خصم الإصدار) يُطفأ عبر EIR لا دفعة واحدة."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — الخسائر الائتمانية المتوقعة. أرصدة مدينة 10,000,000 ريال. المرحلة 1 (80% من الأرصدة): ECL 12 شهرًا بمعدل 1% = 80,000. المرحلة 2 (15%): عمر الأداة بمعدل 6% = 90,000. المرحلة 3 (5%): متعثر بمعدل 40% = 200,000. إجمالي مخصص الخسائر = 370,000 ريال. لو انتقل رصيد من المرحلة 1 إلى 2، لا يتغيّر معدل الفائدة المحتسب، لكن الـECL يقفز من 12 شهرًا إلى عمر الأداة كاملًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — أداة ملكية. استثمار في أسهم غير متداولة بتكلفة 500,000، قيمته العادلة 620,000. لو اختارت المنشأة FVOCI: يُثبت 120,000 في الدخل الشامل ولا يُعاد تدويرها إلى الأرباح والخسائر عند البيع، وتُحوّل إلى الأرباح المدورة مباشرة."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الخلط بين «نموذج العمل» و«نية الإدارة» — IFRS 9 يرفض النية الذاتية ويعتمد كيفية إدارة الأصول فعليًا.",
+     "إضافة تكاليف المعاملة إلى أصل FVTPL — تُحمّل كمصروف فورًا، لا تُضاف.",
+     "اعتبار السندات المضمونة خارجة عن اختبار SPPI — الضمان لا يغيّر الاختبار، وإنما يخفض ECL.",
+     "احتساب الفائدة على الصافي في المرحلة 2 — على الإجمالي؛ الصافي للمرحلة 3 فقط.",
+     "إثبات الخسارة الائتمانية عند وجود دليل تعثر فقط — ECL من اليوم الأول إلزاميًا.",
+     "نسيان أن FVOCI للدين يُعاد تدويرها (recycling) بينما FVOCI للملكية لا يُعاد تدويرها — سؤال متكرر."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "A financial instrument is any contract that gives rise to a financial asset for one party and a financial liability or equity instrument for another. The exam question is always the same: at what amount is the financial asset carried after initial recognition? IFRS 9 answers with two sequential tests, not a free choice: are the contractual cash flows solely payments of principal and interest (SPPI), and what is the business model in which the asset is held? Both tests met gives amortised cost; failing either gives fair value."
+   },
+   {
+    "t": "p",
+    "x": "Two ideas must settle firmly. Amortised cost is not historical cost: it is built with the effective interest rate that spreads fees and transaction costs over the instrument's life. Fair value is not a quoted price only: it is a measurement under IFRS 13. And expected credit losses are a genuine shift: no waiting for a default event, an expected loss is recognised from day one and grows across three stages."
+   },
+   {
+    "t": "note",
+    "x": "Terms not to abbreviate away: SPPI (solely payments of principal and interest), EIR (effective interest rate), ECL (expected credit loss). SPPI fails for instruments with equity, commodity or currency exposure, or with leverage."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Financial asset at initial recognition",
+    "c": [
+     {
+      "t": "Are the cash flows SPPI?",
+      "c": [
+       {
+        "t": "Yes",
+        "c": [
+         {
+          "t": "Business model: hold to collect",
+          "c": [
+           {
+            "t": "Amortised cost (subject to the fair value option)"
+           }
+          ]
+         },
+         {
+          "t": "Business model: hold to collect and sell",
+          "c": [
+           {
+            "t": "FVOCI — debt"
+           }
+          ]
+         },
+         {
+          "t": "Business model: trading",
+          "c": [
+           {
+            "t": "FVTPL"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "t": "No",
+        "c": [
+         {
+          "t": "FVTPL — unless an equity investment not held for trading, where FVOCI is an irrevocable option with no recycling"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "Expected credit losses (amortised cost and FVOCI debt)",
+      "c": [
+       {
+        "t": "Stage 1: no significant increase — 12-month ECL"
+       },
+       {
+        "t": "Stage 2: significant increase, no objective evidence — lifetime ECL, interest on gross"
+       },
+       {
+        "t": "Stage 3: credit-impaired — lifetime ECL, interest on net"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Classify: financial asset, financial liability, or equity instrument? Equity instruments are never measured at amortised cost.",
+     "Run the SPPI test: principal and interest only. Any participation feature or commodity/equity link fails it.",
+     "Identify the actual business model: how the portfolio is managed, how performance is measured and rewarded.",
+     "Measure initially at fair value plus transaction costs for amortised cost and FVOCI; transaction costs are expensed for FVTPL.",
+     "Compute the EIR from expected contractual cash flows against the initial carrying amount, including fees and premiums.",
+     "Recognise interest income at carrying amount × EIR, deduct ECL, and remeasure at each reporting date.",
+     "Track ECL stages: move to stage 2 on a significant increase in credit risk relative to origination, to stage 3 on objective evidence of impairment.",
+     "For hedging: document the economic relationship, set the hedge ratio, measure ineffectiveness and recognise it in profit or loss."
+    ]
+   },
+   {
+    "t": "note",
+    "x": "Reclassification is permitted only when the business model changes, applied prospectively from that date. Equity instruments designated at FVOCI can never be reclassified."
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — bond at amortised cost. Face value 1,000,000, purchased at 950,000, transaction costs 20,000, 5% coupon paid annually, redeemed at par in three years. Initial carrying amount 970,000. The EIR solves 970,000 = 50,000/1.06 + 50,000/1.06² + 1,050,000/1.06³, roughly 6%. Year one: interest income 58,200, cash 50,000, closing carrying amount 978,200. The discount is amortised through the EIR, not recognised at once."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — expected credit losses. Trade receivables of 10,000,000. Stage 1 (80%): 12-month ECL at 1% = 80,000. Stage 2 (15%): lifetime ECL at 6% = 90,000. Stage 3 (5%): impaired at 40% = 200,000. Total loss allowance 370,000. When a balance moves from stage 1 to stage 2 the interest rate does not change, but the loss allowance jumps from 12 months to lifetime."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — equity instrument. Investment in unlisted shares costing 500,000, fair value 620,000. Under the FVOCI election the 120,000 goes to other comprehensive income and is never recycled to profit or loss; on disposal it transfers within equity."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Confusing business model with management intent — IFRS 9 looks at how assets are actually managed.",
+     "Adding transaction costs to an FVTPL asset — they are expensed immediately.",
+     "Treating collateralised bonds as outside the SPPI test — collateral does not change the test, it lowers ECL.",
+     "Calculating interest on the net amount in stage 2 — gross in stages 1 and 2, net only in stage 3.",
+     "Recognising impairment only when default evidence exists — ECL applies from day one.",
+     "Forgetting that FVOCI debt recycles on disposal while FVOCI equity never does — a recurring exam point."
+    ]
+   }
+  ]
+ }
+}

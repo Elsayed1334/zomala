@@ -90,8 +90,16 @@ def split(subj):
         assert card.endswith('</div>')
         card = card[:-6] + credit + '</div>'
         page = head + nav + card + suffix
+        # تصحيح المسارات النسبية: الصفحات بقت جوه explain/<subj>/ فكل رابط للموقع لازم يطلع مستويين
+        def fixrel(m):
+            u = m.group(2)
+            if (not u) or u.startswith(('http', '#', '/', 'mailto:', 'data:', '../')) or re.match(r'ch\d\d\.html$', u) or u.startswith('index.html'):
+                return m.group(0)
+            return m.group(1) + '../../' + u + m.group(3)
+        page = re.sub(r'(href=")([^"]*)(")', fixrel, page)
+        page = re.sub(r'(src=")([^"]*)(")', fixrel, page)
         page = re.sub(r'<title[^>]*>.*?</title>', '<title>%s — %s | إتقان SOCPA</title>' % (html.escape(title[:90]), SUBJ.get(subj, subj)), page, count=1, flags=re.S)
-        page = page.replace('</head>', '<style>@media print{.card:not(.chaptercard){display:none!important}.chaptercard{box-shadow:none;border:none;margin:0}.noprint,nav,header,footer,#zcd,main>h1,main>p,.chip,.btn{display:none!important}.printfoot{display:block!important}}</style></head>', 1)
+        page = page.replace('</head>', '<style>@media print{body>*:not(main){display:none!important}main>*:not(.chaptercard){display:none!important}.chaptercard{box-shadow:none;border:none;margin:0}.noprint,.chip,.btn{display:none!important}.printfoot{display:block!important}}</style></head>', 1)
         fn = os.path.join(outdir, 'ch%02d.html' % num)
         open(fn, 'w', encoding='utf-8').write(page)
         made.append({'n': num, 'title': title, 'file': '%s/ch%02d.html' % (subj, num)})

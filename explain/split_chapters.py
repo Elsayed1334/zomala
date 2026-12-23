@@ -98,6 +98,11 @@ def split(subj):
             return m.group(1) + '../../' + u + m.group(3)
         page = re.sub(r'(href=")([^"]*)(")', fixrel, page)
         page = re.sub(r'(src=")([^"]*)(")', fixrel, page)
+        # تثبيت اللغة العربية في صفحة الفصل (الموقع بيبدّل اللغة حسب المتصفح، والـPDF بيتولد إنجليزي)
+        force = ('<script>(function(){function f(){document.documentElement.lang=\'ar\';document.documentElement.dir=\'rtl\';}'
+                 'f();document.addEventListener("DOMContentLoaded",f);window.addEventListener("load",f);'
+                 'setTimeout(f,200);setTimeout(f,900);})();</script>')
+        page = page.replace('</body>', force + '</body>', 1)
         page = re.sub(r'<title[^>]*>.*?</title>', '<title>%s — %s | إتقان SOCPA</title>' % (html.escape(title[:90]), SUBJ.get(subj, subj)), page, count=1, flags=re.S)
         page = page.replace('</head>', '<style>@media print{body>*:not(main){display:none!important}main>*:not(.chaptercard){display:none!important}.chaptercard{box-shadow:none;border:none;margin:0}.noprint,.chip,.btn{display:none!important}.printfoot{display:block!important}}</style></head>', 1)
         fn = os.path.join(outdir, 'ch%02d.html' % num)

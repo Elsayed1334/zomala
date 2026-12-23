@@ -1,0 +1,260 @@
+{
+ "slug": "aud-ethics",
+ "subj": "aud",
+ "id": "ISA 220 / IESBA",
+ "ar_title": "جودة المراجعة وأخلاقيات المهنة والاستقلال",
+ "en_title": "Audit quality, professional ethics and independence",
+ "ar_sub": "التهديدات الخمسة، والحواجز، ومراجعة الجودة للارتباط",
+ "en_sub": "The five threats, safeguards, and engagement quality review",
+ "ar_full": "إدارة الجودة والاستقلال وأخلاقيات المهنة (ISA 220 وميثاق IESBA)",
+ "en_full": "Quality management, independence and ethics (ISA 220 and the IESBA Code)",
+ "ar_desc": "شرح ISA 220 وميثاق السلوك لزمالة SOCPA: مبادئ السلوك الخمسة، التهديدات للاستقلال والحواجز، قبول العميل والارتباط، مراجعة الجودة، والخدمات المحظورة، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "الاستقلال ليس شعورًا، بل حالة قابلة للاختبار: استقلال العقل (الحكم الموضوعي) واستقلال المظهر (ألا يبدو للغير أنه تابع). والميثاق لا يحرّم كل علاقة، بل يفرض تحليلًا: ما التهديد؟ ما مستواه؟ هل يمكن خفضه بحاجز؟ وهل يبقى عند مستوى مقبول؟"
+   },
+   {
+    "t": "p",
+    "x": "والجودة ليست مسؤولية الشريك فقط: ISA 220 يوزّعها على الارتباط كله — قبول العميل، توجيه الفريق، الإشراف، المراجعة، والتشاور في المسائل الصعبة. ومراجعة الجودة للارتباط (EQR) إلزامية للشركات المدرجة ولا يصدر التقرير قبل إتمامها."
+   },
+   {
+    "t": "note",
+    "x": "التهديدات الخمسة: المصلحة الذاتية، مراجعة العمل الذاتي، المناصرة، الألفة، والتخويف. حفظها بلا فهم لا يكفي — الامتحان يعطيك موقفًا ويسأل: أي تهديد؟ وما الحاجز؟"
+   }
+  ],
+  "tree": [
+   {
+    "t": "تهديدات الاستقلال",
+    "c": [
+     {
+      "t": "مصلحة ذاتية",
+      "c": [
+       {
+        "t": "أتعاب معلقة كبيرة، مصلحة مالية مباشرة"
+       }
+      ]
+     },
+     {
+      "t": "مراجعة العمل الذاتي",
+      "c": [
+       {
+        "t": "تقديم خدمات محاسبية ثم مراجعتها"
+       }
+      ]
+     },
+     {
+      "t": "مناصرة",
+      "c": [
+       {
+        "t": "الدفاع عن العميل أمام جهة قضائية"
+       }
+      ]
+     },
+     {
+      "t": "ألفة",
+      "c": [
+       {
+        "t": "علاقة طويلة أو صلة قرابة"
+       }
+      ]
+     },
+     {
+      "t": "تخويف",
+      "c": [
+       {
+        "t": "ضغط لتغيير الرأي أو تهديد بإنهاء الارتباط"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "الحواجز",
+    "c": [
+     {
+      "t": "إجراءات داخلية (مراجعة جودة، فصل فريق)"
+     },
+     {
+      "t": "إجراءات تشريعية أو مهنية"
+     },
+     {
+      "t": "الانسحاب من الارتباط (الحل الأخير)"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "طبّق المبادئ الخمسة: النزاهة، الموضوعية، الكفاءة والعناية، السرية، والسلوك المهني.",
+     "قيّم كل ارتباط قبل قبوله: استقلال، كفاءة، توفر الموارد، ونزاهة الإدارة.",
+     "حدّد التهديدات المحتملة لكل خدمة غير مراجعة تُقدّم للعميل.",
+     "قيّم مستوى التهديد: جوهري أم لا؟ ثم ابحث عن حاجز يخفضه إلى مستوى مقبول.",
+     "إذا لم يوجد حاجز كافٍ: لا تُقدّم الخدمة، أو انسحب من الارتباط.",
+     "دوّر الشريك المسؤول عن الارتباط للشركات المدرجة (بعد ٥ سنوات عادةً) وراقب مدة العلاقات.",
+     "عيّن مراجع جودة للارتباط (EQR) في الشركات المدرجة، ولا تصدر التقرير قبل انتهائه.",
+     "وثّق: التهديد، الحاجز، الاستنتاج، والموافقة — بلا توثيق لا وجود للاستقلال.",
+     "أبلغ لجنة المراجعة بأي مسألة استقلال جوهرية."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — مراجعة العمل الذاتي. مكتب أعدّ القوائم المالية لعميل ثم طُلب منه مراجعتها. التهديد: مراجعة عمل ذاتي. لا يوجد حاجز كافٍ داخل المكتب (لأن الفريق نفسه). الحل: رفض المراجعة أو إعادة الإعداد لطرف آخر."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — مصلحة ذاتية. شريك يملك 5,000 سهم في عميل مدرج (غير جوهري ماليًا له). التهديد: مصلحة ذاتية. القاعدة: أي مصلحة مالية مباشرة في عميل مدرج محظورة بلا استثناء — لا حاجز يُغني عن التخلص من الأسهم."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — ألفة. شريك يراجع نفس الشركة 8 سنوات. التهديد: ألفة. الحاجز: تدوير الشريك وتقييم مستقل للجودة. ولو الشركة مدرجة فالتدوير إلزامي."
+   },
+   {
+    "t": "p",
+    "x": "مثال 4 — أتعاب. عميل يمثل 30% من إيرادات المكتب، ومتأخر السداد لأتعاب السنة الماضية. تهديدان: مصلحة ذاتية وتخويف. الحل: خطة سداد مكتوبة ومراقبة، أو الانسحاب إذا لم تُحل."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "الاكتفاء بذكر «حاجز» بلا تحديد نوع التهديد ومستواه.",
+     "اعتبار المصالح المالية غير الجوهرية مسموحة دائمًا في العملاء المدرجين.",
+     "الخلط بين استقلال العقل واستقلال المظهر.",
+     "إصدار التقرير قبل إتمام مراجعة جودة الارتباط.",
+     "تقديم خدمات ضريبية أو استشارية بلا تقييم لتهديد مراجعة العمل الذاتي.",
+     "إغفال الإبلاغ إلى لجنة المراجعة عن مسائل الاستقلال."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Independence is not a feeling; it is a testable state: independence of mind and independence in appearance. The Code does not ban every relationship; it demands an analysis. What is the threat, how significant is it, can a safeguard reduce it, and does it remain at an acceptable level?"
+   },
+   {
+    "t": "p",
+    "x": "Quality is not the engagement partner's burden alone. ISA 220 spreads it across the engagement: client acceptance, direction of the team, supervision, review, and consultation on difficult matters. Engagement quality review is mandatory for listed entities, and the report is not issued before it is complete."
+   },
+   {
+    "t": "note",
+    "x": "The five threats are self-interest, self-review, advocacy, familiarity and intimidation. Memorising them is not enough; the exam gives a scenario and asks which threat and which safeguard."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Independence threats",
+    "c": [
+     {
+      "t": "Self-interest",
+      "c": [
+       {
+        "t": "Large unpaid fees, direct financial interest"
+       }
+      ]
+     },
+     {
+      "t": "Self-review",
+      "c": [
+       {
+        "t": "Preparing the records then auditing them"
+       }
+      ]
+     },
+     {
+      "t": "Advocacy",
+      "c": [
+       {
+        "t": "Promoting the client's position before a tribunal"
+       }
+      ]
+     },
+     {
+      "t": "Familiarity",
+      "c": [
+       {
+        "t": "Long association or close personal ties"
+       }
+      ]
+     },
+     {
+      "t": "Intimidation",
+      "c": [
+       {
+        "t": "Pressure to change the opinion or threat of dismissal"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Safeguards",
+    "c": [
+     {
+      "t": "Firm-level procedures such as quality review and separate teams"
+     },
+     {
+      "t": "Professional or regulatory requirements"
+     },
+     {
+      "t": "Withdrawal from the engagement, as a last resort"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Apply the five principles: integrity, objectivity, competence and due care, confidentiality, professional behaviour.",
+     "Evaluate each engagement before acceptance: independence, competence, resources and management integrity.",
+     "Identify threats arising from every non-audit service provided to the client.",
+     "Assess whether a threat is significant, then look for a safeguard that reduces it to an acceptable level.",
+     "If no adequate safeguard exists, decline the service or withdraw from the engagement.",
+     "Rotate the engagement partner for listed entities, typically after five years, and monitor long association.",
+     "Appoint an engagement quality reviewer for listed entities and do not issue the report before completion.",
+     "Document the threat, the safeguard, the conclusion and the approval; an undocumented independence conclusion does not exist.",
+     "Communicate significant independence matters to those charged with governance."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — self-review. A firm prepares the financial statements and is then asked to audit them. The threat is self-review, and no safeguard inside the same team is sufficient; the firm declines the audit or the preparation moves elsewhere."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — self-interest. A partner holds 5,000 shares in a listed audit client, immaterial in value. Any direct financial interest in a listed client is prohibited outright; no safeguard substitutes for disposing of the shares."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — familiarity. A partner audits the same company for eight years. The threat is familiarity; safeguards are partner rotation and independent quality review, and rotation is mandatory for listed entities."
+   },
+   {
+    "t": "p",
+    "x": "Example 4 — fees. One client provides 30% of firm revenue and has unpaid prior-year fees. There are two threats, self-interest and intimidation; a written payment plan with monitoring is required, or withdrawal if unresolved."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Naming a safeguard without identifying the threat and its level.",
+     "Treating immaterial financial interests in listed clients as acceptable.",
+     "Confusing independence of mind with independence in appearance.",
+     "Issuing the report before the engagement quality review is complete.",
+     "Providing tax or advisory services without assessing self-review.",
+     "Failing to report independence matters to those charged with governance."
+    ]
+   }
+  ]
+ }
+}

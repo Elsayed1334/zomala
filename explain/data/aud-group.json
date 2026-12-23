@@ -1,0 +1,226 @@
+{
+ "slug": "aud-group",
+ "subj": "aud",
+ "id": "ISA 600 / 620",
+ "ar_title": "مراجعة المجموعات والاعتماد على خبراء ومراجعي المكونات",
+ "en_title": "Group audits, component auditors and auditor's experts",
+ "ar_sub": "من المسؤول عن الرأي، وكيف تُدار مخاطر المكوّنات",
+ "en_sub": "Who owns the opinion, and how component risk is managed",
+ "ar_full": "مراجعة القوائم المجمعة والاعتماد على الغير (ISA 600 وISA 620)",
+ "en_full": "Group audits and reliance on others (ISA 600 and ISA 620)",
+ "ar_desc": "شرح ISA 600 وISA 620 لزمالة SOCPA: مسؤولية مراجع المجموعة، تحديد المكونات المهمة، التوجيه والإشراف والتقييم، والاعتماد على خبير المراجع ومسؤوليته، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "في مراجعة المجموعة، الرأي رأي واحد: مراجع المجموعة. مراجعو المكونات ينفذون عملًا تحت توجيهه، ولا يوقّعون رأيًا على المجموعة. هذا المبدأ هو محور كل سؤال: المسؤولية لا تتوزع، لكن العمل يتوزع."
+   },
+   {
+    "t": "p",
+    "x": "والخبير (ISA 620) ليس مراجعًا: عمله في مجال تخصصه (تقييم، اكتوارية، هندسة)، والمراجع يقيّم كفايته وقدرته وموضوعيته، ويفهم افتراضاته ونتائجه، ويقرر هل يصلح كدليل مراجعة. المسؤولية عن الرأي تبقى له."
+   },
+   {
+    "t": "note",
+    "x": "المكوّن المهم: مكوّن ذو أهمية كبيرة للمجموعة (بحجمه أو بمخاطره). وفي هذه الحالة لا يكفي عمل مراجع المكوّن كما هو، بل يشارك مراجع المجموعة في تقييم المخاطر والعمل عليه."
+   }
+  ],
+  "tree": [
+   {
+    "t": "مكونات المجموعة",
+    "c": [
+     {
+      "t": "مكوّن مهم",
+      "c": [
+       {
+        "t": "مراجعة كاملة أو عمل محدد بمعرفة مراجع المجموعة"
+       },
+       {
+        "t": "مشاركة في تقييم المخاطر"
+       }
+      ]
+     },
+     {
+      "t": "مكوّن غير مهم",
+      "c": [
+       {
+        "t": "إجراءات تحليلية على مستوى المجموعة"
+       }
+      ]
+     },
+     {
+      "t": "مكوّن مكتسب حديثًا",
+      "c": [
+       {
+        "t": "تقييم إضافي للمخاطر والافتتاحيات"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "الاعتماد على الغير",
+    "c": [
+     {
+      "t": "مراجع مكوّن: تحت توجيه وإشراف وتقييم"
+     },
+     {
+      "t": "خبير المراجع: تقييم الكفاية والقدرة والموضوعية"
+     },
+     {
+      "t": "مراجع آخر غير مراجع المكوّن: إجراءات إضافية"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "افهم بنية المجموعة: أي كيانات تُجمّع، وبأي نسبة ملكية، ومن يراجعها.",
+     "حدّد المكونات المهمة كميًا (نسبة من الأصول أو الإيراد أو الربح) ونوعيًا (مخاطر محددة).",
+     "قيّم كفاءة مراجع المكوّن واستقلاله ورقابته على الجودة قبل الاعتماد عليه.",
+     "أصدر تعليمات واضحة: ما العمل المطلوب، وما الأهمية النسبية للمكوّن، وما الشكل الذي يُبلّغ به.",
+     "أشرف وشارك: مراجعة أوراق عمل مراجع المكوّن، وحضور اجتماعات إغلاق عند المخاطر العالية.",
+     "قيّم النتائج: هل التحريفات المكتشفة تتراكم إلى مستوى جوهري للمجموعة؟ وهل تُبلّغ بوضوح؟",
+     "للخبير: قيّم الكفاية (مؤهل، خبرة)، القدرة (وقت وموارد)، والموضوعية (علاقة مالية أو شخصية).",
+     "افهم منهج الخبير وافتراضاته، وقارنها بمعرفتك، ثم قرّر قبول النتائج كدليل كافٍ.",
+     "أفصح في التقرير: هل اعتمدت على مراجعي مكونات أو خبراء، ومدى هذا الاعتماد."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — مكوّن مهم. مجموعة بأصول 100 مليون، منها شركة تابعة بأصول 30 مليون (30%). تُصنّف مكوّنًا مهمًا: عمل مراجعة كاملة أو إجراءات محددة، بمشاركة مراجع المجموعة في تقييم مخاطرها."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — مكوّن غير مهم. خمس شركات صغيرة بإجمالي 4% من الأصول وبلا مخاطر نوعية: إجراءات تحليلية على المستوى المجمّع كافية، بلا مراسلة مراجعيها."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — خبير تقييم. مراجع اعتمد على خبير لتقييم عقار بنتيجة 12 مليون. الخبير معتمد ولديه خبرة، لكن افتراضاته تستخدم معدل نمو 9% سنويًا وهو أعلى بكثير من السوق. المراجع يطلب سيناريو بديلًا؛ الفرق 2 مليون جوهري، فيُطلب تعديل أو يُعتبر الدليل غير كافٍ."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "اعتبار مراجع المكوّن مسؤولًا عن رأي المجموعة.",
+     "الاعتماد على مراجع مكوّن بلا تقييم للكفاءة والاستقلال.",
+     "عدم إصدار تعليمات مكتوبة لمراجعي المكونات.",
+     "قبول عمل الخبير بلا فهم لافتراضاته.",
+     "افتراض أن المكوّن غير مهم لمجرد صغر حجمه مع وجود مخاطر نوعية.",
+     "إغفال الإفصاح عن الاعتماد على مراجعي مكونات في التقرير."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "In a group audit there is one opinion, and it belongs to the group auditor. Component auditors perform work under the group auditor's direction; they do not sign the group opinion. That principle drives every exam question: responsibility is not shared, work is."
+   },
+   {
+    "t": "p",
+    "x": "An auditor's expert is not an auditor. Their work is in their own discipline, and the auditor evaluates competence, capability and objectivity, understands the assumptions and findings, and decides whether the result is sufficient audit evidence. The opinion remains the auditor's."
+   },
+   {
+    "t": "note",
+    "x": "A significant component is one of individual financial significance to the group or with specific risks. For such components, work must go beyond the component auditor's routine, with group involvement in risk assessment."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Components",
+    "c": [
+     {
+      "t": "Significant component",
+      "c": [
+       {
+        "t": "Full audit or specified procedures with group involvement"
+       },
+       {
+        "t": "Participation in risk assessment"
+       }
+      ]
+     },
+     {
+      "t": "Non-significant component",
+      "c": [
+       {
+        "t": "Group-level analytical procedures"
+       }
+      ]
+     },
+     {
+      "t": "Newly acquired component",
+      "c": [
+       {
+        "t": "Additional work on opening balances and risk"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Reliance on others",
+    "c": [
+     {
+      "t": "Component auditor: direction, supervision and review"
+     },
+     {
+      "t": "Auditor's expert: competence, capability and objectivity"
+     },
+     {
+      "t": "Another auditor outside the group: additional procedures"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Understand the group structure: which entities are consolidated, ownership percentages, and who audits each.",
+     "Identify significant components quantitatively (assets, revenue, profit) and qualitatively (specific risks).",
+     "Assess the component auditor's competence, independence and quality control before relying on them.",
+     "Issue clear instructions: the work required, component materiality, and the reporting format.",
+     "Supervise and get involved: review component working papers and attend closing meetings for higher-risk components.",
+     "Evaluate results: do misstatements aggregate to a material group level, and are they clearly communicated?",
+     "For an expert, evaluate competence, capability and objectivity, including financial or personal relationships.",
+     "Understand the expert's method and assumptions, compare with your own knowledge, then accept or reject the findings.",
+     "Disclose in the report any reliance on component auditors or experts and its extent."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — significant component. Group assets of 100 million including a subsidiary with 30 million, or 30%, makes it significant: a full audit or specified procedures, with group involvement in its risk assessment."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — non-significant. Five small companies totalling 4% of assets with no qualitative risk call for group-level analytical procedures only, with no communication with their auditors."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — valuation expert. A property valued at 12 million by an accredited expert, but the assumptions use 9% annual growth, far above market. The auditor requests an alternative scenario; a 2 million difference is material, so an adjustment is requested or the evidence is insufficient."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Treating the component auditor as responsible for the group opinion.",
+     "Relying on a component auditor without evaluating competence and independence.",
+     "Not issuing written instructions to component auditors.",
+     "Accepting expert findings without understanding the assumptions.",
+     "Assuming a component is insignificant because it is small while qualitative risks exist.",
+     "Omitting disclosure of reliance on component auditors."
+    ]
+   }
+  ]
+ }
+}

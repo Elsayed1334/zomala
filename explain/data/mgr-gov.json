@@ -1,0 +1,236 @@
+{
+ "slug": "mgr-gov",
+ "subj": "mgr",
+ "id": "IPSAS",
+ "ar_title": "المحاسبة الحكومية: الأساس النقدي المعدل وأساس الاستحقاق",
+ "en_title": "Governmental accounting: modified cash and accrual bases",
+ "ar_sub": "موازنة البرامج، الرقابة على الاعتماد، والفرق عن محاسبة الشركات",
+ "en_sub": "Programme budgeting, appropriation control, and how it differs from business accounting",
+ "ar_full": "المحاسبة الحكومية والموازنة العامة (IPSAS)",
+ "en_full": "Governmental accounting and public budgeting (IPSAS)",
+ "ar_desc": "شرح المحاسبة الحكومية لزمالة SOCPA: خصائص الوحدة الحكومية، الأساس النقدي المعدل مقابل الاستحقاق، الاعتمادات والرقابة على الصرف، موازنة البنود مقابل موازنة البرامج والأداء، بأمثلة وأخطاء الامتحان.",
+ "ar": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "المحاسبة الحكومية ليست نسخة أصغر من محاسبة الشركات، بل هدفها مختلف: الرقابة على المال العام والالتزام بالموازنة المعتمدة، لا قياس الربح. لهذا تكون الموازنة هي المحور، والاعتماد هو الحد الذي لا يُتجاوز، والرقابة على الصرف مبدأ دستوري لا إداري فقط."
+   },
+   {
+    "t": "p",
+    "x": "الأساس المحاسبي يحدد شكل القوائم: الأساس النقدي يسجل عند القبض والدفع، والنقدي المعدل يضيف بنودًا قليلة (مثل الأصول الثابتة والالتزامات طويلة الأجل) خارج الحساب الجاري، وأساس الاستحقاق (IPSAS) يعترف بالحقوق والالتزامات عند نشوئها — فيظهر صافي أصول الحكومة لا مجرد رصيد نقدي."
+   },
+   {
+    "t": "note",
+    "x": "مصطلحات: اعتماد (appropriation) = المبلغ المصرّح به قانونًا للصرف. ارتباط (encumbrance) = التزام تعاقدي مستقبلي يُحجز من الاعتماد قبل الصرف الفعلي."
+   }
+  ],
+  "tree": [
+   {
+    "t": "الأساس المحاسبي",
+    "c": [
+     {
+      "t": "نقدي",
+      "c": [
+       {
+        "t": "قياس التدفقات النقدية فقط"
+       },
+       {
+        "t": "لا أصول ثابتة ولا مخصصات"
+       }
+      ]
+     },
+     {
+      "t": "نقدي معدل",
+      "c": [
+       {
+        "t": "تدفق نقدي + بنود محددة بالأصل"
+       },
+       {
+        "t": "أصول ثابتة تُثبت لكن لا تُستهلك عادةً"
+       }
+      ]
+     },
+     {
+      "t": "استحقاق (IPSAS)",
+      "c": [
+       {
+        "t": "أصول والتزامات كاملة"
+       },
+       {
+        "t": "إهلاك، مخصصات، وإيراد عند الاستحقاق"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "أدوات الرقابة",
+    "c": [
+     {
+      "t": "الاعتماد والارتباط والصرف"
+     },
+     {
+      "t": "موازنة البنود (خط بند خط)"
+     },
+     {
+      "t": "موازنة البرامج والأداء (مخرجات ونتائج)"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "حدّد الأساس المحاسبي المطبّق قبل أي قيد — هو ما يحدد هل تُثبت الأصول والإيرادات المستحقة.",
+     "افصل حسابات الموازنة عن الحسابات المالية: الأول يقيس الالتزام بالاعتماد، والثاني يقيس المركز المالي.",
+     "عند الارتباط: احجز المبلغ من الاعتماد فورًا لمنع التجاوز، ثم سجّل الصرف عند التنفيذ.",
+     "طبّق قاعدة عدم تجاوز الاعتماد ولا التحويل بين البنود إلا بتصريح.",
+     "في الأساس النقدي المعدل: أبقِ الأصول الثابتة في حساب منفصل، ولا تُحمّل إهلاكها على الموازنة الجارية.",
+     "في أساس الاستحقاق: أثبت الإيرادات المستحقة (ضرائب ومنح) والمصروفات المستحقة، وأهلِك الأصول.",
+     "قيّم الأداء بمؤشرات مخرجات (outputs) ونتائج (outcomes) لا بمجرد نسبة الصرف.",
+     "أعد التقرير: مطابقة الصرف الفعلي بالاعتماد، والانحرافات وأسبابها."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "مثال 1 — اعتماد وارتباط. اعتماد بند «صيانة» 500,000. صدر أمر شراء بـ120,000 → ارتباط 120,000، والاعتماد المتاح 380,000. عند الصرف الفعلي 118,000 يُلغى الارتباط ويُسجل الصرف، ويبقى الفرق 2,000 في الاعتماد."
+   },
+   {
+    "t": "p",
+    "x": "مثال 2 — نقدي مقابل استحقاق. حكومة قبضت ضرائب 900,000 نقدًا، ولها مستحقات 150,000 غير محصّلة، ومصروفات مستحقة 80,000. على الأساس النقدي: الإيراد 900,000. على الاستحقاق: الإيراد 1,050,000 والمصروف يزيد 80,000 — فالصورة تختلف تمامًا."
+   },
+   {
+    "t": "p",
+    "x": "مثال 3 — أصل ثابت. شراء سيارة 200,000 من اعتماد رأسمالي. في الأساس النقدي المعدل: تُثبت أصلًا ولا تُستهلك، والموازنة تحملت 200,000 كصرف رأسمالي. في أساس الاستحقاق: تُستهلك على عمرها وتظهر مصروفًا سنويًا."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "تطبيق قواعد محاسبة الشركات (الربح، الاستحقاق الكامل) على الأساس النقدي المعدل.",
+     "الخلط بين الارتباط والصرف الفعلي.",
+     "احتساب الإهلاك ضمن الموازنة الجارية في الأساس النقدي المعدل.",
+     "تقييم الأداء بنسبة تنفيذ الموازنة فقط دون مؤشرات مخرجات.",
+     "تحويل مبالغ بين بنود الاعتماد دون سند نظامي.",
+     "إغفال الإيرادات المستحقة عند التحول إلى الاستحقاق."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "idea": [
+   {
+    "t": "p",
+    "x": "Governmental accounting is not a smaller version of business accounting; its purpose is different: control of public money and compliance with the approved budget, not measurement of profit. The budget is the centre, the appropriation is the limit that may not be exceeded, and control of spending is a constitutional principle, not merely an administrative one."
+   },
+   {
+    "t": "p",
+    "x": "The accounting basis shapes the statements. Cash records on receipt and payment; modified cash adds a few items outside the current account; accrual under IPSAS recognises rights and obligations as they arise, showing net assets of government rather than a cash balance."
+   },
+   {
+    "t": "note",
+    "x": "An appropriation is the amount legally authorised for spending. An encumbrance is a future contractual commitment reserved against the appropriation before cash is paid."
+   }
+  ],
+  "tree": [
+   {
+    "t": "Accounting basis",
+    "c": [
+     {
+      "t": "Cash",
+      "c": [
+       {
+        "t": "Cash flows only"
+       },
+       {
+        "t": "No fixed assets or provisions"
+       }
+      ]
+     },
+     {
+      "t": "Modified cash",
+      "c": [
+       {
+        "t": "Cash flows plus specified items"
+       },
+       {
+        "t": "Fixed assets recognised but usually not depreciated"
+       }
+      ]
+     },
+     {
+      "t": "Accrual (IPSAS)",
+      "c": [
+       {
+        "t": "Full assets and liabilities"
+       },
+       {
+        "t": "Depreciation, provisions, revenue when earned"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Control tools",
+    "c": [
+     {
+      "t": "Appropriation, encumbrance and payment"
+     },
+     {
+      "t": "Line-item budgeting"
+     },
+     {
+      "t": "Programme and performance budgeting"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "t": "ol",
+    "x": [
+     "Establish the accounting basis first; it decides whether assets and accrued revenue are recognised.",
+     "Separate budgetary accounts from financial accounts: one measures compliance, the other the financial position.",
+     "On commitment, reserve the amount immediately to prevent overspending, then record the payment on execution.",
+     "Never exceed an appropriation, and allow virement between lines only with authority.",
+     "Under modified cash, keep fixed assets in a separate account and do not charge depreciation to the current budget.",
+     "Under accrual, recognise accrued revenue and expenses, and depreciate assets.",
+     "Assess performance through outputs and outcomes rather than the spending ratio alone.",
+     "Report the reconciliation of actual spending to appropriation with explanations of variances."
+    ]
+   }
+  ],
+  "examples": [
+   {
+    "t": "p",
+    "x": "Example 1 — appropriation and encumbrance. A maintenance appropriation of 500,000; a purchase order for 120,000 encumbers it, leaving 380,000 available. When 118,000 is paid the encumbrance is released and the payment recorded, leaving 2,000 unspent."
+   },
+   {
+    "t": "p",
+    "x": "Example 2 — cash versus accrual. Tax collected in cash 900,000, receivables of 150,000, accrued expenses of 80,000. Cash basis revenue is 900,000; accrual revenue is 1,050,000 with expenses 80,000 higher, a materially different picture."
+   },
+   {
+    "t": "p",
+    "x": "Example 3 — fixed asset. A vehicle bought for 200,000 from a capital appropriation is recognised as an asset and not depreciated under modified cash, while the budget bears 200,000 as capital spending. Under accrual it is depreciated and appears as an annual expense."
+   }
+  ],
+  "mistakes": [
+   {
+    "t": "ul",
+    "x": [
+     "Applying business accounting rules to modified cash.",
+     "Confusing encumbrance with actual payment.",
+     "Charging depreciation to the current budget under modified cash.",
+     "Judging performance only by budget execution percentage.",
+     "Transferring between appropriation lines without authority.",
+     "Ignoring accrued revenue when moving to accrual."
+    ]
+   }
+  ]
+ }
+}

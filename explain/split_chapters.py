@@ -87,6 +87,8 @@ def split(subj):
                   'font-size:13px;opacity:.85"><span class="ar">%s</span><span class="en">%s</span></div>' % (CREDIT_AR, CREDIT_EN))
         card = c.rstrip()
         card = card.replace('<div class="card" id="t', '<div class="card chaptercard" id="t', 1)
+        # شيل لينك «صفحة الفصل» اللي جوه الفصل نفسه (بيبقى لينك لنفس الصفحة)
+        card = re.sub(r'<div style="margin:6px 0 10px"><a class="chip" href="[^"]*ch\d+\.html">📄 صفحة الفصل \+ PDF</a></div>', '', card)
         assert card.endswith('</div>')
         card = card[:-6] + credit + '</div>'
         page = head + nav + card + suffix

@@ -1,14 +1,14 @@
 {
- "offset": 978178537,
- "subs": [
-  7880946880
- ],
- "welcomed": [
-  7880946880
- ],
- "lastChannelMsgId": 19,
- "lastIfrsChannelMsgId": 31,
- "lastSocpaDate": "2026-12-23",
- "lastIfrsDate": "2026-12-23",
- "lastDmDate": "2026-12-23"
+  "offset": 978178537,
+  "subs": [
+    7880946880
+  ],
+  "welcomed": [
+    7880946880
+  ],
+  "lastChannelMsgId": 20,
+  "lastIfrsChannelMsgId": 32,
+  "lastSocpaDate": "2026-12-24",
+  "lastIfrsDate": "2026-12-24",
+  "lastDmDate": "2026-12-24"
 }

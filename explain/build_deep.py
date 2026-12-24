@@ -28,6 +28,18 @@ def build_card(d, num):
     a=d['ar']; o=['<div class="card chaptercard" id="t%d">'%num]
     o.append('<h2 style="font-size:22px;margin:0 0 4px">%d. %s</h2>'%(num, esc(a['title'])))
     if a.get('sub'): o.append('<p class="muted" style="margin:0 0 14px;font-size:14px">%s</p>'%esc(a['sub']))
+    if a.get('tree'):
+        o.append('<h3 style="margin:16px 0 8px;color:#0e7c7b;font-size:18px">شجرة الفهم</h3>')
+        o.append('<div style="border:1px solid rgba(14,124,123,.45);border-radius:14px;padding:12px 14px;background:rgba(14,124,123,.05);margin:0 0 16px">')
+        for node in a['tree']:
+            o.append('<div style="margin:0 0 8px"><span style="display:inline-block;background:#0e7c7b;color:#fff;border-radius:9px;padding:4px 10px;font-weight:700;font-size:15px">%s</span>'%esc(node['t']))
+            if node.get('kids'):
+                o.append('<ul style="list-style:none;margin:6px 14px 0 0;padding-inline-start:12px;border-inline-start:2px solid rgba(14,124,123,.35)">')
+                for k in node['kids']:
+                    o.append('<li style="margin:4px 0;line-height:1.7;font-size:14.5px">— %s</li>'%esc(k))
+                o.append('</ul>')
+            o.append('</div>')
+        o.append('</div>')
     o.append(H3%'١) الهدف من المعيار')
     for p in a.get('goal',[]): o.append(P%esc(p))
     o.append(H3%'٢) التعريفات')
@@ -56,6 +68,20 @@ def build_card(d, num):
             o.append('<tr><td style="padding:6px 8px;border-bottom:1px solid rgba(128,128,128,.25)">%s</td>'
                      '<td style="padding:6px 8px;border-bottom:1px solid rgba(128,128,128,.25);text-align:left;white-space:nowrap">%s</td></tr>'%(esc(ln[0]),esc(ln[1])))
         o.append('</table>')
+    if a.get('summary'):
+        o.append('<h3 style="margin:22px 0 8px;color:#0e7c7b;font-size:18px">٨) ملخص الفصل</h3>')
+        o.append('<div style="border:2px solid #0e7c7b;border-radius:14px;padding:12px 16px;background:rgba(14,124,123,.06);margin:0 0 14px">')
+        for ln in a['summary']:
+            o.append('<div style="line-height:1.95;margin:0 0 6px">• %s</div>'%esc(ln))
+        o.append('</div>')
+    if a.get('formulas'):
+        o.append('<h3 style="margin:22px 0 8px;color:#0e7c7b;font-size:18px">٩) المعادلات والقوانين</h3>')
+        o.append('<div style="border:2px dashed #b8860b;border-radius:14px;padding:12px 16px;background:rgba(184,134,11,.07);margin:0 0 14px">')
+        for f in a['formulas']:
+            o.append('<div style="margin:0 0 10px"><div style="font-weight:800;color:#8a6a2f">%s</div>'
+                     '<div style="font-family:monospace;direction:rtl;font-size:15px;margin:2px 0">%s</div>'
+                     '<div style="font-size:14px;opacity:.9;line-height:1.8">%s</div></div>'%(esc(f['n']),esc(f['eq']),esc(f.get('m',''))))
+        o.append('</div>')
     o.append('<div class="printfoot" style="margin-top:18px;padding-top:10px;border-top:1px solid rgba(128,128,128,.35);font-size:13px;opacity:.85">'
              '<span class="ar">من إعداد شبكة إتقان — المحاسب: السيد إبراهيم</span>'
              '<span class="en">Prepared by Itqan Network — Accountant: Elsayed Ibrahim</span></div>')

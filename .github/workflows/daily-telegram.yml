@@ -63,5 +63,39 @@ jobs:
         run: |
           git config user.name "itqan-daily-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/tg_state.json
-          git diff --cached --quiet || (git commit -m "tg subs update [skip ci]" && git push)
+          cp data/tg_state.json /tmp/tg_state_local.json
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            node --input-type=commonjs - <<'NODE'
+          const fs = require('fs');
+          const local = JSON.parse(fs.readFileSync('/tmp/tg_state_local.json', 'utf8'));
+          const remote = JSON.parse(fs.readFileSync('data/tg_state.json', 'utf8'));
+          const merged = { ...remote };
+          merged.offset = Math.max(Number(local.offset) || 0, Number(remote.offset) || 0);
+          const subscriberSource = Number(local.offset || 0) > Number(remote.offset || 0) ? local : remote;
+          merged.subs = Array.isArray(subscriberSource.subs) ? subscriberSource.subs : [];
+          merged.welcomed = [...new Set([...(remote.welcomed || []), ...(local.welcomed || [])])];
+          for (const [dateKey, idKey] of [['lastSocpaDate', 'lastChannelMsgId'], ['lastIfrsDate', 'lastIfrsChannelMsgId']]) {
+            const localDate = String(local[dateKey] || '');
+            const remoteDate = String(remote[dateKey] || '');
+            if (localDate > remoteDate || (localDate === remoteDate && Number(local[idKey] || 0) > Number(remote[idKey] || 0))) {
+              merged[dateKey] = local[dateKey];
+              merged[idKey] = local[idKey];
+            }
+          }
+          const dmDates = [String(remote.lastDmDate || ''), String(local.lastDmDate || '')].filter(Boolean).sort();
+          if (dmDates.length) merged.lastDmDate = dmDates[dmDates.length - 1];
+          fs.writeFileSync('data/tg_state.json', JSON.stringify(merged, null, 1) + '\n');
+          NODE
+            git add data/tg_state.json
+            if git diff --cached --quiet; then
+              echo "No new state to persist"
+              exit 0
+            fi
+            git commit -m "tg subs update [skip ci]"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          echo "State push failed after 5 attempts" >&2
+          exit 1

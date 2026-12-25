@@ -95,7 +95,7 @@ function finish(){
  document.getElementById('qshare').onclick=function(){
   var seed=fc?fc.seed:(Date.now()%1000000);
   var name=(window.ZP&&window.ZP.local().name)||(ar?'صديق':'Friend');
-  var url='https://elsayed1334.github.io/zomala/arena.html?fc='+seed+':'+encodeURIComponent(name)+':'+score;
+  var url='https://zomala.itqan-ifrs.com/arena.html?fc='+seed+':'+encodeURIComponent(name)+':'+score;
   var txt=(ar?'أتحداك في إتقان SOCPA: جبت '+score+'/10 — تقدر تعدّيني؟ ':'I challenge you on Itqan SOCPA: I scored '+score+'/10 — beat me! ')+url;
   if(navigator.clipboard)navigator.clipboard.writeText(txt);
   window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank');
@@ -105,7 +105,7 @@ document.querySelectorAll('#modes [data-m]').forEach(function(b){b.onclick=funct
  var m=b.dataset.m;
  if(m==='daily'&&localStorage.getItem(DK)===''+todaySeed()){if(!confirm(L()==='ar'?'خلصت تحدي اليوم (نقاطه مرة واحدة يوميًا) — تتمرن تاني بدون نقاط؟':'Daily challenge done (points once a day) — practice again without points?'))return}
  if(m==='friend'){var seed=Date.now()%1000000;var name=(window.ZP&&window.ZP.local().name)||'صديق';
-  var url='https://elsayed1334.github.io/zomala/arena.html?fc='+seed+':'+encodeURIComponent(name)+':0';
+  var url='https://zomala.itqan-ifrs.com/arena.html?fc='+seed+':'+encodeURIComponent(name)+':0';
   var txt=(L()==='ar'?'أتحداك في إتقان SOCPA — 10 أسئلة، مين يجيب أعلى؟ ':'I challenge you on Itqan SOCPA — 10 questions, who scores higher? ')+url;
   if(navigator.clipboard)navigator.clipboard.writeText(txt);
   window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank');

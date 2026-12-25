@@ -69,7 +69,7 @@
  function gsign(){
   var nc=Math.random().toString(36).slice(2)+Date.now().toString(36);
   try{sessionStorage.setItem('zomala-gnonce',nc)}catch(e){}
-  location.href='https://accounts.google.com/o/oauth2/v2/auth?client_id='+CID+'&redirect_uri='+encodeURIComponent('https://elsayed1334.github.io/zomala/')+'&response_type=id_token&scope=openid%20email%20profile&nonce='+nc+'&prompt=select_account';
+  location.href='https://accounts.google.com/o/oauth2/v2/auth?client_id='+CID+'&redirect_uri='+encodeURIComponent('https://zomala.itqan-ifrs.com/')+'&response_type=id_token&scope=openid%20email%20profile&nonce='+nc+'&prompt=select_account';
  }
  // استقبال الرجوع من Google
  (function(){
@@ -81,7 +81,7 @@
    var stt=new URLSearchParams(location.search).get('state')||'';
    if(!pl.nonce||(pl.nonce!==sessionStorage.getItem('zomala-gnonce')&&pl.nonce!==stt)){toast(pick('تعذر تسجيل الدخول بـ Google','Google sign-in failed'));return}
    sessionStorage.removeItem('zomala-gnonce');
-   idt('accounts:signInWithIdp',{postBody:'id_token='+encodeURIComponent(idtok)+'&providerId=google.com',requestUri:'https://elsayed1334.github.io/zomala/',returnSecureToken:true}).then(function(j){
+   idt('accounts:signInWithIdp',{postBody:'id_token='+encodeURIComponent(idtok)+'&providerId=google.com',requestUri:'https://zomala.itqan-ifrs.com/',returnSecureToken:true}).then(function(j){
     A=null;setAuth(j);A.ver=true;saveA();
     var isPop=!!window.opener&&!!stt;
     pull().then(function(){return pushNow(true)}).then(function(){

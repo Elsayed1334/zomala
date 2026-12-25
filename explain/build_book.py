@@ -30,7 +30,7 @@ def build_html(subj, chapters, pages_map, out):
        '.cover{height:250mm;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;page-break-after:always}',
        '.cover h1{font-size:34px;margin:0 0 10px}.cover .sub{font-size:18px;color:#0e7c7b;margin:0 0 26px}',
        '.cover .meta{font-size:15px;color:#444}.toc{page-break-after:always}.toc h2{color:#0e7c7b}',
-       '.toc ol{padding-inline-start:20px}.toc li{margin:3px 0;font-size:14px;line-height:1.7}.toc .pg{float:left;color:#0e7c7b;font-weight:700}',
+       '.toc ol{padding-inline-start:20px;column-count:2;column-gap:26px}.toc li{margin:3px 0;font-size:14px;line-height:1.7;break-inside:avoid}.toc .pg{float:left;color:#0e7c7b;font-weight:700}',
        '.chaptercard{page-break-before:always;border:0;box-shadow:none;padding:0}',
        'h2{font-size:22px;color:#0e7c7b}h3{color:#0e7c7b;font-size:18px}table{width:100%;border-collapse:collapse}',
        '.printfoot{display:none}','</style></head><body>']

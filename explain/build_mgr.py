@@ -37,6 +37,13 @@ def _tree_kids(kids):
     out.append('</ul>')
     return ''.join(out)
 
+def _para(x, style=''):
+    if isinstance(x, dict):
+        t=x.get('t') or x.get('ta') or x.get('title') or ''
+        d=x.get('d') or x.get('a') or x.get('e') or x.get('body') or ''
+        return ('<div style="margin:0 0 12px;line-height:2;font-size:16px%s"><b style="color:#0e7c7b">%s:</b> %s</div>'%(style,esc(t),esc(d)))
+    return '<p style="line-height:2;margin:0 0 10px;font-size:16px%s">%s</p>'%(style,esc(x))
+
 def build_card(d, num):
     a=d['ar']; o=['<div class="card chaptercard" id="t%d">'%num]
     o.append('<h2 style="font-size:22px;margin:0 0 4px">%d. %s</h2>'%(num, esc(a['title'])))
@@ -68,9 +75,9 @@ def build_card(d, num):
     o.append(H3%'٥) التقارير والتوثيق')
     for p in a.get('disclosure',[]): o.append(P%esc(p))
     o.append(H3%'٦) مقارنة مع أنظمة ومداخل أخرى')
-    for p in a.get('comparison',[]): o.append(P%esc(p))
+    for p in a.get('comparison',[]): o.append(_para(p))
     o.append(H3%'٧) أمثلة عملية وحالات')
-    for p in a.get('examples',[]): o.append('<div style="background:rgba(14,124,123,.06);border:1px solid rgba(14,124,123,.22);border-radius:12px;padding:10px 14px;margin:0 0 10px;line-height:1.95">%s</div>'%esc(p))
+    for p in a.get('examples',[]): o.append('<div style="background:rgba(14,124,123,.06);border:1px solid rgba(14,124,123,.22);border-radius:12px;padding:10px 14px;margin:0 0 10px;line-height:1.95">%s</div>'%(_para(p).replace('<p style="line-height:2;margin:0 0 10px;font-size:16px">','').replace('</p>','')))
     for e in a.get('entries',[]):
         o.append('<div style="margin:10px 0 4px;font-weight:700">نموذج: %s</div>'%esc(e['t']))
         o.append('<table style="width:100%;border-collapse:collapse;font-size:15px;margin:0 0 12px">')

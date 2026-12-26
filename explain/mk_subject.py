@@ -14,10 +14,20 @@ SUBJNAME = {'aud':'المراجعة','mgr':'المحاسبة الإدارية و
 SUBJNAME_EN = {'aud':'Auditing','mgr':'Managerial & governmental accounting','zakat':'Zakat & tax',
                'law':'Business law','bus':'Business environment','fin':'Financial accounting'}
 INTRO = {
+ 'law': ('شرح مبسط من تأليفنا لكل موضوعات مادة الأنظمة في زمالة الهيئة، بترتيب الدراسة: الأنظمة ذات العلاقة بالمهنة '
+         '(مكافحة غسل الأموال، التحكيم، العمل، التأمينات، مكافحة الإرهاب، مكافحة التستر، التركات والوصية، التبرعات، الوقف)، '
+         'ثم نظام مهنة المحاسبة والمراجعة والوضع النظامي للمحاسب القانوني. مع مثال عملي وأسئلة في آخر كل فصل.'),
+ 'bus': ('شرح مبسط من تأليفنا لكل موضوعات مادة بيئة الأعمال في زمالة الهيئة: تقنية المعلومات، التحليل والمفاهيم الاقتصادية، '
+         'الإدارة المالية، وأخلاقيات وسلوكيات المهنة. مع مثال عملي وأسئلة في آخر كل فصل.'),
  'aud': ('شرح مبسط من تأليفنا لكل موضوعات منهج المراجعة في زمالة الهيئة، بترتيب الدراسة: الإطار المهني، '
          'تقييم المخاطر، جمع الدليل، ثم تكوين الرأي والتقرير. مع مثال بالأرقام وأسئلة في آخر كل فصل.'),
 }
-INTRO_EN = {'aud': ('Our own simplified coverage of the SOCPA auditing syllabus: the professional framework, '
+INTRO_EN = {
+ 'law': ('Our own simplified coverage of the SOCPA business-law syllabus: the laws relevant to the profession, then the '
+         'accountancy profession law and the statutory position of the statutory auditor.'),
+ 'bus': ('Our own simplified coverage of the SOCPA business-environment syllabus: information technology, economics, '
+         'financial management and professional ethics.'),
+'aud': ('Our own simplified coverage of the SOCPA auditing syllabus: the professional framework, '
                     'risk assessment, gathering evidence, then forming the opinion and the report.')}
 
 def esc(t): return html.escape(str(t), quote=False)

@@ -36,6 +36,9 @@
  function paint(){
   var el=document.getElementById('zpW');if(!el)return;
   var ar=document.documentElement.lang!=='en';
+  var _p=Number(Ld.pts||0),_s=Number(Ld.streak||0);
+  if(!_p&&!_s){el.style.display='none';el.innerHTML='';return;}
+  el.style.display='';
   el.innerHTML='<a href="arena.html" style="color:#fff;text-decoration:none">⭐ <b>'+Number(Ld.pts||0).toLocaleString('ar-EG')+'</b>'+(ar?' نقطة':' pts')+' · 🔥 '+(Ld.streak||0)+(ar?' يوم':'d')+'</a>';
  }
  document.addEventListener('DOMContentLoaded',function(){

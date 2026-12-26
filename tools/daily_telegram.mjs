@@ -14,6 +14,7 @@ const IFRS_FILES = ['data_core.js','data_b.js','data_c.js','data_d.js','data_e.j
 const STATE = 'data/tg_state.json';
 const API = 'https://api.telegram.org/bot' + TOKEN + '/';
 const POLL_ONLY = process.argv.includes('--poll');
+const POLL_SUBS_ONLY = process.argv.includes('--poll-subs-only');
 const IFRS_ONLY = process.argv.includes('--ifrs-only');
 const DEL_IDX = process.argv.indexOf('--delete');
 
@@ -83,7 +84,7 @@ async function main() {
   // 08:00 sender; a manual workflow_dispatch always posts immediately.
   const RMIN0 = (process.env.RIYADH_MIN_OVERRIDE ? +process.env.RIYADH_MIN_OVERRIDE : riyadhMinutes());
   const EVENT = (process.env.EVENT_NAME || '').trim();
-  if (!POLL_ONLY && EVENT === 'schedule' && RMIN0 < 8 * 60) {
+  if (!POLL_ONLY && !POLL_SUBS_ONLY && EVENT === 'schedule' && RMIN0 < 8 * 60) {
     console.log('scheduled sender: riyadh minutes', RMIN0, '< 480 - skipping, the poll path posts at 08:00');
     return;
   }
@@ -121,6 +122,11 @@ async function main() {
     console.log('delete result:', JSON.stringify(dr).slice(0, 300));
     return;
   }
+  if (POLL_SUBS_ONLY) {
+    console.log('subscriber poll only; skipping daily questions and DMs');
+    return;
+  }
+
   // poll runs are the reliable sender: they post once the Riyadh clock is >= 08:00,
   // and dedupe (lastSocpaDate/lastIfrsDate/lastDmDate) prevents any repeat.
   const RMIN = (process.env.RIYADH_MIN_OVERRIDE ? +process.env.RIYADH_MIN_OVERRIDE : riyadhMinutes());
@@ -164,19 +170,19 @@ async function main() {
 
   // 3) channel posts (bot must be admin in each channel) — idempotent per Riyadh date
   if (!IFRS_ONLY) {
-    if (st.lastSocpaDate === d) { console.log('SOCPA already posted for', d, '- skipping channel + DMs'); }
+    if (st.lastSocpaDate === d || (st.lastSocpaTextDate === d && st.lastSocpaText === msg)) { console.log('SOCPA already posted for', d, '- skipping channel + DMs'); }
     else {
       const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
       if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @ItqanSOCPA?):', JSON.stringify(ch));
-      else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; st.lastSocpaDate = d; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+      else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; st.lastSocpaDate = d; st.lastSocpaTextDate = d; st.lastSocpaText = msg; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
     }
   }
   if (imsg) {
-    if (st.lastIfrsDate === d) { console.log('IFRS already posted for', d, '- skipping channel'); }
+    if (st.lastIfrsDate === d || (st.lastIfrsTextDate === d && st.lastIfrsText === imsg)) { console.log('IFRS already posted for', d, '- skipping channel'); }
     else {
       const chi = await tg('sendMessage', { chat_id: CHANNEL_IFRS, text: imsg, parse_mode: 'HTML', disable_web_page_preview: true });
       if (!chi.ok) console.error('IFRS CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(chi));
-      else { console.log('ifrs channel message id:', chi.result.message_id); st.lastIfrsChannelMsgId = chi.result.message_id; st.lastIfrsDate = d; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
+      else { console.log('ifrs channel message id:', chi.result.message_id); st.lastIfrsChannelMsgId = chi.result.message_id; st.lastIfrsDate = d; st.lastIfrsTextDate = d; st.lastIfrsText = imsg; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
     }
   }
 

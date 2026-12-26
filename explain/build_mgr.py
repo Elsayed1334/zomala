@@ -24,6 +24,19 @@ def esc(t): return html.escape(str(t), quote=False)
 H3='<h3 style="margin:20px 0 8px;color:#0e7c7b;font-size:18px">%s</h3>'
 P='<p style="line-height:2;margin:0 0 10px;font-size:16px">%s</p>'
 
+def _tree_kids(kids):
+    out=['<ul style="list-style:none;margin:6px 14px 0 0;padding-inline-start:12px;border-inline-start:2px solid rgba(14,124,123,.35)">']
+    for k in kids:
+        if isinstance(k, dict):
+            label=k.get('t') or k.get('title') or ''
+            out.append('<li style="margin:4px 0;line-height:1.7;font-size:14.5px"><b>— %s</b></li>'%esc(label))
+            if k.get('kids'):
+                out.append(_tree_kids(k['kids']))
+        else:
+            out.append('<li style="margin:4px 0;line-height:1.7;font-size:14.5px">— %s</li>'%esc(k))
+    out.append('</ul>')
+    return ''.join(out)
+
 def build_card(d, num):
     a=d['ar']; o=['<div class="card chaptercard" id="t%d">'%num]
     o.append('<h2 style="font-size:22px;margin:0 0 4px">%d. %s</h2>'%(num, esc(a['title'])))
@@ -34,10 +47,7 @@ def build_card(d, num):
         for node in a['tree']:
             o.append('<div style="margin:0 0 8px"><span style="display:inline-block;background:#0e7c7b;color:#fff;border-radius:9px;padding:4px 10px;font-weight:700;font-size:15px">%s</span>'%esc(node['t']))
             if node.get('kids'):
-                o.append('<ul style="list-style:none;margin:6px 14px 0 0;padding-inline-start:12px;border-inline-start:2px solid rgba(14,124,123,.35)">')
-                for k in node['kids']:
-                    o.append('<li style="margin:4px 0;line-height:1.7;font-size:14.5px">— %s</li>'%esc(k))
-                o.append('</ul>')
+                o.append(_tree_kids(node['kids']))
             o.append('</div>')
         o.append('</div>')
     o.append(H3%'١) الهدف من الموضوع وأهميته')

@@ -30,7 +30,7 @@ jobs:
         # lands first waits for 08:00 Riyadh instead of exiting, and becomes that day's
         # sender. The bot is idempotent per Riyadh date (data/tg_state.json), so any run
         # that arrives later just finds today's question already posted and skips it.
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' && github.event.schedule == '0 5 * * *'
         env:
           RIYADH_MIN_OVERRIDE: ${{ vars.RIYADH_MIN_OVERRIDE }}
         run: |
@@ -54,7 +54,7 @@ jobs:
           CLI_ARGS: ${{ github.event.inputs.cli_args }}
         run: |
           if [ "$EVENT_NAME" = "schedule" ] && [ "$SCHEDULE" != "0 5 * * *" ]; then
-            node tools/daily_telegram.mjs --poll
+            node tools/daily_telegram.mjs --poll-subs-only
           else
             node tools/daily_telegram.mjs $CLI_ARGS
           fi
@@ -82,6 +82,12 @@ jobs:
             if (localDate > remoteDate || (localDate === remoteDate && Number(local[idKey] || 0) > Number(remote[idKey] || 0))) {
               merged[dateKey] = local[dateKey];
               merged[idKey] = local[idKey];
+              const textDateKey = dateKey === 'lastSocpaDate' ? 'lastSocpaTextDate' : 'lastIfrsTextDate';
+              const textKey = dateKey === 'lastSocpaDate' ? 'lastSocpaText' : 'lastIfrsText';
+              if (local[textDateKey] === local[dateKey]) {
+                merged[textDateKey] = local[textDateKey];
+                merged[textKey] = local[textKey];
+              }
             }
           }
           const dmDates = [String(remote.lastDmDate || ''), String(local.lastDmDate || '')].filter(Boolean).sort();

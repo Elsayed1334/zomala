@@ -1,7 +1,7 @@
 name: Daily Telegram question
 on:
   schedule:
-    - cron: '0 5 * * *'      # 08:00 Asia/Riyadh: poll subs + send today's question
+    - cron: '17 7 * * *'      # 10:17 Asia/Riyadh: poll subs + send today's question
     - cron: '5-55/15 * * * *' # every 15 min: poll new /start-/stop subscribers
   workflow_dispatch:
     inputs:
@@ -24,13 +24,11 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - name: Wait for 08:00 Asia/Riyadh
-        # Self-healing: GitHub drops or delays most cron fires on this repo (2026-12-19,
-        # 2026-12-21 and 2026-12-22 all needed a manual run), so whichever scheduled run
-        # lands first waits for 08:00 Riyadh instead of exiting, and becomes that day's
-        # sender. The bot is idempotent per Riyadh date (data/tg_state.json), so any run
-        # that arrives later just finds today's question already posted and skips it.
-        if: github.event_name == 'schedule' && github.event.schedule == '0 5 * * *'
+      - name: Wait for 10:17 Asia/Riyadh
+        # GitHub can delay or drop scheduled runs. If a scheduled run lands before the
+        # 10:17 Riyadh send window, it waits instead of exiting. The bot is idempotent
+        # per Riyadh date (data/tg_state.json), so later runs skip an already-sent post.
+        if: github.event_name == 'schedule' && github.event.schedule == '17 7 * * *'
         env:
           RIYADH_MIN_OVERRIDE: ${{ vars.RIYADH_MIN_OVERRIDE }}
         run: |
@@ -39,9 +37,9 @@ jobs:
           while :; do
             rmin=$(node -e 'const n=new Date();const r=new Date(n.getTime()+(n.getTimezoneOffset()+180)*60000);console.log(r.getHours()*60+r.getMinutes())')
             if [ -n "$RIYADH_MIN_OVERRIDE" ]; then rmin=$RIYADH_MIN_OVERRIDE; fi
-            echo "riyadh minutes: $rmin (target 480), waited ${waited}m"
-            if [ "$rmin" -ge 480 ]; then break; fi
-            if [ "$waited" -ge "$MAX_WAIT" ]; then echo "gave up waiting for 08:00 Riyadh"; exit 0; fi
+            echo "riyadh minutes: $rmin (target 617), waited ${waited}m"
+            if [ "$rmin" -ge 617 ]; then break; fi
+            if [ "$waited" -ge "$MAX_WAIT" ]; then echo "gave up waiting for 10:17 Riyadh"; exit 0; fi
             sleep 60
             waited=$((waited + 1))
           done
@@ -53,7 +51,7 @@ jobs:
           EDIT_MSG_ID: ${{ github.event.inputs.edit_msg_id }}
           CLI_ARGS: ${{ github.event.inputs.cli_args }}
         run: |
-          if [ "$EVENT_NAME" = "schedule" ] && [ "$SCHEDULE" != "0 5 * * *" ]; then
+          if [ "$EVENT_NAME" = "schedule" ] && [ "$SCHEDULE" != "17 7 * * *" ]; then
             node tools/daily_telegram.mjs --poll-subs-only
           else
             node tools/daily_telegram.mjs $CLI_ARGS

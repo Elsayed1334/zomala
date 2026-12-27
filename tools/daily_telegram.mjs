@@ -160,20 +160,21 @@ async function main() {
   const zq = z.qs[pickIndex(d, z.qs.length)];
   const msg = fmt('📅 سؤال اليوم — زمالة SOCPA (' + d + ')', zq, 'https://elsayed1334.github.io/zomala/daily.html');
 
+  let channelPostFailed = false;
   let imsg = null;
   try {
     const ib = await loadIfrs();
     const iq = ib[pickIndex(d, ib.length)];
     imsg = fmtIfrs('📅 سؤال اليوم — IFRS (' + d + ')', iq, 'https://itqan-ifrs.com/');
     console.log('ifrs pick:', iq.sid, 'bank size:', ib.length);
-  } catch (e) { console.error('IFRS bank load failed:', e.message); }
+  } catch (e) { console.error('IFRS bank load failed:', e.message); channelPostFailed = true; }
 
   // 3) channel posts (bot must be admin in each channel) — idempotent per Riyadh date
   if (!IFRS_ONLY) {
     if (st.lastSocpaDate === d || (st.lastSocpaTextDate === d && st.lastSocpaText === msg)) { console.log('SOCPA already posted for', d, '- skipping channel + DMs'); }
     else {
       const ch = await tg('sendMessage', { chat_id: CHANNEL, text: msg, parse_mode: 'HTML', disable_web_page_preview: true });
-      if (!ch.ok) console.error('CHANNEL POST FAILED (bot admin in @ItqanSOCPA?):', JSON.stringify(ch));
+      if (!ch.ok) { console.error('CHANNEL POST FAILED (bot admin in @ItqanSOCPA?):', JSON.stringify(ch)); channelPostFailed = true; }
       else { console.log('channel message id:', ch.result.message_id); st.lastChannelMsgId = ch.result.message_id; st.lastSocpaDate = d; st.lastSocpaTextDate = d; st.lastSocpaText = msg; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
     }
   }
@@ -181,7 +182,7 @@ async function main() {
     if (st.lastIfrsDate === d || (st.lastIfrsTextDate === d && st.lastIfrsText === imsg)) { console.log('IFRS already posted for', d, '- skipping channel'); }
     else {
       const chi = await tg('sendMessage', { chat_id: CHANNEL_IFRS, text: imsg, parse_mode: 'HTML', disable_web_page_preview: true });
-      if (!chi.ok) console.error('IFRS CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(chi));
+      if (!chi.ok) { console.error('IFRS CHANNEL POST FAILED (bot admin in @MahasabaBasata?):', JSON.stringify(chi)); channelPostFailed = true; }
       else { console.log('ifrs channel message id:', chi.result.message_id); st.lastIfrsChannelMsgId = chi.result.message_id; st.lastIfrsDate = d; st.lastIfrsTextDate = d; st.lastIfrsText = imsg; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n'); }
     }
   }
@@ -195,5 +196,9 @@ async function main() {
     st.lastDmDate = d; writeFileSync(STATE, JSON.stringify(st, null, 1) + '\n');
   }
   console.log('done', d);
+  if (channelPostFailed) {
+    console.error('one or more channel posts were not completed; failed channel dates remain unchanged in state');
+    process.exitCode = 1;
+  }
 }
 main().catch(e => { console.error(e); process.exit(1); });

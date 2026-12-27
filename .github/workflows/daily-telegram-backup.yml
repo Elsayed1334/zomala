@@ -1,12 +1,12 @@
 name: Daily Telegram backup
 
-# Safety net for the 08:00 (Asia/Riyadh) run of daily-telegram.yml.
-# At 08:20 Riyadh it reads data/tg_state.json and only runs the bot if today's
-# (Riyadh date) SOCPA or IFRS post is still missing. The bot itself is also
-# idempotent per Riyadh date, so a late original run cannot cause a duplicate.
+# Two-hour fallback for the 08:00 (Asia/Riyadh) run of daily-telegram.yml.
+# At 10:00 Riyadh it reads data/tg_state.json and runs only if either channel's
+# post is still missing. Per-channel state guards let the bot publish only the
+# missing question and leave any channel already posted today untouched.
 on:
   schedule:
-    - cron: '20 5 * * *' # 08:20 Asia/Riyadh
+    - cron: '0 7 * * *' # 10:00 Asia/Riyadh, two-hour fallback
   workflow_dispatch:
 
 permissions:
@@ -45,9 +45,8 @@ jobs:
         if: steps.check.outputs.need == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          # Mark this as a scheduled run so daily_telegram.mjs applies its 08:00 Riyadh gate.
-          # Without it the bot treats the run as manual and posts whenever GitHub finally
-          # starts this job (a delayed run fired 04:13 Riyadh on 2026-12-16).
+          # The backup runs at 10:00 Riyadh, after the primary 08:00 send window.
+          # It checks state first, then the bot's per-channel date guards prevent repeats.
           EVENT_NAME: schedule
         run: node tools/daily_telegram.mjs
 

@@ -249,6 +249,25 @@ def build(data, n):
     return ''.join(parts)
 
 
+def ensure_pdf_link(page, n):
+    """Put the chapter's PDF download button in the nav row above the chapter card."""
+    link = '../../pdfs/law/ch%02d.pdf' % n
+    if link in page:
+        return page
+    btn = ('<a class="btn" href="%s" download style="margin-inline-start:auto">'
+           '⬇️ تحميل PDF</a>' % link)
+    # the nav row is the last `card noprint` block before the chapter card
+    idx = page.find('<div class="card chaptercard"')
+    head = page[:idx]
+    row = head.rfind('<div class="card noprint"')
+    if row < 0:
+        return page
+    close = head.find('</div>', row)
+    if close < 0:
+        return page
+    return head[:close] + btn + head[close:] + page[idx:]
+
+
 def rebuild(n):
     data_path = os.path.join(LAW, 'data', 'ch%02d.json' % n)
     page_path = os.path.join(LAW, 'ch%02d.html' % n)
@@ -262,6 +281,7 @@ def rebuild(n):
         raise SystemExit('cannot locate the chapter region in ch%02d.html' % n)
     new = build(data, n)
     out = page[:start] + new + page[end:]
+    out = ensure_pdf_link(out, n)
     open(page_path, 'w', encoding='utf-8').write(out)
     return len(out)
 

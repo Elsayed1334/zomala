@@ -15,7 +15,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 LAW = os.path.join(ROOT, 'explain', 'law')
-OUT = os.path.join(ROOT, 'pdfs')
+OUT = os.path.join(ROOT, 'pdfs', 'law')
 
 PRINT_CSS = """
 @page { size: A4; margin: 14mm 12mm; }
@@ -62,13 +62,13 @@ def main():
     chapters = [int(a) for a in sys.argv[1:]] or list(range(1, 11))
     for n in chapters:
         html_path = '/tmp/law-ch%02d.html' % n
-        pdf_path = os.path.join(OUT, 'law-ch%02d.pdf' % n)
+        pdf_path = os.path.join(OUT, 'ch%02d.pdf' % n)
         open(html_path, 'w', encoding='utf-8').write(build_html(n))
         subprocess.run(['google-chrome', '--headless', '--disable-gpu', '--no-sandbox',
                         '--no-pdf-header-footer',
                         '--print-to-pdf=' + pdf_path, 'file://' + html_path],
                        check=True, capture_output=True, timeout=120)
-        print('law-ch%02d.pdf %d bytes' % (n, os.path.getsize(pdf_path)))
+        print('pdfs/law/ch%02d.pdf %d bytes' % (n, os.path.getsize(pdf_path)))
 
 
 if __name__ == '__main__':

@@ -4,11 +4,11 @@ function set(l){L=l;document.documentElement.lang=l;document.documentElement.dir
 set(L);document.addEventListener('DOMContentLoaded',function(){set(L);var b=document.getElementById('lg');if(b)b.onclick=function(){set(L==='ar'?'en':'ar');if(window.zcdRender)window.zcdRender()}})})();
 /* SOCPA fellowship countdown. Sources: SOCPA applying page + official 2026-27 calendar. */
 window.ZOMALA_EXAM={
-  date:'2026-12-20',
-  session:{ar:'الدورة الرابعة 2026 (20 – 23 ديسمبر)',en:'Session 4 of 2026 (Dec 20-23)'},
-  regClosed:{ar:'التسجيل لهذه الدورة أُغلق',en:'registration closed'},
-  next:{date:'2027-02-04',ar:'التسجيل القادم: 4 – 13 فبراير 2027 لاختبار 21 – 24 مارس 2027',en:'Next registration: Feb 4-13, 2027 for the Mar 21-24, 2027 exam'},
-  src:'https://socpa.org.sa/Socpa/Technical-Resources/Professional-Tests/Applying.aspx'
+  date:'2027-03-21',
+  session:{ar:'الدورة الأولى 2027 (21 – 24 مارس)',en:'Session 1 of 2027 (Mar 21-24)'},
+  reg:{ar:'التسجيل 4 – 13 فبراير 2027',en:'registration Feb 4-13, 2027'},
+  next:{date:'2027-05-05',ar:'التسجيل التالي: 5 – 15 مايو 2027 لاختبار 20 – 23 يونيو 2027',en:'Next registration: May 5-15, 2027 for the Jun 20-23, 2027 exam'},
+  src:'https://socpa.org.sa/SOCPA/files/63/638ad7b0-f557-4912-a198-00d0befd9200.pdf'
 };
 window.zcdRender=function(){
   var el=document.getElementById('zcd');if(!el)return;
@@ -17,7 +17,7 @@ window.zcdRender=function(){
   var days=Math.max(0,Math.ceil((new Date(X.date+'T08:00:00')-new Date())/86400000));
   var line1=days===0
     ?(L==='ar'?'🎓 الاختبار اليوم — بالتوفيق!':'🎓 Exam day — good luck!')
-    :(L==='ar'?('⏳ فاضل '+days+' يوم على اختبار الزمالة — '+X.session.ar+' ('+X.regClosed.ar+')'):('⏳ '+days+' days to the fellowship exam — '+X.session.en+' ('+X.regClosed.en+')'));
+    :(L==='ar'?('⏳ فاضل '+days+' يوم على اختبار الزمالة — '+X.session.ar+' ('+X.reg.ar+')'):('⏳ '+days+' days to the fellowship exam — '+X.session.en+' ('+X.reg.en+')'));
   var ndays=Math.max(0,Math.ceil((new Date(X.next.date+'T08:00:00')-new Date())/86400000));
   var line2=(L==='ar'?('📝 '+X.next.ar+' — فاضل '+ndays+' يوم على فتح التسجيل'):('📝 '+X.next.en+' — '+ndays+' days until registration opens'))+' ↗';
   el.querySelector('b').textContent=line1;

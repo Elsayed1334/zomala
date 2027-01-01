@@ -5,7 +5,7 @@ def sec(h_ar,h_en,body_ar,body_en):
     return '<h2><span class="ar">'+h_ar+'</span><span class="en">'+h_en+'</span></h2>\n<p class="ar">'+body_ar+'</p>\n<p class="en">'+body_en+'</p>\n'
 
 body='<main><h1><span class="ar">دليل التسجيل وحجز اختبار زمالة SOCPA</span><span class="en">SOCPA fellowship registration and booking guide</span></h1>\n'
-body+='<p style="font-size:13px;color:#5b7186"><span class="ar">آخر تحديث: 8 ديسمبر 2026 — المعلومات من الموقع الرسمي للهيئة socpa.org.sa ودليل الاختبارات المهنية 2026. الرسوم والمواعيد تتغير من دورة لأخرى؛ قبل أي دفع أكّد من الموقع الرسمي، فهو المرجع النهائي.</span><span class="en">Last updated: 8 December 2026, from socpa.org.sa and the 2026 Professional Examinations Guide. Fees and dates change; confirm on the official site before any payment.</span></p>\n'
+body+='<p style="font-size:13px;color:#5b7186"><span class="ar">آخر تحديث: 1 يناير 2027 — المعلومات من الموقع الرسمي للهيئة socpa.org.sa ودليل الاختبارات المهنية 2027. الرسوم والمواعيد تتغير من دورة لأخرى؛ قبل أي دفع أكّد من الموقع الرسمي، فهو المرجع النهائي.</span><span class="en">Last updated: 1 January 2027, from socpa.org.sa and the 2027 Professional Examinations Guide. Fees and dates change; confirm on the official site before any payment.</span></p>\n'
 
 body+=sec('ما هي زمالة SOCPA؟','What is the SOCPA fellowship?',
 'شهادة مهنية تمنحها الهيئة السعودية للمراجعين والمحاسبين لمن يجتاز <b>ست مواد</b>: المحاسبة المالية، المحاسبة الإدارية والحكومية، المراجعة، الزكاة والضريبة، الأنظمة، وبيئة الأعمال. الهدف قياس المعرفة النظرية والقدرة على تطبيقها بمهارة وإدراك المسؤولية المهنية. الاختبار متاح بالعربية والإنجليزية، ويُعقد <b>4 دورات في السنة</b>، ودرجة الاجتياز <b>60 من 100</b> لكل مادة.',
@@ -33,14 +33,14 @@ body+=sec('الرسوم','Fees',
 'رسم التقدم <b>لأول مرة 1,000 ريال</b> + <b>300 ريال عن كل مادة</b> (المواد الست دفعة واحدة = 2,800 ريال). في الفترات التالية ينخفض رسم الدخول إلى <b>500 ريال</b> ويبقى رسم المادة 300 ريال. لا يُسدد شيء قبل أن تدرس الهيئة الطلب وتتأكد من استيفاء الشروط، والدفع بمدى أو ببطاقة ائتمانية.',
 'First-time entry fee 1,000 SAR + 300 SAR per subject (all six at once = 2,800 SAR). Later sittings: 500 SAR entry + 300 per subject. Nothing is paid until SOCPA approves your application; payment by mada or credit card.')
 
-body+='<h2><span class="ar">دورات 2026 ومواعيد التسجيل والنتائج</span><span class="en">2026 sessions, registration windows and results</span></h2>\n'
+body+='<h2><span class="ar">دورات 2027 ومواعيد التسجيل والنتائج</span><span class="en">2027 sessions, registration windows and results</span></h2>\n'
 body+='''<div class="card" style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">
 <tr style="text-align:right;border-bottom:2px solid #0b3b5b33"><th style="padding:6px">الدورة | Session</th><th>أيام الاختبار | Exam days</th><th>التسجيل | Registration</th><th>النتائج | Results</th></tr>
-<tr><td style="padding:6px">الأولى</td><td>5 – 8 أبريل 2026</td><td>19 – 28 فبراير 2026</td><td>7 مايو 2026</td></tr>
-<tr><td style="padding:6px">الثانية</td><td>28 يونيو – 1 يوليو 2026</td><td>14 – 23 مايو 2026</td><td>30 يوليو 2026</td></tr>
-<tr><td style="padding:6px">الثالثة</td><td>27 – 30 سبتمبر 2026</td><td>13 – 22 أغسطس 2026</td><td>29 أكتوبر 2026</td></tr>
-<tr><td style="padding:6px">الرابعة</td><td>20 – 23 ديسمبر 2026</td><td>5 – 14 نوفمبر 2026 (أُغلق)</td><td>21 يناير 2027</td></tr>
-</table><p class="ar" style="font-size:14px;margin:8px 0 0">⚠️ دورات 2027 لم تُعلن بعد على موقع الهيئة — أول ما تُنشر هنحدث الجدول والعداد.</p><p class="en" style="font-size:14px;margin:8px 0 0">⚠️ 2027 sessions are not announced on the official site yet; we will update the table and countdown once published.</p></div>
+<tr><td style="padding:6px">الأولى</td><td>21 – 24 مارس 2027</td><td>4 – 13 فبراير 2027</td><td>22 أبريل 2027</td></tr>
+<tr><td style="padding:6px">الثانية</td><td>20 – 23 يونيو 2027</td><td>5 – 15 مايو 2027</td><td>22 يوليو 2027</td></tr>
+<tr><td style="padding:6px">الثالثة</td><td>12 – 15 سبتمبر 2027</td><td>7 – 29 يوليو 2027</td><td>14 أكتوبر 2027</td></tr>
+<tr><td style="padding:6px">الرابعة</td><td>5 – 8 ديسمبر 2027</td><td>21 – 30 أكتوبر 2027</td><td>6 يناير 2028</td></tr>
+</table><p class="ar" style="font-size:14px;margin:8px 0 0">✅ الجدول من <a href="https://socpa.org.sa/SOCPA/files/63/638ad7b0-f557-4912-a198-00d0befd9200.pdf" target="_blank" rel="noopener">دليل الاختبارات المهنية لعام 2027</a> الصادر عن الهيئة في 28 ديسمبر 2026 (جدول الاختبارات ومواعيد التسجيل وإعلان النتائج، ص 11–13). المواعيد قابلة للتعديل من الهيئة — راجعها قبل التسجيل.</p><p class="en" style="font-size:14px;margin:8px 0 0">✅ From SOCPA's <a href="https://socpa.org.sa/SOCPA/files/63/638ad7b0-f557-4912-a198-00d0befd9200.pdf" target="_blank" rel="noopener">2027 Professional Examinations Guide</a> (published 28 December 2026, session tables pp. 11-13). SOCPA may amend dates; confirm before registering.</p></div>
 '''
 
 body+=sec('أين يُعقد الاختبار؟','Exam locations',

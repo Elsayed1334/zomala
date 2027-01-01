@@ -350,7 +350,7 @@ var KEY='zomala-plan-v1';
 var DAYS_AR=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
 var d=document.getElementById('pdate');
 var saved={}; try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
-d.value=saved.date||((window.ZOMALA_EXAM&&window.ZOMALA_EXAM.date)||'2026-12-20');
+d.value=saved.date||((window.ZOMALA_EXAM&&window.ZOMALA_EXAM.date)||'2027-03-21');
 var sel=saved.subjects||['fin','mgr','aud','zakat','law','bus'];
 var box=document.getElementById('psubjs');
 Object.keys(window.PLAN).forEach(function(k){

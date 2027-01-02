@@ -50,9 +50,31 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           EDIT_MSG_ID: ${{ github.event.inputs.edit_msg_id }}
           CLI_ARGS: ${{ github.event.inputs.cli_args }}
+          RIYADH_MIN_OVERRIDE: ${{ vars.RIYADH_MIN_OVERRIDE }}
         run: |
           if [ "$EVENT_NAME" = "schedule" ] && [ "$SCHEDULE" != "17 7 * * *" ]; then
-            node tools/daily_telegram.mjs --poll-subs-only
+            # Frequent subscriber-poll runs can also recover a missed primary send,
+            # but only after the intended 10:17 Riyadh time and only if either
+            # channel's own date gate says today's question is missing.
+            daily_fallback=$(node - <<'NODE'
+          const fs = require('fs');
+          const state = JSON.parse(fs.readFileSync('data/tg_state.json', 'utf8'));
+          const now = new Date();
+          const riyadh = new Date(now.getTime() + (now.getTimezoneOffset() + 180) * 60000);
+          const today = riyadh.getFullYear() + '-' + (riyadh.getMonth() + 1) + '-' + riyadh.getDate();
+          const minute = process.env.RIYADH_MIN_OVERRIDE
+            ? Number(process.env.RIYADH_MIN_OVERRIDE)
+            : riyadh.getHours() * 60 + riyadh.getMinutes();
+          const missing = state.lastSocpaDate !== today || state.lastIfrsDate !== today;
+          console.log(minute >= 617 && missing ? 'send' : 'poll');
+          NODE
+          )
+            if [ "$daily_fallback" = "send" ]; then
+              echo "post-10:17 fallback: at least one channel date is missing"
+              node tools/daily_telegram.mjs
+            else
+              node tools/daily_telegram.mjs --poll-subs-only
+            fi
           else
             node tools/daily_telegram.mjs $CLI_ARGS
           fi
